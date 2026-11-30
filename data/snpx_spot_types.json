@@ -1,5 +1,5 @@
 {
-  "extractedAt": "2026-08-03T12:48:11.806+00:00",
+  "extractedAt": "2026-11-27T02:49:18.582682Z",
   "calls": [
     {
       "bizDay": "2025-01-14",
@@ -318,11 +318,371 @@
       "typeCount": 15
     },
     {
+      "bizDay": "2026-07-29",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-07-30",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-07-29",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-07-31",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-07-29",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-08-01",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-07-29",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
       "bizDay": "2026-08-02",
       "code": 200,
       "count": 15,
       "typeCode": 200,
       "typeCount": 15
+    },
+    {
+      "bizDay": "2026-07-29",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-08-03",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-07-29",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-08-05",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-07-29",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-08-06",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-07-29",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-08-07",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-07-29",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-08-12",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-08-13",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-08-16",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-08-16",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-08-24",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-08-24",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-08-25",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-08-25",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-08-30",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-08-30",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-09-06",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-09-06",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-09-21",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-09-27",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-09-07",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-09-22",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-10-04",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-09-07",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-09-22",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-10-06",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-09-07",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-09-22",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-10-07",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-10-10",
+      "code": 200,
+      "count": 15,
+      "typeCode": 200,
+      "typeCount": 15
+    },
+    {
+      "bizDay": "2026-09-07",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-09-22",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-10-07",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-10-15",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-10-16",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-10-27",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-11-11",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-11-12",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-11-13",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-11-14",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-11-13",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-11-14",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-11-23",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-11-24",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-11-24",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-11-25",
+      "code": 200,
+      "count": 15
     }
   ],
   "rows": [
@@ -6069,8 +6429,8 @@
     {
       "time": "2026-07-29",
       "areaCode": null,
-      "firstPrice": null,
-      "secondPrice": null,
+      "firstPrice": "200.19",
+      "secondPrice": "198.34",
       "thirdPrice": "214.44",
       "fourPrice": "208.93",
       "fivePrice": "164.76",
@@ -6079,8 +6439,8 @@
     {
       "time": "2026-07-30",
       "areaCode": null,
-      "firstPrice": null,
-      "secondPrice": null,
+      "firstPrice": "220.9",
+      "secondPrice": "262.6",
       "thirdPrice": "242.48",
       "fourPrice": "280.8",
       "fivePrice": "149.14",
@@ -6089,8 +6449,8 @@
     {
       "time": "2026-07-31",
       "areaCode": null,
-      "firstPrice": null,
-      "secondPrice": null,
+      "firstPrice": "314.53",
+      "secondPrice": "300.24",
       "thirdPrice": "327.41",
       "fourPrice": "315.63",
       "fivePrice": "231.88",
@@ -6099,8 +6459,8 @@
     {
       "time": "2026-08-01",
       "areaCode": null,
-      "firstPrice": null,
-      "secondPrice": null,
+      "firstPrice": "386.48",
+      "secondPrice": "323.06",
       "thirdPrice": "404.96",
       "fourPrice": "339.19",
       "fivePrice": "272.32",
@@ -6109,12 +6469,1162 @@
     {
       "time": "2026-08-02",
       "areaCode": null,
-      "firstPrice": null,
-      "secondPrice": null,
+      "firstPrice": "319.2",
+      "secondPrice": "233.64",
       "thirdPrice": "324.43",
       "fourPrice": "238.8",
       "fivePrice": "282.65",
       "sixPrice": "203.07"
+    },
+    {
+      "time": "2026-08-03",
+      "areaCode": null,
+      "firstPrice": "342.6",
+      "secondPrice": "295.72",
+      "thirdPrice": "364.53",
+      "fourPrice": "316.35",
+      "fivePrice": "221.7",
+      "sixPrice": "184.59"
+    },
+    {
+      "time": "2026-08-04",
+      "areaCode": null,
+      "firstPrice": "197.59",
+      "secondPrice": "217.72",
+      "thirdPrice": "229.68",
+      "fourPrice": "245.13",
+      "fivePrice": "79.66",
+      "sixPrice": "114.8"
+    },
+    {
+      "time": "2026-08-05",
+      "areaCode": null,
+      "firstPrice": "141.09",
+      "secondPrice": "115.05",
+      "thirdPrice": "161.05",
+      "fourPrice": "125.95",
+      "fivePrice": "64.98",
+      "sixPrice": "70.21"
+    },
+    {
+      "time": "2026-08-06",
+      "areaCode": null,
+      "firstPrice": "97.48",
+      "secondPrice": "87.57",
+      "thirdPrice": "115.83",
+      "fourPrice": "101.09",
+      "fivePrice": "37.15",
+      "sixPrice": "42.18"
+    },
+    {
+      "time": "2026-08-07",
+      "areaCode": null,
+      "firstPrice": "149.84",
+      "secondPrice": "155.81",
+      "thirdPrice": "185.13",
+      "fourPrice": "190.87",
+      "fivePrice": "51.78",
+      "sixPrice": "62.02"
+    },
+    {
+      "time": "2026-08-08",
+      "areaCode": null,
+      "firstPrice": "96.86",
+      "secondPrice": "142.23",
+      "thirdPrice": "120.34",
+      "fourPrice": "177.47",
+      "fivePrice": "50.49",
+      "sixPrice": "72.24"
+    },
+    {
+      "time": "2026-08-09",
+      "areaCode": null,
+      "firstPrice": "79.03",
+      "secondPrice": "112.38",
+      "thirdPrice": "100.62",
+      "fourPrice": "145.57",
+      "fivePrice": "38.26",
+      "sixPrice": "49.07"
+    },
+    {
+      "time": "2026-08-10",
+      "areaCode": null,
+      "firstPrice": "99.59",
+      "secondPrice": "143.05",
+      "thirdPrice": "123.9",
+      "fourPrice": "182.83",
+      "fivePrice": "45.88",
+      "sixPrice": "71.62"
+    },
+    {
+      "time": "2026-08-11",
+      "areaCode": null,
+      "firstPrice": "175.49",
+      "secondPrice": "153.63",
+      "thirdPrice": "201.39",
+      "fourPrice": "170.14",
+      "fivePrice": "96.38",
+      "sixPrice": "98.97"
+    },
+    {
+      "time": "2026-08-12",
+      "areaCode": null,
+      "firstPrice": "96.83",
+      "secondPrice": "97.13",
+      "thirdPrice": "122.07",
+      "fourPrice": "119.81",
+      "fivePrice": "41.01",
+      "sixPrice": "38.58"
+    },
+    {
+      "time": "2026-08-13",
+      "areaCode": null,
+      "firstPrice": "152.83",
+      "secondPrice": "181.94",
+      "thirdPrice": "186.75",
+      "fourPrice": "224.96",
+      "fivePrice": "40.9",
+      "sixPrice": "41.99"
+    },
+    {
+      "time": "2026-08-14",
+      "areaCode": null,
+      "firstPrice": "165.17",
+      "secondPrice": "146.0",
+      "thirdPrice": "198.46",
+      "fourPrice": "178.32",
+      "fivePrice": "59.46",
+      "sixPrice": "62.97"
+    },
+    {
+      "time": "2026-08-15",
+      "areaCode": null,
+      "firstPrice": "143.01",
+      "secondPrice": "131.89",
+      "thirdPrice": "171.23",
+      "fourPrice": "155.94",
+      "fivePrice": "60.69",
+      "sixPrice": "67.97"
+    },
+    {
+      "time": "2026-08-16",
+      "areaCode": null,
+      "firstPrice": "183.57",
+      "secondPrice": "290.2",
+      "thirdPrice": "214.0",
+      "fourPrice": "338.29",
+      "fivePrice": "63.28",
+      "sixPrice": "86.15"
+    },
+    {
+      "time": "2026-08-17",
+      "areaCode": null,
+      "firstPrice": "259.92",
+      "secondPrice": "321.26",
+      "thirdPrice": "271.18",
+      "fourPrice": "338.11",
+      "fivePrice": "188.96",
+      "sixPrice": "215.09"
+    },
+    {
+      "time": "2026-08-18",
+      "areaCode": null,
+      "firstPrice": "379.56",
+      "secondPrice": "303.41",
+      "thirdPrice": "417.63",
+      "fourPrice": "328.83",
+      "fivePrice": "162.46",
+      "sixPrice": "165.87"
+    },
+    {
+      "time": "2026-08-19",
+      "areaCode": null,
+      "firstPrice": "133.2",
+      "secondPrice": "141.97",
+      "thirdPrice": "158.25",
+      "fourPrice": "167.87",
+      "fivePrice": "68.21",
+      "sixPrice": "78.37"
+    },
+    {
+      "time": "2026-08-20",
+      "areaCode": null,
+      "firstPrice": "73.46",
+      "secondPrice": "99.22",
+      "thirdPrice": "90.08",
+      "fourPrice": "122.3",
+      "fivePrice": "37.88",
+      "sixPrice": "53.09"
+    },
+    {
+      "time": "2026-08-21",
+      "areaCode": null,
+      "firstPrice": "181.7",
+      "secondPrice": "196.3",
+      "thirdPrice": "222.41",
+      "fourPrice": "234.02",
+      "fivePrice": "91.44",
+      "sixPrice": "113.94"
+    },
+    {
+      "time": "2026-08-22",
+      "areaCode": null,
+      "firstPrice": "293.96",
+      "secondPrice": "400.36",
+      "thirdPrice": "344.9",
+      "fourPrice": "457.62",
+      "fivePrice": "146.95",
+      "sixPrice": "224.51"
+    },
+    {
+      "time": "2026-08-23",
+      "areaCode": null,
+      "firstPrice": "412.41",
+      "secondPrice": "489.7",
+      "thirdPrice": "429.09",
+      "fourPrice": "507.14",
+      "fivePrice": "309.07",
+      "sixPrice": "364.48"
+    },
+    {
+      "time": "2026-08-24",
+      "areaCode": null,
+      "firstPrice": "299.64",
+      "secondPrice": "388.07",
+      "thirdPrice": "331.91",
+      "fourPrice": "419.54",
+      "fivePrice": "178.91",
+      "sixPrice": "250.52"
+    },
+    {
+      "time": "2026-08-25",
+      "areaCode": null,
+      "firstPrice": "299.71",
+      "secondPrice": "283.58",
+      "thirdPrice": "326.41",
+      "fourPrice": "315.33",
+      "fivePrice": "218.2",
+      "sixPrice": "193.17"
+    },
+    {
+      "time": "2026-08-26",
+      "areaCode": null,
+      "firstPrice": "408.85",
+      "secondPrice": "535.34",
+      "thirdPrice": "424.35",
+      "fourPrice": "551.74",
+      "fivePrice": "336.06",
+      "sixPrice": "419.29"
+    },
+    {
+      "time": "2026-08-27",
+      "areaCode": null,
+      "firstPrice": "414.23",
+      "secondPrice": "437.34",
+      "thirdPrice": "415.2",
+      "fourPrice": "435.87",
+      "fivePrice": "406.39",
+      "sixPrice": "438.38"
+    },
+    {
+      "time": "2026-08-28",
+      "areaCode": null,
+      "firstPrice": "472.75",
+      "secondPrice": "331.83",
+      "thirdPrice": "462.1",
+      "fourPrice": "329.57",
+      "fivePrice": "527.34",
+      "sixPrice": "330.76"
+    },
+    {
+      "time": "2026-08-29",
+      "areaCode": null,
+      "firstPrice": "172.48",
+      "secondPrice": "188.04",
+      "thirdPrice": "199.49",
+      "fourPrice": "207.32",
+      "fivePrice": "80.24",
+      "sixPrice": "114.2"
+    },
+    {
+      "time": "2026-08-30",
+      "areaCode": null,
+      "firstPrice": "263.65",
+      "secondPrice": "252.58",
+      "thirdPrice": "310.05",
+      "fourPrice": "297.22",
+      "fivePrice": "70.36",
+      "sixPrice": "74.35"
+    },
+    {
+      "time": "2026-08-31",
+      "areaCode": null,
+      "firstPrice": "236.93",
+      "secondPrice": "199.42",
+      "thirdPrice": "278.63",
+      "fourPrice": "236.95",
+      "fivePrice": "82.94",
+      "sixPrice": "74.1"
+    },
+    {
+      "time": "2026-09-01",
+      "areaCode": null,
+      "firstPrice": "246.3",
+      "secondPrice": "220.47",
+      "thirdPrice": "297.45",
+      "fourPrice": "268.11",
+      "fivePrice": "128.17",
+      "sixPrice": "115.73"
+    },
+    {
+      "time": "2026-09-02",
+      "areaCode": null,
+      "firstPrice": "210.62",
+      "secondPrice": "222.19",
+      "thirdPrice": "254.65",
+      "fourPrice": "262.54",
+      "fivePrice": "138.78",
+      "sixPrice": "162.94"
+    },
+    {
+      "time": "2026-09-03",
+      "areaCode": null,
+      "firstPrice": "208.75",
+      "secondPrice": "218.69",
+      "thirdPrice": "256.97",
+      "fourPrice": "252.31",
+      "fivePrice": "140.22",
+      "sixPrice": "170.75"
+    },
+    {
+      "time": "2026-09-04",
+      "areaCode": null,
+      "firstPrice": "228.92",
+      "secondPrice": "346.76",
+      "thirdPrice": "274.85",
+      "fourPrice": "425.56",
+      "fivePrice": "150.48",
+      "sixPrice": "196.87"
+    },
+    {
+      "time": "2026-09-05",
+      "areaCode": null,
+      "firstPrice": "229.57",
+      "secondPrice": "323.18",
+      "thirdPrice": "272.82",
+      "fourPrice": "358.71",
+      "fivePrice": "156.5",
+      "sixPrice": "250.53"
+    },
+    {
+      "time": "2026-09-06",
+      "areaCode": null,
+      "firstPrice": "225.18",
+      "secondPrice": "407.46",
+      "thirdPrice": "264.99",
+      "fourPrice": "466.21",
+      "fivePrice": "161.77",
+      "sixPrice": "286.93"
+    },
+    {
+      "time": "2026-09-07",
+      "areaCode": null,
+      "firstPrice": null,
+      "secondPrice": null,
+      "thirdPrice": "351.31",
+      "fourPrice": "545.52",
+      "fivePrice": "336.65",
+      "sixPrice": "568.53"
+    },
+    {
+      "time": "2026-09-08",
+      "areaCode": null,
+      "firstPrice": null,
+      "secondPrice": null,
+      "thirdPrice": "414.36",
+      "fourPrice": "424.72",
+      "fivePrice": "398.35",
+      "sixPrice": "415.82"
+    },
+    {
+      "time": "2026-09-09",
+      "areaCode": null,
+      "firstPrice": null,
+      "secondPrice": null,
+      "thirdPrice": "348.41",
+      "fourPrice": "364.67",
+      "fivePrice": "344.6",
+      "sixPrice": "354.97"
+    },
+    {
+      "time": "2026-09-10",
+      "areaCode": null,
+      "firstPrice": null,
+      "secondPrice": null,
+      "thirdPrice": "329.84",
+      "fourPrice": "306.98",
+      "fivePrice": "209.08",
+      "sixPrice": "125.88"
+    },
+    {
+      "time": "2026-09-11",
+      "areaCode": null,
+      "firstPrice": null,
+      "secondPrice": null,
+      "thirdPrice": "287.56",
+      "fourPrice": "298.61",
+      "fivePrice": "137.58",
+      "sixPrice": "167.01"
+    },
+    {
+      "time": "2026-09-12",
+      "areaCode": null,
+      "firstPrice": null,
+      "secondPrice": null,
+      "thirdPrice": "301.13",
+      "fourPrice": "318.96",
+      "fivePrice": "137.3",
+      "sixPrice": "141.01"
+    },
+    {
+      "time": "2026-09-13",
+      "areaCode": null,
+      "firstPrice": null,
+      "secondPrice": null,
+      "thirdPrice": "326.14",
+      "fourPrice": "430.01",
+      "fivePrice": "107.74",
+      "sixPrice": "124.17"
+    },
+    {
+      "time": "2026-09-14",
+      "areaCode": null,
+      "firstPrice": null,
+      "secondPrice": null,
+      "thirdPrice": "282.26",
+      "fourPrice": "319.74",
+      "fivePrice": "132.8",
+      "sixPrice": "154.42"
+    },
+    {
+      "time": "2026-09-15",
+      "areaCode": null,
+      "firstPrice": "231.59",
+      "secondPrice": "237.57",
+      "thirdPrice": "273.09",
+      "fourPrice": "280.32",
+      "fivePrice": "148.24",
+      "sixPrice": "163.39"
+    },
+    {
+      "time": "2026-09-16",
+      "areaCode": null,
+      "firstPrice": "315.96",
+      "secondPrice": "307.03",
+      "thirdPrice": "340.97",
+      "fourPrice": "326.58",
+      "fivePrice": "235.95",
+      "sixPrice": "253.72"
+    },
+    {
+      "time": "2026-09-17",
+      "areaCode": null,
+      "firstPrice": "240.7",
+      "secondPrice": "251.84",
+      "thirdPrice": "282.11",
+      "fourPrice": "281.8",
+      "fivePrice": "162.81",
+      "sixPrice": "196.26"
+    },
+    {
+      "time": "2026-09-18",
+      "areaCode": null,
+      "firstPrice": "264.08",
+      "secondPrice": "279.34",
+      "thirdPrice": "280.39",
+      "fourPrice": "288.99",
+      "fivePrice": "234.25",
+      "sixPrice": "257.26"
+    },
+    {
+      "time": "2026-09-19",
+      "areaCode": null,
+      "firstPrice": "261.76",
+      "secondPrice": "348.45",
+      "thirdPrice": "295.03",
+      "fourPrice": "384.86",
+      "fivePrice": "165.41",
+      "sixPrice": "240.81"
+    },
+    {
+      "time": "2026-09-20",
+      "areaCode": null,
+      "firstPrice": "384.54",
+      "secondPrice": "376.5",
+      "thirdPrice": "385.84",
+      "fourPrice": "377.12",
+      "fivePrice": "372.6",
+      "sixPrice": "363.84"
+    },
+    {
+      "time": "2026-09-21",
+      "areaCode": null,
+      "firstPrice": "352.17",
+      "secondPrice": "357.1",
+      "thirdPrice": "400.08",
+      "fourPrice": "393.6",
+      "fivePrice": "153.08",
+      "sixPrice": "208.5"
+    },
+    {
+      "time": "2026-09-22",
+      "areaCode": null,
+      "firstPrice": "290.31",
+      "secondPrice": "280.81",
+      "thirdPrice": "338.8",
+      "fourPrice": "330.15",
+      "fivePrice": "144.26",
+      "sixPrice": "146.03"
+    },
+    {
+      "time": "2026-09-23",
+      "areaCode": null,
+      "firstPrice": "345.36",
+      "secondPrice": "314.87",
+      "thirdPrice": "373.36",
+      "fourPrice": "348.86",
+      "fivePrice": "238.58",
+      "sixPrice": "204.79"
+    },
+    {
+      "time": "2026-09-24",
+      "areaCode": null,
+      "firstPrice": "382.51",
+      "secondPrice": "380.77",
+      "thirdPrice": "392.91",
+      "fourPrice": "387.61",
+      "fivePrice": "320.25",
+      "sixPrice": "338.72"
+    },
+    {
+      "time": "2026-09-25",
+      "areaCode": null,
+      "firstPrice": "339.24",
+      "secondPrice": "294.75",
+      "thirdPrice": "362.08",
+      "fourPrice": "320.15",
+      "fivePrice": "249.44",
+      "sixPrice": "213.96"
+    },
+    {
+      "time": "2026-09-26",
+      "areaCode": null,
+      "firstPrice": "248.11",
+      "secondPrice": "252.84",
+      "thirdPrice": "293.98",
+      "fourPrice": "289.98",
+      "fivePrice": "116.78",
+      "sixPrice": "151.5"
+    },
+    {
+      "time": "2026-09-27",
+      "areaCode": null,
+      "firstPrice": "343.2",
+      "secondPrice": "357.4",
+      "thirdPrice": "356.16",
+      "fourPrice": "360.07",
+      "fivePrice": "274.34",
+      "sixPrice": "337.08"
+    },
+    {
+      "time": "2026-09-28",
+      "areaCode": null,
+      "firstPrice": "355.57",
+      "secondPrice": "337.42",
+      "thirdPrice": "368.55",
+      "fourPrice": "353.74",
+      "fivePrice": "289.22",
+      "sixPrice": "263.53"
+    },
+    {
+      "time": "2026-09-29",
+      "areaCode": null,
+      "firstPrice": "423.85",
+      "secondPrice": "413.19",
+      "thirdPrice": "490.92",
+      "fourPrice": "474.11",
+      "fivePrice": "216.27",
+      "sixPrice": "215.72"
+    },
+    {
+      "time": "2026-09-30",
+      "areaCode": null,
+      "firstPrice": "234.0",
+      "secondPrice": "287.98",
+      "thirdPrice": "261.65",
+      "fourPrice": "299.79",
+      "fivePrice": "164.32",
+      "sixPrice": "242.36"
+    },
+    {
+      "time": "2026-10-01",
+      "areaCode": null,
+      "firstPrice": "321.07",
+      "secondPrice": "305.73",
+      "thirdPrice": "380.32",
+      "fourPrice": "377.32",
+      "fivePrice": "150.61",
+      "sixPrice": "124.55"
+    },
+    {
+      "time": "2026-10-02",
+      "areaCode": null,
+      "firstPrice": "219.02",
+      "secondPrice": "227.48",
+      "thirdPrice": "255.89",
+      "fourPrice": "253.34",
+      "fivePrice": "164.59",
+      "sixPrice": "181.77"
+    },
+    {
+      "time": "2026-10-03",
+      "areaCode": null,
+      "firstPrice": "264.94",
+      "secondPrice": "288.85",
+      "thirdPrice": "314.68",
+      "fourPrice": "334.43",
+      "fivePrice": "186.79",
+      "sixPrice": "212.19"
+    },
+    {
+      "time": "2026-10-04",
+      "areaCode": null,
+      "firstPrice": "343.6",
+      "secondPrice": "327.15",
+      "thirdPrice": "407.49",
+      "fourPrice": "395.26",
+      "fivePrice": "156.9",
+      "sixPrice": "139.12"
+    },
+    {
+      "time": "2026-10-05",
+      "areaCode": null,
+      "firstPrice": "323.57",
+      "secondPrice": "366.91",
+      "thirdPrice": "371.74",
+      "fourPrice": "431.86",
+      "fivePrice": "99.17",
+      "sixPrice": "109.45"
+    },
+    {
+      "time": "2026-10-06",
+      "areaCode": null,
+      "firstPrice": "334.43",
+      "secondPrice": "344.9",
+      "thirdPrice": "373.97",
+      "fourPrice": "394.41",
+      "fivePrice": "172.31",
+      "sixPrice": "166.25"
+    },
+    {
+      "time": "2026-10-07",
+      "areaCode": null,
+      "firstPrice": "103.89",
+      "secondPrice": "101.25",
+      "thirdPrice": "117.17",
+      "fourPrice": "114.95",
+      "fivePrice": "79.82",
+      "sixPrice": "76.18"
+    },
+    {
+      "time": "2026-10-08",
+      "areaCode": null,
+      "firstPrice": "297.38",
+      "secondPrice": "344.64",
+      "thirdPrice": "344.88",
+      "fourPrice": "408.49",
+      "fivePrice": "195.31",
+      "sixPrice": "210.29"
+    },
+    {
+      "time": "2026-10-09",
+      "areaCode": null,
+      "firstPrice": "264.25",
+      "secondPrice": "278.37",
+      "thirdPrice": "310.78",
+      "fourPrice": "323.66",
+      "fivePrice": "146.51",
+      "sixPrice": "167.99"
+    },
+    {
+      "time": "2026-10-10",
+      "areaCode": null,
+      "firstPrice": "378.83",
+      "secondPrice": "387.17",
+      "thirdPrice": "433.2",
+      "fourPrice": "445.65",
+      "fivePrice": "158.55",
+      "sixPrice": "172.21"
+    },
+    {
+      "time": "2026-10-11",
+      "areaCode": null,
+      "firstPrice": "294.24",
+      "secondPrice": "313.15",
+      "thirdPrice": "305.22",
+      "fourPrice": "321.39",
+      "fivePrice": "216.42",
+      "sixPrice": "249.53"
+    },
+    {
+      "time": "2026-10-12",
+      "areaCode": null,
+      "firstPrice": "320.5",
+      "secondPrice": "344.77",
+      "thirdPrice": "343.24",
+      "fourPrice": "368.1",
+      "fivePrice": "198.47",
+      "sixPrice": "246.7"
+    },
+    {
+      "time": "2026-10-13",
+      "areaCode": null,
+      "firstPrice": "300.46",
+      "secondPrice": "332.45",
+      "thirdPrice": "335.05",
+      "fourPrice": "361.5",
+      "fivePrice": "128.64",
+      "sixPrice": "112.58"
+    },
+    {
+      "time": "2026-10-14",
+      "areaCode": null,
+      "firstPrice": "248.48",
+      "secondPrice": "218.14",
+      "thirdPrice": "287.78",
+      "fourPrice": "261.4",
+      "fivePrice": "148.13",
+      "sixPrice": "113.91"
+    },
+    {
+      "time": "2026-10-15",
+      "areaCode": null,
+      "firstPrice": "350.88",
+      "secondPrice": "388.99",
+      "thirdPrice": "383.27",
+      "fourPrice": "432.11",
+      "fivePrice": "197.68",
+      "sixPrice": "200.34"
+    },
+    {
+      "time": "2026-10-16",
+      "areaCode": null,
+      "firstPrice": "332.85",
+      "secondPrice": "317.9",
+      "thirdPrice": "325.98",
+      "fourPrice": "318.77",
+      "fivePrice": "333.87",
+      "sixPrice": "289.51"
+    },
+    {
+      "time": "2026-10-17",
+      "areaCode": null,
+      "firstPrice": "297.59",
+      "secondPrice": "237.28",
+      "thirdPrice": "293.44",
+      "fourPrice": "240.9",
+      "fivePrice": "290.06",
+      "sixPrice": "219.47"
+    },
+    {
+      "time": "2026-10-18",
+      "areaCode": null,
+      "firstPrice": "350.69",
+      "secondPrice": "272.54",
+      "thirdPrice": "370.93",
+      "fourPrice": "302.84",
+      "fivePrice": "276.77",
+      "sixPrice": "188.59"
+    },
+    {
+      "time": "2026-10-19",
+      "areaCode": null,
+      "firstPrice": "288.08",
+      "secondPrice": "250.71",
+      "thirdPrice": "309.61",
+      "fourPrice": "280.52",
+      "fivePrice": "204.38",
+      "sixPrice": "151.76"
+    },
+    {
+      "time": "2026-10-20",
+      "areaCode": null,
+      "firstPrice": "291.15",
+      "secondPrice": "292.21",
+      "thirdPrice": "321.45",
+      "fourPrice": "309.93",
+      "fivePrice": "224.05",
+      "sixPrice": "245.04"
+    },
+    {
+      "time": "2026-10-21",
+      "areaCode": null,
+      "firstPrice": "325.6",
+      "secondPrice": "308.63",
+      "thirdPrice": "375.29",
+      "fourPrice": "359.8",
+      "fivePrice": "183.24",
+      "sixPrice": "179.47"
+    },
+    {
+      "time": "2026-10-22",
+      "areaCode": null,
+      "firstPrice": "342.24",
+      "secondPrice": "335.29",
+      "thirdPrice": "354.99",
+      "fourPrice": "345.58",
+      "fivePrice": "289.01",
+      "sixPrice": "294.43"
+    },
+    {
+      "time": "2026-10-23",
+      "areaCode": null,
+      "firstPrice": "289.16",
+      "secondPrice": "314.4",
+      "thirdPrice": "321.49",
+      "fourPrice": "358.17",
+      "fivePrice": "219.21",
+      "sixPrice": "222.08"
+    },
+    {
+      "time": "2026-10-24",
+      "areaCode": null,
+      "firstPrice": "358.59",
+      "secondPrice": "394.01",
+      "thirdPrice": "365.15",
+      "fourPrice": "394.71",
+      "fivePrice": "316.69",
+      "sixPrice": "375.49"
+    },
+    {
+      "time": "2026-10-25",
+      "areaCode": null,
+      "firstPrice": "359.51",
+      "secondPrice": "358.79",
+      "thirdPrice": "358.05",
+      "fourPrice": "357.77",
+      "fivePrice": "350.34",
+      "sixPrice": "342.44"
+    },
+    {
+      "time": "2026-10-26",
+      "areaCode": null,
+      "firstPrice": "346.07",
+      "secondPrice": "340.76",
+      "thirdPrice": "360.29",
+      "fourPrice": "356.06",
+      "fivePrice": "288.15",
+      "sixPrice": "272.62"
+    },
+    {
+      "time": "2026-10-27",
+      "areaCode": null,
+      "firstPrice": "329.33",
+      "secondPrice": "304.06",
+      "thirdPrice": "350.43",
+      "fourPrice": "338.51",
+      "fivePrice": "235.91",
+      "sixPrice": "175.24"
+    },
+    {
+      "time": "2026-10-28",
+      "areaCode": null,
+      "firstPrice": "319.19",
+      "secondPrice": "289.08",
+      "thirdPrice": "326.87",
+      "fourPrice": "297.87",
+      "fivePrice": "275.23",
+      "sixPrice": "246.84"
+    },
+    {
+      "time": "2026-10-29",
+      "areaCode": null,
+      "firstPrice": "228.3",
+      "secondPrice": "277.4",
+      "thirdPrice": "269.11",
+      "fourPrice": "333.47",
+      "fivePrice": "138.78",
+      "sixPrice": "160.82"
+    },
+    {
+      "time": "2026-10-30",
+      "areaCode": null,
+      "firstPrice": "298.02",
+      "secondPrice": "286.24",
+      "thirdPrice": "339.74",
+      "fourPrice": "344.18",
+      "fivePrice": "188.42",
+      "sixPrice": "158.66"
+    },
+    {
+      "time": "2026-10-31",
+      "areaCode": null,
+      "firstPrice": "326.95",
+      "secondPrice": "263.12",
+      "thirdPrice": "326.87",
+      "fourPrice": "271.87",
+      "fivePrice": "314.89",
+      "sixPrice": "233.46"
+    },
+    {
+      "time": "2026-11-01",
+      "areaCode": null,
+      "firstPrice": "209.15",
+      "secondPrice": "208.04",
+      "thirdPrice": "240.75",
+      "fourPrice": "232.89",
+      "fivePrice": "140.5",
+      "sixPrice": "148.86"
+    },
+    {
+      "time": "2026-11-02",
+      "areaCode": null,
+      "firstPrice": "335.89",
+      "secondPrice": "356.09",
+      "thirdPrice": "368.42",
+      "fourPrice": "372.69",
+      "fivePrice": "224.42",
+      "sixPrice": "282.69"
+    },
+    {
+      "time": "2026-11-03",
+      "areaCode": null,
+      "firstPrice": "366.68",
+      "secondPrice": "359.16",
+      "thirdPrice": "379.49",
+      "fourPrice": "370.04",
+      "fivePrice": "286.55",
+      "sixPrice": "282.31"
+    },
+    {
+      "time": "2026-11-04",
+      "areaCode": null,
+      "firstPrice": "323.96",
+      "secondPrice": "296.62",
+      "thirdPrice": "356.25",
+      "fourPrice": "319.35",
+      "fivePrice": "219.93",
+      "sixPrice": "223.46"
+    },
+    {
+      "time": "2026-11-05",
+      "areaCode": null,
+      "firstPrice": "325.24",
+      "secondPrice": "326.63",
+      "thirdPrice": "366.11",
+      "fourPrice": "367.39",
+      "fivePrice": "179.42",
+      "sixPrice": "181.02"
+    },
+    {
+      "time": "2026-11-06",
+      "areaCode": null,
+      "firstPrice": "308.65",
+      "secondPrice": "298.07",
+      "thirdPrice": "347.04",
+      "fourPrice": "342.36",
+      "fivePrice": "177.21",
+      "sixPrice": "166.34"
+    },
+    {
+      "time": "2026-11-07",
+      "areaCode": null,
+      "firstPrice": "354.72",
+      "secondPrice": "349.98",
+      "thirdPrice": "354.59",
+      "fourPrice": "353.27",
+      "fivePrice": "350.02",
+      "sixPrice": "333.3"
+    },
+    {
+      "time": "2026-11-08",
+      "areaCode": null,
+      "firstPrice": "273.55",
+      "secondPrice": "259.46",
+      "thirdPrice": "305.78",
+      "fourPrice": "293.83",
+      "fivePrice": "206.96",
+      "sixPrice": "192.06"
+    },
+    {
+      "time": "2026-11-09",
+      "areaCode": null,
+      "firstPrice": "293.11",
+      "secondPrice": "308.74",
+      "thirdPrice": "327.57",
+      "fourPrice": "354.76",
+      "fivePrice": "169.24",
+      "sixPrice": "163.95"
+    },
+    {
+      "time": "2026-11-10",
+      "areaCode": null,
+      "firstPrice": "296.77",
+      "secondPrice": "293.66",
+      "thirdPrice": "328.96",
+      "fourPrice": "335.71",
+      "fivePrice": "183.79",
+      "sixPrice": "175.11"
+    },
+    {
+      "time": "2026-11-11",
+      "areaCode": null,
+      "firstPrice": "346.97",
+      "secondPrice": "342.88",
+      "thirdPrice": "388.53",
+      "fourPrice": "395.0",
+      "fivePrice": "185.82",
+      "sixPrice": "170.28"
+    },
+    {
+      "time": "2026-11-12",
+      "areaCode": null,
+      "firstPrice": "376.52",
+      "secondPrice": "348.26",
+      "thirdPrice": "407.87",
+      "fourPrice": "385.74",
+      "fivePrice": "206.39",
+      "sixPrice": "148.24"
+    },
+    {
+      "time": "2026-11-13",
+      "areaCode": null,
+      "firstPrice": "319.66",
+      "secondPrice": "321.63",
+      "thirdPrice": "352.85",
+      "fourPrice": "360.32",
+      "fivePrice": "132.83",
+      "sixPrice": "107.58"
+    },
+    {
+      "time": "2026-11-14",
+      "areaCode": null,
+      "firstPrice": "291.56",
+      "secondPrice": "284.49",
+      "thirdPrice": "322.97",
+      "fourPrice": "316.43",
+      "fivePrice": "141.5",
+      "sixPrice": "144.02"
+    },
+    {
+      "time": "2026-11-15",
+      "areaCode": null,
+      "firstPrice": "368.21",
+      "secondPrice": "335.62",
+      "thirdPrice": "368.08",
+      "fourPrice": "333.08",
+      "fivePrice": "368.68",
+      "sixPrice": "334.32"
+    },
+    {
+      "time": "2026-11-16",
+      "areaCode": null,
+      "firstPrice": "378.83",
+      "secondPrice": "378.95",
+      "thirdPrice": "381.99",
+      "fourPrice": "380.76",
+      "fivePrice": "329.82",
+      "sixPrice": "338.5"
+    },
+    {
+      "time": "2026-11-17",
+      "areaCode": null,
+      "firstPrice": "368.78",
+      "secondPrice": "371.74",
+      "thirdPrice": "370.59",
+      "fourPrice": "374.56",
+      "fivePrice": "354.53",
+      "sixPrice": "344.34"
+    },
+    {
+      "time": "2026-11-18",
+      "areaCode": null,
+      "firstPrice": "242.68",
+      "secondPrice": "274.39",
+      "thirdPrice": "277.98",
+      "fourPrice": "310.58",
+      "fivePrice": "140.45",
+      "sixPrice": "168.57"
+    },
+    {
+      "time": "2026-11-19",
+      "areaCode": null,
+      "firstPrice": "204.5",
+      "secondPrice": "206.49",
+      "thirdPrice": "228.99",
+      "fourPrice": "231.77",
+      "fivePrice": "138.91",
+      "sixPrice": "140.82"
+    },
+    {
+      "time": "2026-11-20",
+      "areaCode": null,
+      "firstPrice": "330.56",
+      "secondPrice": "324.04",
+      "thirdPrice": "369.26",
+      "fourPrice": "367.06",
+      "fivePrice": "213.97",
+      "sixPrice": "203.31"
+    },
+    {
+      "time": "2026-11-21",
+      "areaCode": null,
+      "firstPrice": "295.0",
+      "secondPrice": "300.55",
+      "thirdPrice": "327.68",
+      "fourPrice": "342.61",
+      "fivePrice": "145.42",
+      "sixPrice": "119.0"
+    },
+    {
+      "time": "2026-11-22",
+      "areaCode": null,
+      "firstPrice": "215.15",
+      "secondPrice": "220.56",
+      "thirdPrice": "239.84",
+      "fourPrice": "249.46",
+      "fivePrice": "140.77",
+      "sixPrice": "140.55"
+    },
+    {
+      "time": "2026-11-23",
+      "areaCode": null,
+      "firstPrice": "260.5",
+      "secondPrice": "270.29",
+      "thirdPrice": "291.22",
+      "fourPrice": "301.65",
+      "fivePrice": "170.61",
+      "sixPrice": "174.53"
+    },
+    {
+      "time": "2026-11-24",
+      "areaCode": null,
+      "firstPrice": "327.91",
+      "secondPrice": "280.51",
+      "thirdPrice": "366.18",
+      "fourPrice": "316.5",
+      "fivePrice": "187.26",
+      "sixPrice": "161.57"
+    },
+    {
+      "time": "2026-11-25",
+      "areaCode": null,
+      "firstPrice": "271.27",
+      "secondPrice": "280.62",
+      "thirdPrice": "300.11",
+      "fourPrice": "317.21",
+      "fivePrice": "205.15",
+      "sixPrice": "199.76"
     }
   ],
   "sourcePage": "https://snpx.com.cn/#/home/marketData/transactionData/spotmarketsection",

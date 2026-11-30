@@ -1,0 +1,47 @@
+{
+  "directoryCheckedAt": "2026-11-13T23:54:42+08:00",
+  "directoryLatestListedMonth": "2026-10",
+  "directoryEntryCount": 8,
+  "directoryRecheckScope": "当前获准Chrome进入市场运营→交易组织及出清→新能源实时现货月度出清均价（月），完整读取7条公开目录；最新仍为2026年9月，未见2026年10月记录。",
+  "verifiedAt": "2026-11-13T23:54:42+08:00",
+  "verificationMethod": "Scrapling StealthySession（真实 Chrome）通过站点动态风控后，按「市场运营→交易组织及出清→新能源实时现货月度出清均价（月）」逐级进入目录，读取8条列表并打开2026年10月条目；下载官方PDF原件（fileId=nc47916a…）并用 Ghostscript 提取正文数值。目录复查时间与正文核验时间分别记录。",
+  "rows": [
+    {
+      "month": "2026-08",
+      "publishedAt": "2026-09-04",
+      "bodyVerifiedAt": "2026-10-12T10:35:48+08:00",
+      "title": "2026年8月省内现货实时市场新能源出清加权均价",
+      "windRealTimeWeighted": 207.479,
+      "solarRealTimeWeighted": 92.095,
+      "unit": "元/MWh",
+      "sourceUrl": "https://pmos.sn.sgcc.com.cn/pxf-settlement-outnetpub/#/pxf-settlement-outnetpub/unstructedInfo?flag=1&eventContent=%E4%BF%A1%E6%81%AF%E6%8A%AB%E9%9C%B2-%E7%BB%BC%E5%90%88%E6%9F%A5%E8%AF%A2-%E6%96%87%E4%BB%B6%E9%A2%84%E8%A7%88&fileId=n76b77fa9353d4ef5ab7b41b7f65f78f7",
+      "fileId": "n76b77fa9353d4ef5ab7b41b7f65f78f7",
+      "role": "官方月度独立核验，不能替代或反推每日主序列"
+    },
+    {
+      "month": "2026-09",
+      "publishedAt": "2026-10-13",
+      "bodyVerifiedAt": "2026-10-19T10:42:22+08:00",
+      "title": "2026年9月省内现货实时市场新能源出清加权均价",
+      "windRealTimeWeighted": 312.898,
+      "solarRealTimeWeighted": 154.208,
+      "unit": "元/MWh",
+      "sourceUrl": "https://pmos.sn.sgcc.com.cn/pxf-settlement-outnetpub/#/pxf-settlement-outnetpub/unstructedInfo?flag=1&eventContent=%E4%BF%A1%E6%81%AF%E6%8A%AB%E9%9C%B2-%E7%BB%BC%E5%90%88%E6%9F%A5%E8%AF%A2-%E9%A6%96%E9%A1%B5%E6%96%87%E4%BB%B6%E9%A2%84%E8%A7%88&fileId=ne9e634af12a147b28c382bf8e04e90aa",
+      "fileId": "ne9e634af12a147b28c382bf8e04e90aa",
+      "role": "官方月度独立核验，不能替代或反推每日主序列"
+    },
+    {
+      "month": "2026-10",
+      "publishedAt": "2026-11-06",
+      "bodyVerifiedAt": "2026-11-13T23:54:42+08:00",
+      "title": "2026年10月现货实时市场新能源出清加权均价",
+      "windRealTimeWeighted": 284.297,
+      "solarRealTimeWeighted": 104.482,
+      "unit": "元/MWh",
+      "sourceUrl": "https://pmos.sn.sgcc.com.cn/pxf-settlement-outnetpub/#/pxf-settlement-outnetpub/unstructedInfo?flag=1&eventContent=%E4%BF%A1%E6%81%AF%E6%8A%AB%E9%9C%B2-%E7%BB%BC%E5%90%88%E6%9F%A5%E8%AF%A2-%E6%96%87%E4%BB%B6%E9%A2%84%E8%A7%88&fileId=nc47916a0f4b7482e883b3c57a17fdb91",
+      "fileId": "nc47916a0f4b7482e883b3c57a17fdb91",
+      "originalPdfArchived": "tools/scrapling/out/pmos_nc47916a0f4b7482e883b3c57a17fdb91.pdf",
+      "role": "官方月度独立核验，不能替代或反推每日主序列"
+    }
+  ]
+}

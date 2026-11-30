@@ -5,11 +5,15 @@ from pathlib import Path
 
 ROOT = Path("/Users/ly/.codex/.chatgpt-projects/g-p-6a662011fd208191a478f322f4d45a52/site")
 DATA_DIR = ROOT / "public" / "data"
+MANIFEST = DATA_DIR / "data_manifest.json"
 CSS_PATH = Path("/Users/ly/WorkBuddy/2026-07-27-23-31-38/output/apple.css")
 OUT_HTML = Path("/Users/ly/WorkBuddy/2026-07-27-23-31-38/output/index.html")
 OUT_DATA_DIR = OUT_HTML.parent / "data"
 OUT_DOWNLOAD_DIR = OUT_HTML.parent / "downloads"
 WORKBOOK = DATA_DIR.parent / "downloads" / "陕西现货市场每日出清价格跟踪_2025至今_含风光分项.xlsx"
+
+with open(MANIFEST, "r", encoding="utf-8") as f:
+    manifest = json.load(f)
 
 with open(DATA_DIR / "snpx_spot_history.json", "r", encoding="utf-8") as f:
     official_raw = f.read()
@@ -703,13 +707,12 @@ OUT_DOWNLOAD_DIR.mkdir(parents=True, exist_ok=True)
 with open(OUT_HTML, "w", encoding="utf-8") as f:
     f.write(html_final)
 
-for name in [
-    "snpx_spot_history.json",
-    "wechat_wind_solar_prices.json",
-    "data_snapshot.json",
-]:
-    shutil.copy2(DATA_DIR / name, OUT_DATA_DIR / name)
-shutil.copy2(WORKBOOK, OUT_DOWNLOAD_DIR / WORKBOOK.name)
+for relative_name in manifest.get("files", {}):
+    source = ROOT / "public" / relative_name
+    target = OUT_HTML.parent / relative_name
+    target.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(source, target)
+shutil.copy2(MANIFEST, OUT_DATA_DIR / MANIFEST.name)
 shutil.copy2(WORKBOOK, OUT_HTML.parent / WORKBOOK.name)
 
 print(f"Wrote {OUT_HTML}")

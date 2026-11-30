@@ -8,7 +8,8 @@ workbook_name="陕西现货市场每日出清价格跟踪_2025至今_含风光�
 npm --prefix "$site_root" run sync:data
 npm --prefix "$site_root" test
 
-if cmp -s "$site_root/public/data/snpx_spot_history.json" "$publish_root/data/snpx_spot_history.json" \
+if cmp -s "$site_root/public/data/data_manifest.json" "$publish_root/data/data_manifest.json" \
+  && cmp -s "$site_root/public/data/snpx_spot_history.json" "$publish_root/data/snpx_spot_history.json" \
   && cmp -s "$site_root/public/data/wechat_wind_solar_prices.json" "$publish_root/data/wechat_wind_solar_prices.json" \
   && cmp -s "$site_root/public/downloads/$workbook_name" "$publish_root/downloads/$workbook_name"; then
   print "No verified data or workbook changes; skipping Git deployment."
@@ -29,6 +30,8 @@ git -C "$publish_root" add \
   index.html \
   data \
   downloads \
+  build_html.py \
+  publish_verified_update.sh \
   "$workbook_name"
 
 if git -C "$publish_root" diff --cached --quiet; then
