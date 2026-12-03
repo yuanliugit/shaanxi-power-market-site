@@ -1,5 +1,5 @@
 {
-  "extractedAt": "2026-11-27T02:49:18.582682Z",
+  "extractedAt": "2026-12-03T02:31:51.604680Z",
   "calls": [
     {
       "bizDay": "2025-01-14",
@@ -681,6 +681,16 @@
     },
     {
       "bizDay": "2026-11-25",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-11-30",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-12-01",
       "code": 200,
       "count": 15
     }
@@ -7625,6 +7635,66 @@
       "fourPrice": "317.21",
       "fivePrice": "205.15",
       "sixPrice": "199.76"
+    },
+    {
+      "time": "2026-11-26",
+      "areaCode": null,
+      "firstPrice": "333.52",
+      "secondPrice": "301.65",
+      "thirdPrice": "369.22",
+      "fourPrice": "334.57",
+      "fivePrice": "263.36",
+      "sixPrice": "238.31"
+    },
+    {
+      "time": "2026-11-27",
+      "areaCode": null,
+      "firstPrice": "195.57",
+      "secondPrice": "311.81",
+      "thirdPrice": "221.38",
+      "fourPrice": "351.62",
+      "fivePrice": "138.99",
+      "sixPrice": "221.75"
+    },
+    {
+      "time": "2026-11-28",
+      "areaCode": null,
+      "firstPrice": "189.78",
+      "secondPrice": "231.04",
+      "thirdPrice": "216.61",
+      "fourPrice": "267.08",
+      "fivePrice": "113.07",
+      "sixPrice": "140.64"
+    },
+    {
+      "time": "2026-11-29",
+      "areaCode": null,
+      "firstPrice": "139.37",
+      "secondPrice": "173.8",
+      "thirdPrice": "167.38",
+      "fourPrice": "201.46",
+      "fivePrice": "65.73",
+      "sixPrice": "105.93"
+    },
+    {
+      "time": "2026-11-30",
+      "areaCode": null,
+      "firstPrice": "187.95",
+      "secondPrice": "159.96",
+      "thirdPrice": "221.69",
+      "fourPrice": "194.89",
+      "fivePrice": "72.29",
+      "sixPrice": "54.83"
+    },
+    {
+      "time": "2026-12-01",
+      "areaCode": null,
+      "firstPrice": "215.24",
+      "secondPrice": "292.3",
+      "thirdPrice": "241.14",
+      "fourPrice": "328.66",
+      "fivePrice": "141.24",
+      "sixPrice": "181.91"
     }
   ],
   "sourcePage": "https://snpx.com.cn/#/home/marketData/transactionData/spotmarketsection",

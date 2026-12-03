@@ -1,5 +1,5 @@
 {
-  "extractedAt": "2026-11-27T02:49:18.582682Z",
+  "extractedAt": "2026-12-03T02:31:51.604680Z",
   "sourcePage": "https://snpx.com.cn/#/home/marketData/transactionData/spotmarketsection",
   "endpoint": "/sso-portal/large/screen/statistic/v2/greenSpotTradingOverview",
   "mapping": {
@@ -689,6 +689,16 @@
     },
     {
       "bizDay": "2026-11-25",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-11-30",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-12-01",
       "code": 200,
       "count": 15
     }
@@ -6245,6 +6255,54 @@
       "secondPower": "2039585.31",
       "firstPrice": "271.27",
       "secondPrice": "280.62"
+    },
+    {
+      "time": "2026-11-26",
+      "areaCode": null,
+      "firstPower": "2073298.17",
+      "secondPower": "2098028.4",
+      "firstPrice": "333.52",
+      "secondPrice": "301.65"
+    },
+    {
+      "time": "2026-11-27",
+      "areaCode": null,
+      "firstPower": "1974962.81",
+      "secondPower": "2049974.28",
+      "firstPrice": "195.57",
+      "secondPrice": "311.81"
+    },
+    {
+      "time": "2026-11-28",
+      "areaCode": null,
+      "firstPower": "1909910.41",
+      "secondPower": "1975166.49",
+      "firstPrice": "189.78",
+      "secondPrice": "231.04"
+    },
+    {
+      "time": "2026-11-29",
+      "areaCode": null,
+      "firstPower": "1902179.85",
+      "secondPower": "1930856.77",
+      "firstPrice": "139.37",
+      "secondPrice": "173.8"
+    },
+    {
+      "time": "2026-11-30",
+      "areaCode": null,
+      "firstPower": "1961306.77",
+      "secondPower": "1952592.69",
+      "firstPrice": "187.95",
+      "secondPrice": "159.96"
+    },
+    {
+      "time": "2026-12-01",
+      "areaCode": null,
+      "firstPower": "2167839.04",
+      "secondPower": "2264739.37",
+      "firstPrice": "215.24",
+      "secondPrice": "292.3"
     }
   ]
 }

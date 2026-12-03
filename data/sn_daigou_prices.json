@@ -8254,13 +8254,752 @@
         "renewableDiff": 0.0,
         "otherDerived": 0.006
       }
+    },
+    {
+      "month": "2026-12",
+      "execMonth": "2026-12",
+      "published": "2026-11-30",
+      "pages": 5,
+      "article": "http://www.sn.sgcc.com.cn/xxgk/zdgkxxnr/zdgkxxnr_311/876017149689925.shtml",
+      "pdf": "/Users/ly/Documents/deepseek-harness/default-workspace/out/sn-sgcc/陕西代理购电电价表_2026-12.pdf",
+      "regular": {
+        "nonYulin": [
+          {
+            "energyPrice": 0.711225,
+            "transmission": 0.2297,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.004265,
+            "peak": 0.939145,
+            "flat": 0.711225,
+            "valley": 0.483305,
+            "kind": "single",
+            "voltage": "不满1千伏",
+            "wholesalePurchasePrice": 0.3256,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.689725,
+            "transmission": 0.2082,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 0.982765,
+            "peak": 0.917645,
+            "flat": 0.689725,
+            "valley": 0.461805,
+            "kind": "single",
+            "voltage": "1-10(20)千伏",
+            "wholesalePurchasePrice": 0.3256,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.668225,
+            "transmission": 0.1867,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 0.961265,
+            "peak": 0.896145,
+            "flat": 0.668225,
+            "valley": 0.440305,
+            "kind": "single",
+            "voltage": "35千伏",
+            "wholesalePurchasePrice": 0.3256,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.641725,
+            "transmission": 0.1602,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 0.934765,
+            "peak": 0.869645,
+            "flat": 0.641725,
+            "valley": 0.413805,
+            "kind": "single",
+            "voltage": "110千伏",
+            "wholesalePurchasePrice": 0.3256,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.629725,
+            "transmission": 0.1482,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 0.922765,
+            "peak": 0.857645,
+            "flat": 0.629725,
+            "valley": 0.401805,
+            "kind": "single",
+            "voltage": "220千伏及以上",
+            "wholesalePurchasePrice": 0.3256,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.608625,
+            "transmission": 0.1271,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 0.901665,
+            "peak": 0.836545,
+            "flat": 0.608625,
+            "valley": 0.380705,
+            "maxDemand": 37.6,
+            "transformerCapacity": 23.5,
+            "kind": "twoPart",
+            "voltage": "1-10(20)千伏",
+            "wholesalePurchasePrice": 0.3256,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.587625,
+            "transmission": 0.1061,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 0.880665,
+            "peak": 0.815545,
+            "flat": 0.587625,
+            "valley": 0.359705,
+            "maxDemand": 37.6,
+            "transformerCapacity": 23.5,
+            "kind": "twoPart",
+            "voltage": "35千伏",
+            "wholesalePurchasePrice": 0.3256,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.567625,
+            "transmission": 0.0861,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 0.860665,
+            "peak": 0.795545,
+            "flat": 0.567625,
+            "valley": 0.339705,
+            "maxDemand": 32.8,
+            "transformerCapacity": 20.5,
+            "kind": "twoPart",
+            "voltage": "110千伏",
+            "wholesalePurchasePrice": 0.3256,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.554625,
+            "transmission": 0.0731,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 0.847665,
+            "peak": 0.782545,
+            "flat": 0.554625,
+            "valley": 0.326705,
+            "maxDemand": 32.8,
+            "transformerCapacity": 20.5,
+            "kind": "twoPart",
+            "voltage": "220（330）千伏",
+            "wholesalePurchasePrice": 0.3256,
+            "lineLossPrice": 0.0147
+          }
+        ],
+        "yulin": [
+          {
+            "energyPrice": 0.711225,
+            "transmission": 0.2297,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.004265,
+            "peak": 0.939145,
+            "flat": 0.711225,
+            "valley": 0.483305,
+            "kind": "single",
+            "voltage": "不满1千伏",
+            "wholesalePurchasePrice": 0.3256,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.689725,
+            "transmission": 0.2082,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 0.982765,
+            "peak": 0.917645,
+            "flat": 0.689725,
+            "valley": 0.461805,
+            "kind": "single",
+            "voltage": "1-10(20)千伏",
+            "wholesalePurchasePrice": 0.3256,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.668225,
+            "transmission": 0.1867,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 0.961265,
+            "peak": 0.896145,
+            "flat": 0.668225,
+            "valley": 0.440305,
+            "kind": "single",
+            "voltage": "35千伏",
+            "wholesalePurchasePrice": 0.3256,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.641725,
+            "transmission": 0.1602,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 0.934765,
+            "peak": 0.869645,
+            "flat": 0.641725,
+            "valley": 0.413805,
+            "kind": "single",
+            "voltage": "110千伏",
+            "wholesalePurchasePrice": 0.3256,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.629725,
+            "transmission": 0.1482,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 0.922765,
+            "peak": 0.857645,
+            "flat": 0.629725,
+            "valley": 0.401805,
+            "kind": "single",
+            "voltage": "220千伏及以上",
+            "wholesalePurchasePrice": 0.3256,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.589825,
+            "transmission": 0.1083,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 0.882865,
+            "peak": 0.817745,
+            "flat": 0.589825,
+            "valley": 0.361905,
+            "maxDemand": 37.6,
+            "transformerCapacity": 23.5,
+            "kind": "twoPart",
+            "voltage": "1-10(20)千伏",
+            "wholesalePurchasePrice": 0.3256,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.568825,
+            "transmission": 0.0873,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 0.861865,
+            "peak": 0.796745,
+            "flat": 0.568825,
+            "valley": 0.340905,
+            "maxDemand": 37.6,
+            "transformerCapacity": 23.5,
+            "kind": "twoPart",
+            "voltage": "35千伏",
+            "wholesalePurchasePrice": 0.3256,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.548825,
+            "transmission": 0.0673,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 0.841865,
+            "peak": 0.776745,
+            "flat": 0.548825,
+            "valley": 0.320905,
+            "maxDemand": 32.8,
+            "transformerCapacity": 20.5,
+            "kind": "twoPart",
+            "voltage": "110千伏",
+            "wholesalePurchasePrice": 0.3256,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.535825,
+            "transmission": 0.0543,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 0.828865,
+            "peak": 0.763745,
+            "flat": 0.535825,
+            "valley": 0.307905,
+            "maxDemand": 32.8,
+            "transformerCapacity": 20.5,
+            "kind": "twoPart",
+            "voltage": "220（330）千伏",
+            "wholesalePurchasePrice": 0.3256,
+            "lineLossPrice": 0.0147
+          }
+        ]
+      },
+      "onePointFive": {
+        "nonYulin": [
+          {
+            "energyPrice": 0.874025,
+            "transmission": 0.2297,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.313585,
+            "peak": 1.215905,
+            "flat": 0.874025,
+            "valley": 0.532145,
+            "kind": "single",
+            "voltage": "不满1千伏",
+            "wholesalePurchasePrice": 0.4884,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.852525,
+            "transmission": 0.2082,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.292085,
+            "peak": 1.194405,
+            "flat": 0.852525,
+            "valley": 0.510645,
+            "kind": "single",
+            "voltage": "1-10(20)千伏",
+            "wholesalePurchasePrice": 0.4884,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.831025,
+            "transmission": 0.1867,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.270585,
+            "peak": 1.172905,
+            "flat": 0.831025,
+            "valley": 0.489145,
+            "kind": "single",
+            "voltage": "35千伏",
+            "wholesalePurchasePrice": 0.4884,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.804525,
+            "transmission": 0.1602,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.244085,
+            "peak": 1.146405,
+            "flat": 0.804525,
+            "valley": 0.462645,
+            "kind": "single",
+            "voltage": "110千伏",
+            "wholesalePurchasePrice": 0.4884,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.792525,
+            "transmission": 0.1482,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.232085,
+            "peak": 1.134405,
+            "flat": 0.792525,
+            "valley": 0.450645,
+            "kind": "single",
+            "voltage": "220千伏及以上",
+            "wholesalePurchasePrice": 0.4884,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.771425,
+            "transmission": 0.1271,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.210985,
+            "peak": 1.113305,
+            "flat": 0.771425,
+            "valley": 0.429545,
+            "maxDemand": 37.6,
+            "transformerCapacity": 23.5,
+            "kind": "twoPart",
+            "voltage": "1-10(20)千伏",
+            "wholesalePurchasePrice": 0.4884,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.750425,
+            "transmission": 0.1061,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.189985,
+            "peak": 1.092305,
+            "flat": 0.750425,
+            "valley": 0.408545,
+            "maxDemand": 37.6,
+            "transformerCapacity": 23.5,
+            "kind": "twoPart",
+            "voltage": "35千伏",
+            "wholesalePurchasePrice": 0.4884,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.730425,
+            "transmission": 0.0861,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.169985,
+            "peak": 1.072305,
+            "flat": 0.730425,
+            "valley": 0.388545,
+            "maxDemand": 32.8,
+            "transformerCapacity": 20.5,
+            "kind": "twoPart",
+            "voltage": "110千伏",
+            "wholesalePurchasePrice": 0.4884,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.717425,
+            "transmission": 0.0731,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.156985,
+            "peak": 1.059305,
+            "flat": 0.717425,
+            "valley": 0.375545,
+            "maxDemand": 32.8,
+            "transformerCapacity": 20.5,
+            "kind": "twoPart",
+            "voltage": "220（330）千伏",
+            "wholesalePurchasePrice": 0.4884,
+            "lineLossPrice": 0.0147
+          }
+        ],
+        "yulin": [
+          {
+            "energyPrice": 0.874025,
+            "transmission": 0.2297,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.313585,
+            "peak": 1.215905,
+            "flat": 0.874025,
+            "valley": 0.532145,
+            "kind": "single",
+            "voltage": "不满1千伏",
+            "wholesalePurchasePrice": 0.4884,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.852525,
+            "transmission": 0.2082,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.292085,
+            "peak": 1.194405,
+            "flat": 0.852525,
+            "valley": 0.510645,
+            "kind": "single",
+            "voltage": "1-10(20)千伏",
+            "wholesalePurchasePrice": 0.4884,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.831025,
+            "transmission": 0.1867,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.270585,
+            "peak": 1.172905,
+            "flat": 0.831025,
+            "valley": 0.489145,
+            "kind": "single",
+            "voltage": "35千伏",
+            "wholesalePurchasePrice": 0.4884,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.804525,
+            "transmission": 0.1602,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.244085,
+            "peak": 1.146405,
+            "flat": 0.804525,
+            "valley": 0.462645,
+            "kind": "single",
+            "voltage": "110千伏",
+            "wholesalePurchasePrice": 0.4884,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.792525,
+            "transmission": 0.1482,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.232085,
+            "peak": 1.134405,
+            "flat": 0.792525,
+            "valley": 0.450645,
+            "kind": "single",
+            "voltage": "220千伏及以上",
+            "wholesalePurchasePrice": 0.4884,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.752625,
+            "transmission": 0.1083,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.192185,
+            "peak": 1.094505,
+            "flat": 0.752625,
+            "valley": 0.410745,
+            "maxDemand": 37.6,
+            "transformerCapacity": 23.5,
+            "kind": "twoPart",
+            "voltage": "1-10(20)千伏",
+            "wholesalePurchasePrice": 0.4884,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.731625,
+            "transmission": 0.0873,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.171185,
+            "peak": 1.073505,
+            "flat": 0.731625,
+            "valley": 0.389745,
+            "maxDemand": 37.6,
+            "transformerCapacity": 23.5,
+            "kind": "twoPart",
+            "voltage": "35千伏",
+            "wholesalePurchasePrice": 0.4884,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.711625,
+            "transmission": 0.0673,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.151185,
+            "peak": 1.053505,
+            "flat": 0.711625,
+            "valley": 0.369745,
+            "maxDemand": 32.8,
+            "transformerCapacity": 20.5,
+            "kind": "twoPart",
+            "voltage": "110千伏",
+            "wholesalePurchasePrice": 0.4884,
+            "lineLossPrice": 0.0147
+          },
+          {
+            "energyPrice": 0.698625,
+            "transmission": 0.0543,
+            "systemOperation": 0.1149,
+            "govFund": 0.026325,
+            "sharp": 1.138185,
+            "peak": 1.040505,
+            "flat": 0.698625,
+            "valley": 0.356745,
+            "maxDemand": 32.8,
+            "transformerCapacity": 20.5,
+            "kind": "twoPart",
+            "voltage": "220（330）千伏",
+            "wholesalePurchasePrice": 0.4884,
+            "lineLossPrice": 0.0147
+          }
+        ]
+      },
+      "systemOperationBreakdown": {
+        "ancillary": 0.005,
+        "pumpedStorage": -0.0023,
+        "lineLossPnl": -0.0155,
+        "crossSubsidy": 0.0565,
+        "coalCapacity": 0.0664,
+        "renewableDiff": 0.0,
+        "otherDerived": 0.0048
+      }
     }
   ],
   "problems": [],
   "coverage": {
     "first": "2025-01",
-    "last": "2026-11",
-    "count": 23
+    "last": "2026-12",
+    "count": 24
+  },
+  "breakdownCheck": [
+    {
+      "month": "2025-01",
+      "systemOperation": 0.0244,
+      "itemsSum": 0.0244,
+      "otherDerived": 0.0,
+      "ok": true
+    },
+    {
+      "month": "2025-02",
+      "systemOperation": 0.0346,
+      "itemsSum": 0.0346,
+      "otherDerived": 0.0,
+      "ok": true
+    },
+    {
+      "month": "2025-03",
+      "systemOperation": 0.0375,
+      "itemsSum": 0.0375,
+      "otherDerived": 0.0,
+      "ok": true
+    },
+    {
+      "month": "2025-04",
+      "systemOperation": 0.0382,
+      "itemsSum": 0.0382,
+      "otherDerived": 0.0,
+      "ok": true
+    },
+    {
+      "month": "2025-05",
+      "systemOperation": 0.0264,
+      "itemsSum": 0.0264,
+      "otherDerived": 0.0,
+      "ok": true
+    },
+    {
+      "month": "2025-06",
+      "systemOperation": 0.0266,
+      "itemsSum": 0.0266,
+      "otherDerived": 0.0,
+      "ok": true
+    },
+    {
+      "month": "2025-07",
+      "systemOperation": 0.0317,
+      "itemsSum": 0.0317,
+      "otherDerived": 0.0,
+      "ok": true
+    },
+    {
+      "month": "2025-08",
+      "systemOperation": 0.0269,
+      "itemsSum": 0.0269,
+      "otherDerived": 0.0,
+      "ok": true
+    },
+    {
+      "month": "2025-09",
+      "systemOperation": 0.051,
+      "itemsSum": 0.051,
+      "otherDerived": 0.0,
+      "ok": true
+    },
+    {
+      "month": "2025-10",
+      "systemOperation": 0.0353,
+      "itemsSum": 0.0353,
+      "otherDerived": 0.0,
+      "ok": true
+    },
+    {
+      "month": "2025-11",
+      "systemOperation": 0.0508,
+      "itemsSum": 0.0508,
+      "otherDerived": 0.0,
+      "ok": true
+    },
+    {
+      "month": "2025-12",
+      "systemOperation": 0.0196,
+      "itemsSum": 0.0173,
+      "otherDerived": 0.0023,
+      "ok": true
+    },
+    {
+      "month": "2026-01",
+      "systemOperation": 0.0757,
+      "itemsSum": 0.0732,
+      "otherDerived": 0.0025,
+      "ok": true
+    },
+    {
+      "month": "2026-02",
+      "systemOperation": 0.0877,
+      "itemsSum": 0.0838,
+      "otherDerived": 0.0039,
+      "ok": true
+    },
+    {
+      "month": "2026-03",
+      "systemOperation": 0.1069,
+      "itemsSum": 0.1029,
+      "otherDerived": 0.004,
+      "ok": true
+    },
+    {
+      "month": "2026-04",
+      "systemOperation": 0.1084,
+      "itemsSum": 0.1053,
+      "otherDerived": 0.0031,
+      "ok": true
+    },
+    {
+      "month": "2026-05",
+      "systemOperation": 0.0969,
+      "itemsSum": 0.0933,
+      "otherDerived": 0.0036,
+      "ok": true
+    },
+    {
+      "month": "2026-06",
+      "systemOperation": 0.0997,
+      "itemsSum": 0.0965,
+      "otherDerived": 0.0032,
+      "ok": true
+    },
+    {
+      "month": "2026-07",
+      "systemOperation": 0.0998,
+      "itemsSum": 0.0963,
+      "otherDerived": 0.0035,
+      "ok": true
+    },
+    {
+      "month": "2026-08",
+      "systemOperation": 0.0865,
+      "itemsSum": 0.0828,
+      "otherDerived": 0.0037,
+      "ok": true
+    },
+    {
+      "month": "2026-09",
+      "systemOperation": 0.0712,
+      "itemsSum": 0.0645,
+      "otherDerived": 0.0067,
+      "ok": true
+    },
+    {
+      "month": "2026-10",
+      "systemOperation": 0.1215,
+      "itemsSum": 0.1153,
+      "otherDerived": 0.0062,
+      "ok": true
+    },
+    {
+      "month": "2026-11",
+      "systemOperation": 0.1361,
+      "itemsSum": 0.1301,
+      "otherDerived": 0.006,
+      "ok": true
+    },
+    {
+      "month": "2026-12",
+      "systemOperation": 0.1149,
+      "itemsSum": 0.1101,
+      "otherDerived": 0.0048,
+      "ok": true
+    }
+  ],
+  "breakdownCheckSummary": {
+    "checked": 24,
+    "residualTooLarge": []
   },
   "series": [
     {
@@ -8998,174 +9737,39 @@
         "peakValleySpread": 0.4746,
         "sharpValleySpread": null
       }
+    },
+    {
+      "month": "2026-12",
+      "execMonth": "2026-12",
+      "single_1_10": {
+        "energyPrice": 0.689725,
+        "wholesalePurchasePrice": 0.3256,
+        "lineLossPrice": 0.0147,
+        "transmission": 0.2082,
+        "systemOperation": 0.1149,
+        "govFund": 0.026325,
+        "sharp": 0.982765,
+        "peak": 0.917645,
+        "flat": 0.689725,
+        "valley": 0.461805,
+        "peakValleySpread": 0.45584,
+        "sharpValleySpread": 0.52096
+      },
+      "twoPart_1_10": {
+        "energyPrice": 0.608625,
+        "wholesalePurchasePrice": 0.3256,
+        "lineLossPrice": 0.0147,
+        "transmission": 0.1271,
+        "systemOperation": 0.1149,
+        "govFund": 0.026325,
+        "sharp": 0.901665,
+        "peak": 0.836545,
+        "flat": 0.608625,
+        "valley": 0.380705,
+        "peakValleySpread": 0.45584,
+        "sharpValleySpread": 0.52096
+      }
     }
   ],
-  "seriesNote": "元/千瓦时，含税、含政府性基金及附加与系统运行费；口径为「不含榆林地区」。峰谷价差=高峰-低谷；尖峰价差仅在有尖峰价的月份（7/8/12/1 月）非空。该表为电网企业代理购电到户电价，属用户侧口径，不等于现货出清价。",
-  "breakdownCheck": [
-    {
-      "month": "2025-01",
-      "systemOperation": 0.0244,
-      "itemsSum": 0.0244,
-      "otherDerived": 0.0,
-      "ok": true
-    },
-    {
-      "month": "2025-02",
-      "systemOperation": 0.0346,
-      "itemsSum": 0.0346,
-      "otherDerived": 0.0,
-      "ok": true
-    },
-    {
-      "month": "2025-03",
-      "systemOperation": 0.0375,
-      "itemsSum": 0.0375,
-      "otherDerived": 0.0,
-      "ok": true
-    },
-    {
-      "month": "2025-04",
-      "systemOperation": 0.0382,
-      "itemsSum": 0.0382,
-      "otherDerived": 0.0,
-      "ok": true
-    },
-    {
-      "month": "2025-05",
-      "systemOperation": 0.0264,
-      "itemsSum": 0.0264,
-      "otherDerived": 0.0,
-      "ok": true
-    },
-    {
-      "month": "2025-06",
-      "systemOperation": 0.0266,
-      "itemsSum": 0.0266,
-      "otherDerived": 0.0,
-      "ok": true
-    },
-    {
-      "month": "2025-07",
-      "systemOperation": 0.0317,
-      "itemsSum": 0.0317,
-      "otherDerived": 0.0,
-      "ok": true
-    },
-    {
-      "month": "2025-08",
-      "systemOperation": 0.0269,
-      "itemsSum": 0.0269,
-      "otherDerived": 0.0,
-      "ok": true
-    },
-    {
-      "month": "2025-09",
-      "systemOperation": 0.051,
-      "itemsSum": 0.051,
-      "otherDerived": 0.0,
-      "ok": true
-    },
-    {
-      "month": "2025-10",
-      "systemOperation": 0.0353,
-      "itemsSum": 0.0353,
-      "otherDerived": 0.0,
-      "ok": true
-    },
-    {
-      "month": "2025-11",
-      "systemOperation": 0.0508,
-      "itemsSum": 0.0508,
-      "otherDerived": 0.0,
-      "ok": true
-    },
-    {
-      "month": "2025-12",
-      "systemOperation": 0.0196,
-      "itemsSum": 0.0173,
-      "otherDerived": 0.0023,
-      "ok": true
-    },
-    {
-      "month": "2026-01",
-      "systemOperation": 0.0757,
-      "itemsSum": 0.0732,
-      "otherDerived": 0.0025,
-      "ok": true
-    },
-    {
-      "month": "2026-02",
-      "systemOperation": 0.0877,
-      "itemsSum": 0.0838,
-      "otherDerived": 0.0039,
-      "ok": true
-    },
-    {
-      "month": "2026-03",
-      "systemOperation": 0.1069,
-      "itemsSum": 0.1029,
-      "otherDerived": 0.004,
-      "ok": true
-    },
-    {
-      "month": "2026-04",
-      "systemOperation": 0.1084,
-      "itemsSum": 0.1053,
-      "otherDerived": 0.0031,
-      "ok": true
-    },
-    {
-      "month": "2026-05",
-      "systemOperation": 0.0969,
-      "itemsSum": 0.0933,
-      "otherDerived": 0.0036,
-      "ok": true
-    },
-    {
-      "month": "2026-06",
-      "systemOperation": 0.0997,
-      "itemsSum": 0.0965,
-      "otherDerived": 0.0032,
-      "ok": true
-    },
-    {
-      "month": "2026-07",
-      "systemOperation": 0.0998,
-      "itemsSum": 0.0963,
-      "otherDerived": 0.0035,
-      "ok": true
-    },
-    {
-      "month": "2026-08",
-      "systemOperation": 0.0865,
-      "itemsSum": 0.0828,
-      "otherDerived": 0.0037,
-      "ok": true
-    },
-    {
-      "month": "2026-09",
-      "systemOperation": 0.0712,
-      "itemsSum": 0.0645,
-      "otherDerived": 0.0067,
-      "ok": true
-    },
-    {
-      "month": "2026-10",
-      "systemOperation": 0.1215,
-      "itemsSum": 0.1153,
-      "otherDerived": 0.0062,
-      "ok": true
-    },
-    {
-      "month": "2026-11",
-      "systemOperation": 0.1361,
-      "itemsSum": 0.1301,
-      "otherDerived": 0.006,
-      "ok": true
-    }
-  ],
-  "breakdownCheckSummary": {
-    "checked": 23,
-    "residualTooLarge": []
-  }
+  "seriesNote": "元/千瓦时，含税、含政府性基金及附加与系统运行费；口径为「不含榆林地区」。峰谷价差=高峰-低谷；尖峰价差仅在有尖峰价的月份（7/8/12/1 月）非空。该表为电网企业代理购电到户电价，属用户侧口径，不等于现货出清价。"
 }

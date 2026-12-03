@@ -56610,6 +56610,582 @@
       },
       "status": "ok",
       "overallStatus": "ok"
+    },
+    {
+      "date": "2026-11-26",
+      "source_url": "https://mp.weixin.qq.com/s?__biz=MzUxOTMxNjk0OQ==&mid=2247509100&idx=1&sn=7abd8c02f6bf38ce2fb32c2cc7e1cd26&chksm=f9f990d6ce8e19c0c205c8640bd3a4eedb120248f06bc452f4c1bbcfda08c5f9ba546f780966#rd",
+      "image_index": 0,
+      "ocr_text_count": 111,
+      "dayAhead": {
+        "overall": {
+          "status": "ok",
+          "volume": 5.18,
+          "max": 784.0,
+          "min": 0.0,
+          "weighted": 333.52,
+          "minConfidence": 0.9992003440856934,
+          "raw": [
+            "5.18",
+            "784.00",
+            "0.00",
+            "333.52"
+          ]
+        },
+        "wind": {
+          "status": "ok",
+          "volume": 1.26,
+          "max": 784.0,
+          "min": 0.0,
+          "weighted": 355.87,
+          "minConfidence": 0.9992652535438538,
+          "raw": [
+            "1.26",
+            "784.00",
+            "0.00",
+            "355.87"
+          ]
+        },
+        "solar": {
+          "status": "ok",
+          "volume": 0.53,
+          "max": 784.0,
+          "min": 0.0,
+          "weighted": 45.6,
+          "minConfidence": 0.9994828701019287,
+          "raw": [
+            "0.53",
+            "784.00",
+            "0.00",
+            "45.60"
+          ]
+        }
+      },
+      "realTime": {
+        "overall": {
+          "status": "ok",
+          "volume": 5.25,
+          "max": 784.0,
+          "min": 0.0,
+          "weighted": 301.65,
+          "minConfidence": 0.9989456534385681,
+          "raw": [
+            "5.25",
+            "784.00",
+            "0.00",
+            "301.65"
+          ]
+        },
+        "wind": {
+          "status": "ok",
+          "volume": 1.26,
+          "max": 784.0,
+          "min": 0.0,
+          "weighted": 317.32,
+          "minConfidence": 0.9988945126533508,
+          "raw": [
+            "1.26",
+            "784.00",
+            "0.00",
+            "317.32"
+          ]
+        },
+        "solar": {
+          "status": "ok",
+          "volume": 0.58,
+          "max": 784.0,
+          "min": 0.0,
+          "weighted": 64.28,
+          "minConfidence": 0.9985980987548828,
+          "raw": [
+            "0.58",
+            "784.00",
+            "0.00",
+            "64.28"
+          ]
+        }
+      },
+      "status": "ok",
+      "overallStatus": "ok"
+    },
+    {
+      "date": "2026-11-27",
+      "source_url": "https://mp.weixin.qq.com/s?__biz=MzUxOTMxNjk0OQ==&mid=2247509105&idx=1&sn=958b3acf5e558ba54b3879172de5ef28&chksm=f9f990cbce8e19ddd7ea16f0fa879f8c12cf281a62c0edcbbe7861c418bc7ed67f43a5548476#rd",
+      "image_index": 0,
+      "ocr_text_count": 109,
+      "dayAhead": {
+        "overall": {
+          "status": "ok",
+          "volume": 4.94,
+          "max": 580.0,
+          "min": 0.0,
+          "weighted": 195.57,
+          "minConfidence": 0.9986830353736877,
+          "raw": [
+            "4.94",
+            "580.00",
+            "0.00",
+            "195.57"
+          ]
+        },
+        "wind": {
+          "status": "ok",
+          "volume": 1.02,
+          "max": 580.0,
+          "min": 0.0,
+          "weighted": 193.27,
+          "minConfidence": 0.999452531337738,
+          "raw": [
+            "1.02",
+            "580.00",
+            "0.00",
+            "193.27"
+          ]
+        },
+        "solar": {
+          "status": "ok",
+          "volume": 0.57,
+          "max": 580.0,
+          "min": 0.0,
+          "weighted": 39.01,
+          "minConfidence": 0.9994635581970215,
+          "raw": [
+            "0.57",
+            "580.00",
+            "0.00",
+            "39.01"
+          ]
+        }
+      },
+      "realTime": {
+        "overall": {
+          "status": "ok",
+          "volume": 5.12,
+          "max": 595.81,
+          "min": 0.0,
+          "weighted": 311.81,
+          "minConfidence": 0.9984322190284729,
+          "raw": [
+            "5.12",
+            "595.81",
+            "0.00",
+            "311.81"
+          ]
+        },
+        "wind": {
+          "status": "ok",
+          "volume": 0.97,
+          "max": 595.81,
+          "min": 0.0,
+          "weighted": 331.61,
+          "minConfidence": 0.9985315799713135,
+          "raw": [
+            "0.97",
+            "595.81",
+            "0.00",
+            "331.61"
+          ]
+        },
+        "solar": {
+          "status": "ok",
+          "volume": 0.62,
+          "max": 595.81,
+          "min": 0.0,
+          "weighted": 50.53,
+          "minConfidence": 0.9983773827552795,
+          "raw": [
+            "0.62",
+            "595.81",
+            "0.00",
+            "50.53"
+          ]
+        }
+      },
+      "status": "ok",
+      "overallStatus": "ok"
+    },
+    {
+      "date": "2026-11-28",
+      "source_url": "https://mp.weixin.qq.com/s?__biz=MzUxOTMxNjk0OQ==&mid=2247509107&idx=1&sn=0c3703f53ee23016e9bd6a0ef2be2910&chksm=f9f990c9ce8e19df99b237b62677502003683884c9b5c161a1eaee3a13677789a0c90070f137#rd",
+      "image_index": 0,
+      "ocr_text_count": 109,
+      "dayAhead": {
+        "overall": {
+          "status": "ok",
+          "volume": 4.77,
+          "max": 494.0,
+          "min": 0.0,
+          "weighted": 189.78,
+          "minConfidence": 0.9991827607154846,
+          "raw": [
+            "4.77",
+            "494.00",
+            "0.00",
+            "189.78"
+          ]
+        },
+        "wind": {
+          "status": "ok",
+          "volume": 0.68,
+          "max": 494.0,
+          "min": 0.0,
+          "weighted": 190.86,
+          "minConfidence": 0.9989845752716064,
+          "raw": [
+            "0.68",
+            "494.00",
+            "0.00",
+            "190.86"
+          ]
+        },
+        "solar": {
+          "status": "ok",
+          "volume": 0.58,
+          "max": 494.0,
+          "min": 0.0,
+          "weighted": 21.13,
+          "minConfidence": 0.9993430376052856,
+          "raw": [
+            "0.58",
+            "494.00",
+            "0.00",
+            "21.13"
+          ]
+        }
+      },
+      "realTime": {
+        "overall": {
+          "status": "ok",
+          "volume": 4.94,
+          "max": 605.0,
+          "min": 0.0,
+          "weighted": 231.04,
+          "minConfidence": 0.9991793036460876,
+          "raw": [
+            "4.94",
+            "605.00",
+            "0.00",
+            "231.04"
+          ]
+        },
+        "wind": {
+          "status": "ok",
+          "volume": 0.73,
+          "max": 605.0,
+          "min": 0.0,
+          "weighted": 250.55,
+          "minConfidence": 0.9930490851402283,
+          "raw": [
+            "0.73",
+            "605.00",
+            "0.00",
+            "250.55"
+          ]
+        },
+        "solar": {
+          "status": "ok",
+          "volume": 0.7,
+          "max": 605.0,
+          "min": 0.0,
+          "weighted": 27.13,
+          "minConfidence": 0.998924970626831,
+          "raw": [
+            "0.70",
+            "605.00",
+            "0.00",
+            "27.13"
+          ]
+        }
+      },
+      "status": "ok",
+      "overallStatus": "ok"
+    },
+    {
+      "date": "2026-11-29",
+      "source_url": "https://mp.weixin.qq.com/s?__biz=MzUxOTMxNjk0OQ==&mid=2247509111&idx=1&sn=3e640dec056c6e7aef5a87cae323551e&chksm=f9f990cdce8e19db48043cc6158f2428ccaa81a683467f6e1b922e5e8abf6cc9d1dd5fd6c83d#rd",
+      "image_index": 0,
+      "ocr_text_count": 109,
+      "dayAhead": {
+        "overall": {
+          "status": "ok",
+          "volume": 4.76,
+          "max": 993.0,
+          "min": 0.0,
+          "weighted": 139.37,
+          "minConfidence": 0.9990136027336121,
+          "raw": [
+            "4.76",
+            "993.00",
+            "0.00",
+            "139.37"
+          ]
+        },
+        "wind": {
+          "status": "ok",
+          "volume": 0.85,
+          "max": 993.0,
+          "min": 0.0,
+          "weighted": 91.46,
+          "minConfidence": 0.9995071887969971,
+          "raw": [
+            "0.85",
+            "993.00",
+            "0.00",
+            "91.46"
+          ]
+        },
+        "solar": {
+          "status": "ok",
+          "volume": 0.53,
+          "max": 993.0,
+          "min": 0.0,
+          "weighted": 23.03,
+          "minConfidence": 0.9995848536491394,
+          "raw": [
+            "0.53",
+            "993.00",
+            "0.00",
+            "23.03"
+          ]
+        }
+      },
+      "realTime": {
+        "overall": {
+          "status": "ok",
+          "volume": 4.83,
+          "max": 1000.0,
+          "min": 0.0,
+          "weighted": 173.8,
+          "minConfidence": 0.9974626302719116,
+          "raw": [
+            "4.83",
+            "1,000.00",
+            "0.00",
+            "173.80"
+          ]
+        },
+        "wind": {
+          "status": "ok",
+          "volume": 0.83,
+          "max": 1000.0,
+          "min": 0.0,
+          "weighted": 165.56,
+          "minConfidence": 0.9948722124099731,
+          "raw": [
+            "0.83",
+            "1,000.00",
+            "0.00",
+            "165.56"
+          ]
+        },
+        "solar": {
+          "status": "ok",
+          "volume": 0.61,
+          "max": 1000.0,
+          "min": 0.0,
+          "weighted": 26.0,
+          "minConfidence": 0.9909151792526245,
+          "raw": [
+            "0.61",
+            "1,000.00",
+            "0.00",
+            "26.00"
+          ]
+        }
+      },
+      "status": "ok",
+      "overallStatus": "ok"
+    },
+    {
+      "date": "2026-11-30",
+      "source_url": "https://mp.weixin.qq.com/s?__biz=MzUxOTMxNjk0OQ==&mid=2247509117&idx=1&sn=42a7cf493217e2bf95589055eb2d34ef&chksm=f9f990c7ce8e19d1c10ac20837f3d6d14727b6069b23be685c93216357d36b8dcb4185fddf2f#rd",
+      "image_index": 0,
+      "ocr_text_count": 108,
+      "dayAhead": {
+        "overall": {
+          "status": "ok",
+          "volume": 4.9,
+          "max": 1000.0,
+          "min": 0.0,
+          "weighted": 187.95,
+          "minConfidence": 0.9986569285392761,
+          "raw": [
+            "4.90",
+            "1,000.00",
+            "0.00",
+            "187.95"
+          ]
+        },
+        "wind": {
+          "status": "ok",
+          "volume": 0.53,
+          "max": 1000.0,
+          "min": 0.0,
+          "weighted": 137.15,
+          "minConfidence": 0.9942346811294556,
+          "raw": [
+            "0.53",
+            "1,000.00",
+            "0.00",
+            "137.15"
+          ]
+        },
+        "solar": {
+          "status": "ok",
+          "volume": 0.61,
+          "max": 1000.0,
+          "min": 0.0,
+          "weighted": 16.67,
+          "minConfidence": 0.9934440851211548,
+          "raw": [
+            "0.61",
+            "1,000.00",
+            "0.00",
+            "16.67"
+          ]
+        }
+      },
+      "realTime": {
+        "overall": {
+          "status": "ok",
+          "volume": 4.88,
+          "max": 1000.0,
+          "min": 0.0,
+          "weighted": 159.96,
+          "minConfidence": 0.9964900016784668,
+          "raw": [
+            "4.88",
+            "1,000.00",
+            "0.00",
+            "159.96"
+          ]
+        },
+        "wind": {
+          "status": "ok",
+          "volume": 0.57,
+          "max": 1000.0,
+          "min": 0.0,
+          "weighted": 96.25,
+          "minConfidence": 0.9935964345932007,
+          "raw": [
+            "0.57",
+            "1,000.00",
+            "0.00",
+            "96.25"
+          ]
+        },
+        "solar": {
+          "status": "ok",
+          "volume": 0.68,
+          "max": 1000.0,
+          "min": 0.0,
+          "weighted": 19.42,
+          "minConfidence": 0.9954246282577515,
+          "raw": [
+            "0.68",
+            "1,000.00",
+            "0.00",
+            "19.42"
+          ]
+        }
+      },
+      "status": "ok",
+      "overallStatus": "ok"
+    },
+    {
+      "date": "2026-12-01",
+      "source_url": "https://mp.weixin.qq.com/s?__biz=MzUxOTMxNjk0OQ==&mid=2247509129&idx=1&sn=829c636477a9cea020bb19eb4aee3f1d&chksm=f9f99033ce8e192536975cfa89be2ec8e31e7f368fc1b6986538bc9fc13f97877131be0a5385#rd",
+      "image_index": 0,
+      "ocr_text_count": 112,
+      "dayAhead": {
+        "overall": {
+          "status": "ok",
+          "volume": 5.42,
+          "max": 920.92,
+          "min": 0.0,
+          "weighted": 215.24,
+          "minConfidence": 0.9993379712104797,
+          "raw": [
+            "5.42",
+            "920.92",
+            "0.00",
+            "215.24"
+          ]
+        },
+        "wind": {
+          "status": "ok",
+          "volume": 0.89,
+          "max": 920.92,
+          "min": 0.0,
+          "weighted": 217.56,
+          "minConfidence": 0.9990978240966797,
+          "raw": [
+            "0.89",
+            "920.92",
+            "0.00",
+            "217.56"
+          ]
+        },
+        "solar": {
+          "status": "ok",
+          "volume": 0.57,
+          "max": 920.92,
+          "min": 0.0,
+          "weighted": 28.1,
+          "minConfidence": 0.9996176958084106,
+          "raw": [
+            "0.57",
+            "920.92",
+            "0.00",
+            "28.10"
+          ]
+        }
+      },
+      "realTime": {
+        "overall": {
+          "status": "ok",
+          "volume": 5.66,
+          "max": 1000.0,
+          "min": 0.0,
+          "weighted": 292.3,
+          "minConfidence": 0.9886726140975952,
+          "raw": [
+            "5.66",
+            "1,000.00",
+            "0.00",
+            "292.30"
+          ]
+        },
+        "wind": {
+          "status": "ok",
+          "volume": 0.88,
+          "max": 1000.0,
+          "min": 0.0,
+          "weighted": 263.58,
+          "minConfidence": 0.9970319271087646,
+          "raw": [
+            "0.88",
+            "1,000.00",
+            "0.00",
+            "263.58"
+          ]
+        },
+        "solar": {
+          "status": "ok",
+          "volume": 0.61,
+          "max": 1000.0,
+          "min": 0.0,
+          "weighted": 71.43,
+          "minConfidence": 0.9928067326545715,
+          "raw": [
+            "0.61",
+            "1,000.00",
+            "0.00",
+            "71.43"
+          ]
+        }
+      },
+      "status": "ok",
+      "overallStatus": "ok"
     }
   ]
 }
