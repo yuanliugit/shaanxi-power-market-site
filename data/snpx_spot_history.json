@@ -1,5 +1,5 @@
 {
-  "extractedAt": "2026-12-03T02:31:51.604680Z",
+  "extractedAt": "2026-12-09T14:04:16.110919Z",
   "sourcePage": "https://snpx.com.cn/#/home/marketData/transactionData/spotmarketsection",
   "endpoint": "/sso-portal/large/screen/statistic/v2/greenSpotTradingOverview",
   "mapping": {
@@ -699,6 +699,16 @@
     },
     {
       "bizDay": "2026-12-01",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-12-07",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-12-08",
       "code": 200,
       "count": 15
     }
@@ -6303,6 +6313,62 @@
       "secondPower": "2264739.37",
       "firstPrice": "215.24",
       "secondPrice": "292.3"
+    },
+    {
+      "time": "2026-12-02",
+      "areaCode": null,
+      "firstPower": "2225267.95",
+      "secondPower": "2277428.13",
+      "firstPrice": "225.64",
+      "secondPrice": "227.34"
+    },
+    {
+      "time": "2026-12-03",
+      "areaCode": null,
+      "firstPower": "2166410.45",
+      "secondPower": "2274951.45",
+      "firstPrice": "200.77",
+      "secondPrice": "232.32"
+    },
+    {
+      "time": "2026-12-04",
+      "areaCode": null,
+      "firstPower": "2307401.82",
+      "secondPower": "2386136.49",
+      "firstPrice": "244.9",
+      "secondPrice": "296.89"
+    },
+    {
+      "time": "2026-12-05",
+      "areaCode": null,
+      "firstPower": "2351590.94",
+      "secondPower": "2382483.59",
+      "firstPrice": "294.39",
+      "secondPrice": "297.18"
+    },
+    {
+      "time": "2026-12-06",
+      "areaCode": null,
+      "firstPower": "2339703.99",
+      "secondPower": "2367892.17",
+      "firstPrice": "341.2",
+      "secondPrice": "341.27"
+    },
+    {
+      "time": "2026-12-07",
+      "areaCode": null,
+      "firstPower": "2595390.63",
+      "secondPower": "2706773.89",
+      "firstPrice": "347.27",
+      "secondPrice": "385.91"
+    },
+    {
+      "time": "2026-12-08",
+      "areaCode": null,
+      "firstPower": "2920219.78",
+      "secondPower": "2935035.89",
+      "firstPrice": "406.18",
+      "secondPrice": "501.24"
     }
   ]
 }
