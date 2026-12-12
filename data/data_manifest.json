@@ -1,6 +1,6 @@
 {
   "dataset": "陕西现货市场数据包",
-  "generatedAt": "2026-12-09T14:04:48.670Z",
+  "generatedAt": "2026-12-12T11:01:09.328Z",
   "source": {
     "official": "陕西电力交易中心官网结构化接口",
     "wechat": "陕西电力交易中心官方微信公众号日报原图（OCR）",
@@ -10,23 +10,23 @@
   "coverage": {
     "official": {
       "first": "2025-01-01",
-      "last": "2026-12-08",
-      "rows": 707
+      "last": "2026-12-11",
+      "rows": 710
     },
     "types": {
       "first": "2025-01-01",
-      "last": "2026-12-08",
-      "rows": 707
+      "last": "2026-12-11",
+      "rows": 710
     },
     "windSolar": {
       "first": "2025-04-06",
-      "last": "2026-12-08",
-      "rows": 609
+      "last": "2026-12-11",
+      "rows": 612
     },
     "flash": {
       "first": "2026-09-06",
-      "last": "2026-12-08",
-      "rows": 94
+      "last": "2026-12-11",
+      "rows": 97
     },
     "pmos": {
       "months": [
@@ -43,8 +43,8 @@
     },
     "intraday": {
       "first": "2025-01-01",
-      "last": "2026-12-08",
-      "days": 707
+      "last": "2026-12-11",
+      "days": 710
     }
   },
   "units": {
@@ -56,10 +56,10 @@
     "daigou": "元/千瓦时（含税、含政府性基金及附加与系统运行费），电网代理购电到户电价，用户侧口径，不等于现货出清价。"
   },
   "freshness": {
-    "dataVerifiedThrough": "2026-12-08",
+    "dataVerifiedThrough": "2026-12-11",
     "remoteLatestConfirmed": true,
     "unconfirmedFrom": null,
-    "statusCheckedAt": "2026-12-09T22:06:00+08:00",
+    "statusCheckedAt": "2026-12-12T19:02:00+08:00",
     "note": "quality.gate=blocked 通常表示“尚未确认远端更新的最新一天”，不代表已保存的历史数据不可用；dataVerifiedThrough 是本包数据的已核实截至日。"
   },
   "quality": {
@@ -72,28 +72,28 @@
   },
   "files": {
     "data/snpx_spot_history.json": {
-      "bytes": 148040,
-      "sha256": "e49e7804559dd7c1ef3104a416ef0d4ed10a0f1b0c182658db0794ae7bc3edc6"
+      "bytes": 148782,
+      "sha256": "92761b600029a47bcfb57e9633d6378698c0f5b2e4dcda5dc62121994ebb1767"
     },
     "data/snpx_spot_types.json": {
-      "bytes": 181988,
-      "sha256": "7f37505257138e942ae259e19b0762b52aaf5cbe679c1c26551508e3b0917874"
+      "bytes": 182870,
+      "sha256": "0e54305602d5d2e50d898edd948bc53b8b3df9b428c1b659477346459cc3fa03"
     },
     "data/wechat_wind_solar_prices.json": {
-      "bytes": 1400047,
-      "sha256": "e751e2bb529c43c96e20eb1c2da0925995a83029e464d11ce6065515812479f2"
+      "bytes": 1407051,
+      "sha256": "ffe8aedacd9cfbc41b7ab07e9f99e58fe3977f8995ab639e3d0573e5f8326737"
     },
     "data/wechat_daily_flash.json": {
-      "bytes": 167336,
-      "sha256": "f47fe4e8fa991ae86bcdcf557a00d1a08f052a99a8385288d1f27deee09316cd"
+      "bytes": 172657,
+      "sha256": "eb53d5df0468c3083c405906284018b11c3c07e9755c295db09fccb2dae9544c"
     },
     "data/pmos_monthly_prices.json": {
       "bytes": 3129,
       "sha256": "504b8637d96b9b020e6cee6b63668bbbad2f28002e4f017f045941599a1d4f6f"
     },
     "data/spot_intraday_prices.json": {
-      "bytes": 11460673,
-      "sha256": "9d5c9c4acb8070f50f4673c149b9aaa29828f54aba34c2080603ee150c98f81f"
+      "bytes": 11510066,
+      "sha256": "502971ef611f3368d1e4bb841cc0e2314bb13bb14689bf0f126d3b27dcaf43cd"
     },
     "data/sn_daigou_prices.json": {
       "bytes": 303608,
@@ -101,11 +101,11 @@
     },
     "data/data_snapshot.json": {
       "bytes": 400,
-      "sha256": "a3e4310be723de6721c3befc46715d2602950430f9955c5e10d3725cdc1a2726"
+      "sha256": "1820a1aea9b06f85f92d0e8a792a86ad59d3d5ab903779c98d3e8bccaefe4aa5"
     },
     "downloads/陕西现货市场每日出清价格跟踪_2025至今_含风光分项.xlsx": {
-      "bytes": 262785,
-      "sha256": "b88b749457262f41ec235be56de1f76c771d2173a73bde28adb5f0ac73e57dc8"
+      "bytes": 264210,
+      "sha256": "57b87f048afaed015ef25e91d0db82901c34f51ba7f0a11ebae187f40d194a33"
     }
   }
 }
