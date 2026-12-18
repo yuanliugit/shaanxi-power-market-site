@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T11:00:26.667Z",
+  "generatedAt": "2026-12-18T03:57:45.619Z",
   "source": "陕西电力交易中心官方微信公众号日报原图",
   "priceUnit": "元/MWh",
   "volumeUnit": "亿千瓦时",
   "seriesStart": "2026-09-06",
-  "latestVerifiedDate": "2026-12-11",
+  "latestVerifiedDate": "2026-12-16",
   "note": "独立快报序列，不覆盖官网主序列。缺失不填0，新能源合计不从风光反推。生成时间不是远端抓取时间；远端状态另见source_refresh_status.json。",
   "rows": [
     {
@@ -6307,6 +6307,331 @@
             "983.00",
             "0.00",
             "439.74"
+          ]
+        }
+      },
+      "renewableDayAhead": null,
+      "renewableRealTime": null
+    },
+    {
+      "date": "2026-12-12",
+      "source_url": "https://mp.weixin.qq.com/s?__biz=MzUxOTMxNjk0OQ==&mid=2247509255&idx=1&sn=ab2620a6cfa4470548632b1386f5d851&chksm=f9f991bdce8e18aba835d86b03eedac8f720f147028c2fef3e90181b2f315f53f4fe127df2be#rd",
+      "source_image": "/Users/ly/Documents/Codex/投资策略/wechat_all_images/2026-12-12_0.jpg",
+      "source_ocr": "ocr_weekly_out/2026-12-12_0_res.json",
+      "status": "official_daily_flash_not_website_backfill",
+      "dayAhead": {
+        "overall": {
+          "volumeYiKWh": 7.24,
+          "max": 973,
+          "min": 287.36,
+          "weighted": 429.88,
+          "confidence": 0.9971938133239746,
+          "raw": [
+            "7.24",
+            "973.00",
+            "287.36",
+            "429.88"
+          ]
+        },
+        "thermal": {
+          "volumeYiKWh": 6.72,
+          "max": 973,
+          "min": 187.97,
+          "weighted": 431.56,
+          "confidence": 0.9984386563301086,
+          "raw": [
+            "6.72",
+            "973.00",
+            "187.97",
+            "431.56"
+          ]
+        }
+      },
+      "realTime": {
+        "overall": {
+          "volumeYiKWh": 7.4,
+          "max": 1000,
+          "min": 0,
+          "weighted": 525.55,
+          "confidence": 0.9983790516853333,
+          "raw": [
+            "7.40",
+            "1,000.00",
+            "0.00",
+            "525.55"
+          ]
+        },
+        "thermal": {
+          "volumeYiKWh": 6.87,
+          "max": 1000,
+          "min": 0,
+          "weighted": 531.95,
+          "confidence": 0.9944581985473633,
+          "raw": [
+            "6.87",
+            "1,000.00",
+            "0.00",
+            "531.95"
+          ]
+        }
+      },
+      "renewableDayAhead": null,
+      "renewableRealTime": null
+    },
+    {
+      "date": "2026-12-13",
+      "source_url": "https://mp.weixin.qq.com/s?__biz=MzUxOTMxNjk0OQ==&mid=2247509259&idx=1&sn=e3abc949aac635afa903372c438a51c3&chksm=f9f991b1ce8e18a7a036cfdf97f03eabc15825384bca6d310ca6b46a960f9ce77e6f781331ac#rd",
+      "source_image": "/Users/ly/Documents/Codex/投资策略/wechat_all_images/2026-12-13_0.jpg",
+      "source_ocr": "ocr_weekly_out/2026-12-13_0_res.json",
+      "status": "official_daily_flash_not_website_backfill",
+      "dayAhead": {
+        "overall": {
+          "volumeYiKWh": 7.06,
+          "max": 900,
+          "min": 0,
+          "weighted": 491.54,
+          "confidence": 0.9985463619232178,
+          "raw": [
+            "7.06",
+            "900.00",
+            "0.00",
+            "491.54"
+          ]
+        },
+        "thermal": {
+          "volumeYiKWh": 6.63,
+          "max": 900,
+          "min": 0,
+          "weighted": 488.81,
+          "confidence": 0.9986526370048523,
+          "raw": [
+            "6.63",
+            "900.00",
+            "0.00",
+            "488.81"
+          ]
+        }
+      },
+      "realTime": {
+        "overall": {
+          "volumeYiKWh": 7.01,
+          "max": 1000,
+          "min": 0,
+          "weighted": 456.9,
+          "confidence": 0.996086835861206,
+          "raw": [
+            "7.01",
+            "1,000.00",
+            "0.00",
+            "456.90"
+          ]
+        },
+        "thermal": {
+          "volumeYiKWh": 6.56,
+          "max": 1000,
+          "min": 0,
+          "weighted": 461.71,
+          "confidence": 0.9909794330596924,
+          "raw": [
+            "6.56",
+            "1,000.00",
+            "0.00",
+            "461.71"
+          ]
+        }
+      },
+      "renewableDayAhead": null,
+      "renewableRealTime": null
+    },
+    {
+      "date": "2026-12-14",
+      "source_url": "https://mp.weixin.qq.com/s?__biz=MzUxOTMxNjk0OQ==&mid=2247509265&idx=1&sn=23a44fe8d06e864976532450ed960775&chksm=f9f991abce8e18bdcdc89283766edfc4a766dbde7cd4a3d608d2de693ac47fafc1fc25100682#rd",
+      "source_image": "/Users/ly/Documents/Codex/投资策略/wechat_all_images/2026-12-14_0.jpg",
+      "source_ocr": "ocr_weekly_out/2026-12-14_0_res.json",
+      "status": "official_daily_flash_not_website_backfill",
+      "dayAhead": {
+        "overall": {
+          "volumeYiKWh": 7.1,
+          "max": 1000,
+          "min": 0,
+          "weighted": 423.78,
+          "confidence": 0.997862696647644,
+          "raw": [
+            "7.10",
+            "1,000.00",
+            "0.00",
+            "423.78"
+          ]
+        },
+        "thermal": {
+          "volumeYiKWh": 6.42,
+          "max": 1000,
+          "min": 0,
+          "weighted": 425.29,
+          "confidence": 0.9944814443588257,
+          "raw": [
+            "6.42",
+            "1,000.00",
+            "0.00",
+            "425.29"
+          ]
+        }
+      },
+      "realTime": {
+        "overall": {
+          "volumeYiKWh": 7.21,
+          "max": 1000,
+          "min": 0,
+          "weighted": 522.18,
+          "confidence": 0.9978089332580566,
+          "raw": [
+            "7.21",
+            "1,000.00",
+            "0.00",
+            "522.18"
+          ]
+        },
+        "thermal": {
+          "volumeYiKWh": 6.62,
+          "max": 1000,
+          "min": 0,
+          "weighted": 529.95,
+          "confidence": 0.984917402267456,
+          "raw": [
+            "6.62",
+            "1,000.00",
+            "0.00",
+            "529.95"
+          ]
+        }
+      },
+      "renewableDayAhead": null,
+      "renewableRealTime": null
+    },
+    {
+      "date": "2026-12-15",
+      "source_url": "https://mp.weixin.qq.com/s?__biz=MzUxOTMxNjk0OQ==&mid=2247509269&idx=1&sn=d2ccd443bf6cc11f50d4554eba6b126e&chksm=f9f991afce8e18b9da4ea19a09e86e8b380d6d982e8ace09e4299eb10d5a85f8535418b62d3e#rd",
+      "source_image": "/Users/ly/Documents/Codex/投资策略/wechat_all_images/2026-12-15_0.jpg",
+      "source_ocr": "ocr_weekly_out/2026-12-15_0_res.json",
+      "status": "official_daily_flash_not_website_backfill",
+      "dayAhead": {
+        "overall": {
+          "volumeYiKWh": 7.39,
+          "max": 1000,
+          "min": 0,
+          "weighted": 448.7,
+          "confidence": 0.9987313747406006,
+          "raw": [
+            "7.39",
+            "1,000.00",
+            "0.00",
+            "448.70"
+          ]
+        },
+        "thermal": {
+          "volumeYiKWh": 6.92,
+          "max": 1000,
+          "min": 0,
+          "weighted": 449.68,
+          "confidence": 0.9954533576965332,
+          "raw": [
+            "6.92",
+            "1,000.00",
+            "0.00",
+            "449.68"
+          ]
+        }
+      },
+      "realTime": {
+        "overall": {
+          "volumeYiKWh": 7.57,
+          "max": 1000,
+          "min": 0,
+          "weighted": 626.49,
+          "confidence": 0.9962889552116394,
+          "raw": [
+            "7.57",
+            "1,000.00",
+            "0.00",
+            "626.49"
+          ]
+        },
+        "thermal": {
+          "volumeYiKWh": 7.23,
+          "max": 1000,
+          "min": 0,
+          "weighted": 621.5,
+          "confidence": 0.9914953708648682,
+          "raw": [
+            "7.23",
+            "1,000.00",
+            "0.00",
+            "621.50"
+          ]
+        }
+      },
+      "renewableDayAhead": null,
+      "renewableRealTime": null
+    },
+    {
+      "date": "2026-12-16",
+      "source_url": "https://mp.weixin.qq.com/s?__biz=MzUxOTMxNjk0OQ==&mid=2247509273&idx=1&sn=77742cab9a3f00315d35a1cfcbd82f2d&chksm=f9f991a3ce8e18b5b3a66f5d134f1afdf89d46376b173a553641a903915c4d990e9dbf0e62d4#rd",
+      "source_image": "/Users/ly/Documents/Codex/投资策略/wechat_all_images/2026-12-16_0.jpg",
+      "source_ocr": "ocr_weekly_out/2026-12-16_0_res.json",
+      "status": "official_daily_flash_not_website_backfill",
+      "dayAhead": {
+        "overall": {
+          "volumeYiKWh": 7.23,
+          "max": 1000,
+          "min": 0,
+          "weighted": 431.71,
+          "confidence": 0.9971502423286438,
+          "raw": [
+            "7.23",
+            "1,000.00",
+            "0.00",
+            "431.71"
+          ]
+        },
+        "thermal": {
+          "volumeYiKWh": 6.55,
+          "max": 1000,
+          "min": 0,
+          "weighted": 441.19,
+          "confidence": 0.9933735132217407,
+          "raw": [
+            "6.55",
+            "1,000.00",
+            "0.00",
+            "441.19"
+          ]
+        }
+      },
+      "realTime": {
+        "overall": {
+          "volumeYiKWh": 7.38,
+          "max": 1000,
+          "min": 0,
+          "weighted": 429.15,
+          "confidence": 0.9809812307357788,
+          "raw": [
+            "7.38",
+            "1,000.00",
+            "0.00",
+            "429.15"
+          ]
+        },
+        "thermal": {
+          "volumeYiKWh": 6.83,
+          "max": 1000,
+          "min": 0,
+          "weighted": 433.86,
+          "confidence": 0.9935905933380127,
+          "raw": [
+            "6.83",
+            "1,000.00",
+            "0.00",
+            "433.86"
           ]
         }
       },
