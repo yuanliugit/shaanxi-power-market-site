@@ -1,9 +1,9 @@
 {
-  "directoryCheckedAt": "2026-11-13T23:54:42+08:00",
-  "directoryLatestListedMonth": "2026-10",
-  "directoryEntryCount": 8,
-  "directoryRecheckScope": "当前获准Chrome进入市场运营→交易组织及出清→新能源实时现货月度出清均价（月），完整读取7条公开目录；最新仍为2026年9月，未见2026年10月记录。",
-  "verifiedAt": "2026-11-13T23:54:42+08:00",
+  "directoryCheckedAt": "2026-12-21T10:33:00+08:00",
+  "directoryLatestListedMonth": "2026-11",
+  "directoryEntryCount": 9,
+  "directoryRecheckScope": "2026-12-21 目录复查 9 条，最新 2026-11；打开 2026-11 条目取得 fileId 并下载官方 PDF 核验正文。",
+  "verifiedAt": "2026-12-21T10:33:00+08:00",
   "verificationMethod": "Scrapling StealthySession（真实 Chrome）通过站点动态风控后，按「市场运营→交易组织及出清→新能源实时现货月度出清均价（月）」逐级进入目录，读取8条列表并打开2026年10月条目；下载官方PDF原件（fileId=nc47916a…）并用 Ghostscript 提取正文数值。目录复查时间与正文核验时间分别记录。",
   "rows": [
     {
@@ -41,6 +41,19 @@
       "sourceUrl": "https://pmos.sn.sgcc.com.cn/pxf-settlement-outnetpub/#/pxf-settlement-outnetpub/unstructedInfo?flag=1&eventContent=%E4%BF%A1%E6%81%AF%E6%8A%AB%E9%9C%B2-%E7%BB%BC%E5%90%88%E6%9F%A5%E8%AF%A2-%E6%96%87%E4%BB%B6%E9%A2%84%E8%A7%88&fileId=nc47916a0f4b7482e883b3c57a17fdb91",
       "fileId": "nc47916a0f4b7482e883b3c57a17fdb91",
       "originalPdfArchived": "tools/scrapling/out/pmos_nc47916a0f4b7482e883b3c57a17fdb91.pdf",
+      "role": "官方月度独立核验，不能替代或反推每日主序列"
+    },
+    {
+      "month": "2026-11",
+      "publishedAt": "2026-12-18",
+      "bodyVerifiedAt": "2026-12-21T10:33:00+08:00",
+      "title": "2026年11月现货实时市场新能源出清加权均价",
+      "windRealTimeWeighted": 286.392,
+      "solarRealTimeWeighted": 82.187,
+      "unit": "元/MWh",
+      "sourceUrl": "https://pmos.sn.sgcc.com.cn/pxf-settlement-outnetpub/#/pxf-settlement-outnetpub/unstructedInfo?flag=1&eventContent=%E4%BF%A1%E6%81%AF%E6%8A%AB%E9%9C%B2-%E7%BB%BC%E5%90%88%E6%9F%A5%E8%AF%A2-%E6%96%87%E4%BB%B6%E9%A2%84%E8%A7%88&fileId=nd7a15273235e43fa8dcc24c0bdd19f67",
+      "fileId": "nd7a15273235e43fa8dcc24c0bdd19f67",
+      "originalPdfArchived": "tools/scrapling/out/pmos_nd7a15273235e43fa8dcc24c0bdd19f67.pdf",
       "role": "官方月度独立核验，不能替代或反推每日主序列"
     }
   ]
