@@ -59490,6 +59490,102 @@
       },
       "status": "ok",
       "overallStatus": "ok"
+    },
+    {
+      "date": "2026-12-26",
+      "source_url": "https://mp.weixin.qq.com/s?__biz=MzUxOTMxNjk0OQ==&mid=2247509331&idx=1&sn=3d4af8cb106091254e8b6f3db6c305b1&chksm=f9f991e9ce8e18ff20d9a6a818aad17beb237a956ae0320bfc273e775b8ac331874a027e3b9e#rd",
+      "image_index": 0,
+      "ocr_text_count": 112,
+      "dayAhead": {
+        "overall": {
+          "status": "ok",
+          "volume": 6.82,
+          "max": 1000.0,
+          "min": 0.0,
+          "weighted": 351.16,
+          "minConfidence": 0.9983047842979431,
+          "raw": [
+            "6.82",
+            "1,000.00",
+            "0.00",
+            "351.16"
+          ]
+        },
+        "wind": {
+          "status": "ok",
+          "volume": 0.98,
+          "max": 1000.0,
+          "min": 0.0,
+          "weighted": 367.82,
+          "minConfidence": 0.9952484965324402,
+          "raw": [
+            "0.98",
+            "1,000.00",
+            "0.00",
+            "367.82"
+          ]
+        },
+        "solar": {
+          "status": "ok",
+          "volume": 0.64,
+          "max": 1000.0,
+          "min": 0.0,
+          "weighted": 80.05,
+          "minConfidence": 0.9920332431793213,
+          "raw": [
+            "0.64",
+            "1,000.00",
+            "0.00",
+            "80.05"
+          ]
+        }
+      },
+      "realTime": {
+        "overall": {
+          "status": "ok",
+          "volume": 6.93,
+          "max": 608.71,
+          "min": 0.0,
+          "weighted": 346.82,
+          "minConfidence": 0.9985253810882568,
+          "raw": [
+            "6.93",
+            "608.71",
+            "0.00",
+            "346.82"
+          ]
+        },
+        "wind": {
+          "status": "ok",
+          "volume": 1.05,
+          "max": 608.71,
+          "min": 0.0,
+          "weighted": 367.68,
+          "minConfidence": 0.9989867210388184,
+          "raw": [
+            "1.05",
+            "608.71",
+            "0.00",
+            "367.68"
+          ]
+        },
+        "solar": {
+          "status": "ok",
+          "volume": 0.68,
+          "max": 608.71,
+          "min": 0.0,
+          "weighted": 87.81,
+          "minConfidence": 0.9987661838531494,
+          "raw": [
+            "0.68",
+            "608.71",
+            "0.00",
+            "87.81"
+          ]
+        }
+      },
+      "status": "ok",
+      "overallStatus": "ok"
     }
   ]
 }

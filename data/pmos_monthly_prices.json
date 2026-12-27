@@ -1,8 +1,8 @@
 {
-  "directoryCheckedAt": "2026-12-21T10:33:00+08:00",
+  "directoryCheckedAt": "2026-12-27T23:31:00+08:00",
   "directoryLatestListedMonth": "2026-11",
   "directoryEntryCount": 9,
-  "directoryRecheckScope": "2026-12-21 目录复查 9 条，最新 2026-11；打开 2026-11 条目取得 fileId 并下载官方 PDF 核验正文。",
+  "directoryRecheckScope": "2026-12-27 目录复查 9 条，最新仍为 2026-11（发布 2026-12-18）；未新增月份，正文核验沿用 2026-12-21。",
   "verifiedAt": "2026-12-21T10:33:00+08:00",
   "verificationMethod": "Scrapling StealthySession（真实 Chrome）通过站点动态风控后，按「市场运营→交易组织及出清→新能源实时现货月度出清均价（月）」逐级进入目录，读取8条列表并打开2026年10月条目；下载官方PDF原件（fileId=nc47916a…）并用 Ghostscript 提取正文数值。目录复查时间与正文核验时间分别记录。",
   "rows": [

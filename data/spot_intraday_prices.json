@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T02:30:29.619Z",
+  "generatedAt": "2026-12-27T15:28:30.336Z",
   "source": "陕西电力交易中心（SNPX）现货出清电价分布接口",
   "sourcePage": "https://snpx.com.cn/#/home/marketData/transactionData/spotmarketsection",
   "endpoint": "/sso-portal/large/screen/statistic/v2/spotClearingPriceDistribution",
@@ -25798,7 +25798,7 @@
           "charge2hAvg": 40.0,
           "charge2hStart": "12:00",
           "discharge2hAvg": 383.3,
-          "discharge2hStart": "17:00",
+          "discharge2hStart": "16:45",
           "spread2h2h": 343.3
         },
         "status": "ok"
@@ -28215,9 +28215,9 @@
           "zeroSlots": 0,
           "charge2hAvg": 40.0,
           "charge2hStart": "09:15",
-          "discharge2hAvg": 466.85,
+          "discharge2hAvg": 466.86,
           "discharge2hStart": "21:00",
-          "spread2h2h": 426.85
+          "spread2h2h": 426.86
         },
         "status": "ok"
       },
@@ -46754,7 +46754,7 @@
           "charge2hAvg": 40.0,
           "charge2hStart": "09:30",
           "discharge2hAvg": 241.55,
-          "discharge2hStart": "21:45",
+          "discharge2hStart": "22:15",
           "spread2h2h": 201.55
         },
         "status": "ok"
@@ -49976,7 +49976,7 @@
           "theorySpread": 517,
           "zeroSlots": 0,
           "charge2hAvg": 175.79,
-          "charge2hStart": "04:15",
+          "charge2hStart": "05:15",
           "discharge2hAvg": 495.77,
           "discharge2hStart": "10:00",
           "spread2h2h": 319.97
@@ -95919,9 +95919,9 @@
           "zeroSlots": 0,
           "charge2hAvg": 40.0,
           "charge2hStart": "07:45",
-          "discharge2hAvg": 389.84,
+          "discharge2hAvg": 389.83,
           "discharge2hStart": "20:15",
-          "spread2h2h": 349.84
+          "spread2h2h": 349.83
         },
         "status": "ok"
       },
@@ -159593,7 +159593,7 @@
           "zeroSlots": 0,
           "charge2hAvg": 63.93,
           "charge2hStart": "08:45",
-          "discharge2hAvg": 469.96,
+          "discharge2hAvg": 469.95,
           "discharge2hStart": "19:00",
           "spread2h2h": 406.02
         },
@@ -255108,7 +255108,7 @@
           "charge2hStart": "13:45",
           "discharge2hAvg": 337.43,
           "discharge2hStart": "18:00",
-          "spread2h2h": 293.35
+          "spread2h2h": 293.36
         },
         "status": "ok"
       },
@@ -281299,9 +281299,9 @@
           "zeroSlots": 0,
           "charge2hAvg": 40.0,
           "charge2hStart": "12:15",
-          "discharge2hAvg": 908.2,
+          "discharge2hAvg": 908.21,
           "discharge2hStart": "17:15",
-          "spread2h2h": 868.2
+          "spread2h2h": 868.21
         },
         "status": "ok"
       },
@@ -285330,7 +285330,7 @@
           "charge2hAvg": 40.0,
           "charge2hStart": "01:30",
           "discharge2hAvg": 984.01,
-          "discharge2hStart": "17:15",
+          "discharge2hStart": "17:00",
           "spread2h2h": 944.01
         },
         "status": "ok"
@@ -290166,7 +290166,7 @@
           "charge2hAvg": 40.0,
           "charge2hStart": "12:15",
           "discharge2hAvg": 602.86,
-          "discharge2hStart": "17:15",
+          "discharge2hStart": "17:45",
           "spread2h2h": 562.86
         },
         "status": "ok"
@@ -569263,7 +569263,7 @@
           }
         ],
         "stats": {
-          "mean": 403.5,
+          "mean": 403.49,
           "max": 954.36,
           "min": 361.87,
           "theorySpread": 592.49,
@@ -578538,7 +578538,7 @@
           "charge2hAvg": 237.14,
           "charge2hStart": "13:15",
           "discharge2hAvg": 715.83,
-          "discharge2hStart": "18:15",
+          "discharge2hStart": "18:30",
           "spread2h2h": 478.69
         },
         "status": "ok"
@@ -581767,7 +581767,7 @@
         },
         "status": "ok"
       },
-      "officialPriceMissing": true
+      "officialPriceMissing": false
     },
     {
       "date": "2026-12-24",
@@ -582573,7 +582573,7 @@
         },
         "status": "ok"
       },
-      "officialPriceMissing": true
+      "officialPriceMissing": false
     },
     {
       "date": "2026-12-25",
@@ -583379,23 +583379,829 @@
         },
         "status": "ok"
       },
-      "officialPriceMissing": true
+      "officialPriceMissing": false
+    },
+    {
+      "date": "2026-12-26",
+      "dayAhead": {
+        "slots": [
+          {
+            "time": "00:15",
+            "price": 931.5
+          },
+          {
+            "time": "00:30",
+            "price": 539.91
+          },
+          {
+            "time": "00:45",
+            "price": 508.83
+          },
+          {
+            "time": "01:00",
+            "price": 459.39
+          },
+          {
+            "time": "01:15",
+            "price": 453.57
+          },
+          {
+            "time": "01:30",
+            "price": 452.41
+          },
+          {
+            "time": "01:45",
+            "price": 449.88
+          },
+          {
+            "time": "02:00",
+            "price": 442
+          },
+          {
+            "time": "02:15",
+            "price": 436
+          },
+          {
+            "time": "02:30",
+            "price": 432
+          },
+          {
+            "time": "02:45",
+            "price": 431
+          },
+          {
+            "time": "03:00",
+            "price": 431
+          },
+          {
+            "time": "03:15",
+            "price": 410
+          },
+          {
+            "time": "03:30",
+            "price": 400
+          },
+          {
+            "time": "03:45",
+            "price": 385
+          },
+          {
+            "time": "04:00",
+            "price": 380
+          },
+          {
+            "time": "04:15",
+            "price": 380
+          },
+          {
+            "time": "04:30",
+            "price": 375
+          },
+          {
+            "time": "04:45",
+            "price": 370
+          },
+          {
+            "time": "05:00",
+            "price": 365
+          },
+          {
+            "time": "05:15",
+            "price": 360
+          },
+          {
+            "time": "05:30",
+            "price": 360
+          },
+          {
+            "time": "05:45",
+            "price": 365
+          },
+          {
+            "time": "06:00",
+            "price": 375
+          },
+          {
+            "time": "06:15",
+            "price": 383
+          },
+          {
+            "time": "06:30",
+            "price": 383
+          },
+          {
+            "time": "06:45",
+            "price": 385
+          },
+          {
+            "time": "07:00",
+            "price": 400
+          },
+          {
+            "time": "07:15",
+            "price": 420
+          },
+          {
+            "time": "07:30",
+            "price": 436
+          },
+          {
+            "time": "07:45",
+            "price": 457.46
+          },
+          {
+            "time": "08:00",
+            "price": 510.5
+          },
+          {
+            "time": "08:15",
+            "price": 489.09
+          },
+          {
+            "time": "08:30",
+            "price": 451.53
+          },
+          {
+            "time": "08:45",
+            "price": 449.71
+          },
+          {
+            "time": "09:00",
+            "price": 444.15
+          },
+          {
+            "time": "09:15",
+            "price": 414.09
+          },
+          {
+            "time": "09:30",
+            "price": 298.36
+          },
+          {
+            "time": "09:45",
+            "price": 274.91
+          },
+          {
+            "time": "10:00",
+            "price": 259.43
+          },
+          {
+            "time": "10:15",
+            "price": 251.69
+          },
+          {
+            "time": "10:30",
+            "price": 88.22
+          },
+          {
+            "time": "10:45",
+            "price": 0
+          },
+          {
+            "time": "11:00",
+            "price": 0
+          },
+          {
+            "time": "11:15",
+            "price": 0
+          },
+          {
+            "time": "11:30",
+            "price": 0
+          },
+          {
+            "time": "11:45",
+            "price": 0
+          },
+          {
+            "time": "12:00",
+            "price": 0
+          },
+          {
+            "time": "12:15",
+            "price": 0
+          },
+          {
+            "time": "12:30",
+            "price": 0
+          },
+          {
+            "time": "12:45",
+            "price": 0
+          },
+          {
+            "time": "13:00",
+            "price": 0
+          },
+          {
+            "time": "13:15",
+            "price": 0
+          },
+          {
+            "time": "13:30",
+            "price": 0
+          },
+          {
+            "time": "13:45",
+            "price": 0
+          },
+          {
+            "time": "14:00",
+            "price": 0
+          },
+          {
+            "time": "14:15",
+            "price": 0
+          },
+          {
+            "time": "14:30",
+            "price": 0
+          },
+          {
+            "time": "14:45",
+            "price": 0
+          },
+          {
+            "time": "15:00",
+            "price": 0
+          },
+          {
+            "time": "15:15",
+            "price": 0
+          },
+          {
+            "time": "15:30",
+            "price": 0
+          },
+          {
+            "time": "15:45",
+            "price": 281.82
+          },
+          {
+            "time": "16:00",
+            "price": 194.33
+          },
+          {
+            "time": "16:15",
+            "price": 208.43
+          },
+          {
+            "time": "16:30",
+            "price": 329.82
+          },
+          {
+            "time": "16:45",
+            "price": 365
+          },
+          {
+            "time": "17:00",
+            "price": 400
+          },
+          {
+            "time": "17:15",
+            "price": 450
+          },
+          {
+            "time": "17:30",
+            "price": 458.69
+          },
+          {
+            "time": "17:45",
+            "price": 498.32
+          },
+          {
+            "time": "18:00",
+            "price": 545.87
+          },
+          {
+            "time": "18:15",
+            "price": 546.7
+          },
+          {
+            "time": "18:30",
+            "price": 546.68
+          },
+          {
+            "time": "18:45",
+            "price": 546.68
+          },
+          {
+            "time": "19:00",
+            "price": 546.72
+          },
+          {
+            "time": "19:15",
+            "price": 546.66
+          },
+          {
+            "time": "19:30",
+            "price": 546.66
+          },
+          {
+            "time": "19:45",
+            "price": 546.64
+          },
+          {
+            "time": "20:00",
+            "price": 514.54
+          },
+          {
+            "time": "20:15",
+            "price": 458
+          },
+          {
+            "time": "20:30",
+            "price": 456
+          },
+          {
+            "time": "20:45",
+            "price": 455
+          },
+          {
+            "time": "21:00",
+            "price": 453
+          },
+          {
+            "time": "21:15",
+            "price": 449
+          },
+          {
+            "time": "21:30",
+            "price": 450
+          },
+          {
+            "time": "21:45",
+            "price": 453
+          },
+          {
+            "time": "22:00",
+            "price": 450
+          },
+          {
+            "time": "22:15",
+            "price": 458.6
+          },
+          {
+            "time": "22:30",
+            "price": 451.81
+          },
+          {
+            "time": "22:45",
+            "price": 452.61
+          },
+          {
+            "time": "23:00",
+            "price": 440
+          },
+          {
+            "time": "23:15",
+            "price": 454.56
+          },
+          {
+            "time": "23:30",
+            "price": 454.25
+          },
+          {
+            "time": "23:45",
+            "price": 452.61
+          },
+          {
+            "time": "24:00",
+            "price": 450.68
+          }
+        ],
+        "stats": {
+          "mean": 339.6,
+          "max": 931.5,
+          "min": 0,
+          "theorySpread": 931.5,
+          "zeroSlots": 20,
+          "charge2hAvg": 0.0,
+          "charge2hStart": "10:45",
+          "discharge2hAvg": 546.58,
+          "discharge2hStart": "18:00",
+          "spread2h2h": 546.58
+        },
+        "status": "ok"
+      },
+      "realTime": {
+        "slots": [
+          {
+            "time": "00:15",
+            "price": 540.14
+          },
+          {
+            "time": "00:30",
+            "price": 538.52
+          },
+          {
+            "time": "00:45",
+            "price": 508.85
+          },
+          {
+            "time": "01:00",
+            "price": 460.1
+          },
+          {
+            "time": "01:15",
+            "price": 454.55
+          },
+          {
+            "time": "01:30",
+            "price": 451.69
+          },
+          {
+            "time": "01:45",
+            "price": 447.94
+          },
+          {
+            "time": "02:00",
+            "price": 432
+          },
+          {
+            "time": "02:15",
+            "price": 430
+          },
+          {
+            "time": "02:30",
+            "price": 410
+          },
+          {
+            "time": "02:45",
+            "price": 400
+          },
+          {
+            "time": "03:00",
+            "price": 390
+          },
+          {
+            "time": "03:15",
+            "price": 380
+          },
+          {
+            "time": "03:30",
+            "price": 379
+          },
+          {
+            "time": "03:45",
+            "price": 360
+          },
+          {
+            "time": "04:00",
+            "price": 360
+          },
+          {
+            "time": "04:15",
+            "price": 365
+          },
+          {
+            "time": "04:30",
+            "price": 343.02
+          },
+          {
+            "time": "04:45",
+            "price": 345.73
+          },
+          {
+            "time": "05:00",
+            "price": 347.53
+          },
+          {
+            "time": "05:15",
+            "price": 336.98
+          },
+          {
+            "time": "05:30",
+            "price": 342.41
+          },
+          {
+            "time": "05:45",
+            "price": 345.78
+          },
+          {
+            "time": "06:00",
+            "price": 360
+          },
+          {
+            "time": "06:15",
+            "price": 375
+          },
+          {
+            "time": "06:30",
+            "price": 380
+          },
+          {
+            "time": "06:45",
+            "price": 370.13
+          },
+          {
+            "time": "07:00",
+            "price": 380
+          },
+          {
+            "time": "07:15",
+            "price": 390
+          },
+          {
+            "time": "07:30",
+            "price": 400
+          },
+          {
+            "time": "07:45",
+            "price": 428.56
+          },
+          {
+            "time": "08:00",
+            "price": 453.16
+          },
+          {
+            "time": "08:15",
+            "price": 451.06
+          },
+          {
+            "time": "08:30",
+            "price": 446.15
+          },
+          {
+            "time": "08:45",
+            "price": 448.21
+          },
+          {
+            "time": "09:00",
+            "price": 408.36
+          },
+          {
+            "time": "09:15",
+            "price": 400.87
+          },
+          {
+            "time": "09:30",
+            "price": 287.45
+          },
+          {
+            "time": "09:45",
+            "price": 290.55
+          },
+          {
+            "time": "10:00",
+            "price": 288.47
+          },
+          {
+            "time": "10:15",
+            "price": 194.94
+          },
+          {
+            "time": "10:30",
+            "price": 0
+          },
+          {
+            "time": "10:45",
+            "price": 0
+          },
+          {
+            "time": "11:00",
+            "price": 0
+          },
+          {
+            "time": "11:15",
+            "price": 0
+          },
+          {
+            "time": "11:30",
+            "price": 0
+          },
+          {
+            "time": "11:45",
+            "price": 0
+          },
+          {
+            "time": "12:00",
+            "price": 0
+          },
+          {
+            "time": "12:15",
+            "price": 0
+          },
+          {
+            "time": "12:30",
+            "price": 0
+          },
+          {
+            "time": "12:45",
+            "price": 0
+          },
+          {
+            "time": "13:00",
+            "price": 0
+          },
+          {
+            "time": "13:15",
+            "price": 0
+          },
+          {
+            "time": "13:30",
+            "price": 0
+          },
+          {
+            "time": "13:45",
+            "price": 0
+          },
+          {
+            "time": "14:00",
+            "price": 0
+          },
+          {
+            "time": "14:15",
+            "price": 0
+          },
+          {
+            "time": "14:30",
+            "price": 0
+          },
+          {
+            "time": "14:45",
+            "price": 0
+          },
+          {
+            "time": "15:00",
+            "price": 0
+          },
+          {
+            "time": "15:15",
+            "price": 0
+          },
+          {
+            "time": "15:30",
+            "price": 272.88
+          },
+          {
+            "time": "15:45",
+            "price": 300.23
+          },
+          {
+            "time": "16:00",
+            "price": 271.07
+          },
+          {
+            "time": "16:15",
+            "price": 240.52
+          },
+          {
+            "time": "16:30",
+            "price": 353.43
+          },
+          {
+            "time": "16:45",
+            "price": 400
+          },
+          {
+            "time": "17:00",
+            "price": 432
+          },
+          {
+            "time": "17:15",
+            "price": 456.91
+          },
+          {
+            "time": "17:30",
+            "price": 545.47
+          },
+          {
+            "time": "17:45",
+            "price": 591.83
+          },
+          {
+            "time": "18:00",
+            "price": 591.94
+          },
+          {
+            "time": "18:15",
+            "price": 592.08
+          },
+          {
+            "time": "18:30",
+            "price": 595.31
+          },
+          {
+            "time": "18:45",
+            "price": 595.27
+          },
+          {
+            "time": "19:00",
+            "price": 591.82
+          },
+          {
+            "time": "19:15",
+            "price": 546.63
+          },
+          {
+            "time": "19:30",
+            "price": 545.65
+          },
+          {
+            "time": "19:45",
+            "price": 543.9
+          },
+          {
+            "time": "20:00",
+            "price": 514.71
+          },
+          {
+            "time": "20:15",
+            "price": 455
+          },
+          {
+            "time": "20:30",
+            "price": 459
+          },
+          {
+            "time": "20:45",
+            "price": 458
+          },
+          {
+            "time": "21:00",
+            "price": 455
+          },
+          {
+            "time": "21:15",
+            "price": 449
+          },
+          {
+            "time": "21:30",
+            "price": 449
+          },
+          {
+            "time": "21:45",
+            "price": 454
+          },
+          {
+            "time": "22:00",
+            "price": 455
+          },
+          {
+            "time": "22:15",
+            "price": 499.46
+          },
+          {
+            "time": "22:30",
+            "price": 459
+          },
+          {
+            "time": "22:45",
+            "price": 458.69
+          },
+          {
+            "time": "23:00",
+            "price": 454.73
+          },
+          {
+            "time": "23:15",
+            "price": 459.59
+          },
+          {
+            "time": "23:30",
+            "price": 457.47
+          },
+          {
+            "time": "23:45",
+            "price": 453.59
+          },
+          {
+            "time": "24:00",
+            "price": 453.52
+          }
+        ],
+        "stats": {
+          "mean": 337.85,
+          "max": 595.31,
+          "min": 0,
+          "theorySpread": 595.31,
+          "zeroSlots": 20,
+          "charge2hAvg": 0.0,
+          "charge2hStart": "10:30",
+          "discharge2hAvg": 581.32,
+          "discharge2hStart": "17:45",
+          "spread2h2h": 581.32
+        },
+        "status": "ok"
+      },
+      "officialPriceMissing": false
     }
   ],
   "issues": [],
   "coverage": {
     "first": "2025-01-01",
-    "last": "2026-12-25",
-    "days": 724,
-    "daysWithOfficialData": 712,
-    "daysWithValidDayAhead": 716
+    "last": "2026-12-26",
+    "days": 725,
+    "daysWithOfficialData": 716,
+    "daysWithValidDayAhead": 717
   },
   "summary": {
-    "spread2h2hMean": 427.6,
-    "spread2h2hMedian": 386.6,
+    "spread2h2hMean": 427.8,
+    "spread2h2hMedian": 386.8,
     "spread2h2hMin": 0.0,
     "spread2h2hMax": 1000.0,
-    "daysWithZeroPriceSlotPct": 37.7,
+    "daysWithZeroPriceSlotPct": 37.8,
     "note": "spread2h2h 为连续 2 小时充/放窗口价差，未扣输配电价、线损、系统运行费与效率损失，属上限估计。"
   },
   "qualityNote": "status=no_data 仅在“该日 96 点全为 0 且官网价格为空”时使用，为无数据；若官网价存在（含 0），全零视为真实零价，status=ok。春节期间（如 2026-02-19~21）官方价本身可低至 0~3.59 元/MWh，属真实行情。"
