@@ -1,5 +1,5 @@
 {
-  "extractedAt": "2026-12-24T02:31:14.353546Z",
+  "extractedAt": "2026-12-27T02:31:20.790460Z",
   "calls": [
     {
       "bizDay": "2025-01-14",
@@ -741,6 +741,16 @@
     },
     {
       "bizDay": "2026-12-22",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-12-24",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-12-25",
       "code": 200,
       "count": 15
     }
@@ -7955,6 +7965,36 @@
       "fourPrice": "579.09",
       "fivePrice": "338.33",
       "sixPrice": "460.22"
+    },
+    {
+      "time": "2026-12-23",
+      "areaCode": null,
+      "firstPrice": "444.6",
+      "secondPrice": "485.19",
+      "thirdPrice": "465.01",
+      "fourPrice": "509.58",
+      "fivePrice": "280.76",
+      "sixPrice": "306.47"
+    },
+    {
+      "time": "2026-12-24",
+      "areaCode": null,
+      "firstPrice": "378.11",
+      "secondPrice": "368.9",
+      "thirdPrice": "386.39",
+      "fourPrice": "376.74",
+      "fivePrice": "348.5",
+      "sixPrice": "341.84"
+    },
+    {
+      "time": "2026-12-25",
+      "areaCode": null,
+      "firstPrice": "349.67",
+      "secondPrice": "385.78",
+      "thirdPrice": "377.3",
+      "fourPrice": "419.45",
+      "fivePrice": "257.0",
+      "sixPrice": "271.53"
     }
   ],
   "sourcePage": "https://snpx.com.cn/#/home/marketData/transactionData/spotmarketsection",
