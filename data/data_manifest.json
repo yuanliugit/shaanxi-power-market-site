@@ -1,6 +1,6 @@
 {
   "dataset": "陕西现货市场数据包",
-  "generatedAt": "2026-12-28T15:02:12.297Z",
+  "generatedAt": "2026-12-28T22:45:45.036Z",
   "source": {
     "official": "陕西电力交易中心官网结构化接口",
     "wechat": "陕西电力交易中心官方微信公众号日报原图（OCR）",
@@ -12,23 +12,23 @@
   "coverage": {
     "official": {
       "first": "2025-01-01",
-      "last": "2026-12-26",
-      "rows": 725
+      "last": "2026-12-27",
+      "rows": 726
     },
     "types": {
       "first": "2025-01-01",
-      "last": "2026-12-26",
-      "rows": 725
+      "last": "2026-12-27",
+      "rows": 726
     },
     "windSolar": {
       "first": "2025-04-06",
-      "last": "2026-12-26",
-      "rows": 627
+      "last": "2026-12-27",
+      "rows": 628
     },
     "flash": {
       "first": "2026-09-06",
-      "last": "2026-12-26",
-      "rows": 112
+      "last": "2026-12-27",
+      "rows": 113
     },
     "pmos": {
       "months": [
@@ -46,8 +46,8 @@
     },
     "intraday": {
       "first": "2025-01-01",
-      "last": "2026-12-26",
-      "days": 725
+      "last": "2026-12-27",
+      "days": 726
     },
     "hydroMonthly": {
       "trading": {
@@ -63,8 +63,8 @@
     },
     "fusionHydro": {
       "first": "2025-07-26",
-      "last": "2026-12-26",
-      "rows": 516
+      "last": "2026-12-27",
+      "rows": 517
     }
   },
   "units": {
@@ -78,7 +78,7 @@
     "fusionHydro": "中长期日融合交易（非现货市场）：电量 MWh，价格 元/MWh；status=no_trade 表示当日无成交，数值严格为 null。"
   },
   "freshness": {
-    "dataVerifiedThrough": "2026-12-26",
+    "dataVerifiedThrough": "2026-12-27",
     "remoteLatestConfirmed": true,
     "unconfirmedFrom": null,
     "statusCheckedAt": "2026-12-27T23:34:00+08:00",
@@ -94,48 +94,48 @@
   },
   "files": {
     "data/snpx_spot_history.json": {
-      "bytes": 152482,
-      "sha256": "c31b8b283548eb455bcc83a230b7216f3ac53e369f74f0fbf0ed2f2c78a1b4f0"
+      "bytes": 152836,
+      "sha256": "ec74325370ec6e81193bcd54e0e93eae90ac1d8578ee88d4295013b39e2fe3b0"
     },
     "data/snpx_spot_types.json": {
-      "bytes": 187270,
-      "sha256": "6ac8b83953ad6416c6fc5645f7a0bf3b52cb88e0b111ddf777f2d7b14570514d"
+      "bytes": 187671,
+      "sha256": "741f54007162dfc9b66f92508294d15c710b88293e9ea7da099b527c62cb1d7b"
     },
     "data/wechat_wind_solar_prices.json": {
-      "bytes": 1442248,
-      "sha256": "2dff3c24d22c8f72db7f1405026b7391ed3ceb3eb1c544dd8105ec6a237d290c"
+      "bytes": 1444587,
+      "sha256": "3063d52c131b47ad79253b49b731a47d78871ffa3497aa15e9eebdf6c1edd733"
     },
     "data/wechat_daily_flash.json": {
-      "bytes": 199376,
-      "sha256": "ea63311b9ca6973c0ebc5eea43e87e8f27917eee4a4a538bbd52a5d9f98b0424"
+      "bytes": 201152,
+      "sha256": "38d53f88ace3c29aae1e482fd0c2fb5a6630edfce4fb96dad8c779ea6749a496"
     },
     "data/pmos_monthly_prices.json": {
       "bytes": 3882,
       "sha256": "942e2c107db33b915945116237e5978aa041ab3d30cdc7e6e20bce2ed7bedc31"
     },
     "data/spot_intraday_prices.json": {
-      "bytes": 11756470,
-      "sha256": "0f9328a84552eda83201353e0b07e51fbdb8ce8992b80df94644de0a2128e0cf"
+      "bytes": 11772896,
+      "sha256": "15daae968eec306daddcca11eba6a49d00b095c8d827f39c47a8841cc188c0b9"
     },
     "data/sn_daigou_prices.json": {
       "bytes": 303608,
       "sha256": "b2ee525f64119d190a3af889035c82310004adda43d94be73fda4c8eef5347e6"
     },
     "data/snpx_hydro_monthly.json": {
-      "bytes": 75962,
-      "sha256": "dd2a71df05a8614f4e948bb89849e98d859ae90a340a26d321178fca94770da1"
+      "bytes": 75961,
+      "sha256": "53d40378b26d561d9dac2cce76ca8e0afd3a6278c859ca09764ce42fd2ff8551"
     },
     "data/wechat_daily_fusion_hydro.json": {
-      "bytes": 894032,
-      "sha256": "2672ab171aa2aecccf4c46b56b098bfb600372554dc772aff22d91c9aa9db030"
+      "bytes": 895776,
+      "sha256": "418102d70c12fcbc3d844e8ae85d6ebfec7832103107ba4aa1efbec483f01ca0"
     },
     "data/data_snapshot.json": {
       "bytes": 400,
-      "sha256": "11f76eab589a5809d8b8e48a6d3cb462cdac9e08e0f81e60758de31f9d8ed748"
+      "sha256": "6c5bfb77c733d0d86f0de85a1330d841004cabd7b64be4e57c92ba5c8397afbc"
     },
     "downloads/陕西现货市场每日出清价格跟踪_2025至今_含风光分项.xlsx": {
-      "bytes": 384310,
-      "sha256": "05d93014dddef7871d5d4dbfd91473fb63881c6066d26a15490595a97eca4d97"
+      "bytes": 384927,
+      "sha256": "239617af6d54e471e3392facd49fdb2bca1e5ce76ca4bfd8f0ad62f803939010"
     }
   }
 }

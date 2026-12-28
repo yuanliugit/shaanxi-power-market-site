@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "extractedAt": "2026-12-28T04:21:37.001Z",
+  "extractedAt": "2026-12-28T22:43:05.186Z",
   "source": "陕西电力交易中心官网（SNPX）公开结构化接口（免登录）",
   "modId": "30672",
   "spotDisclosureNote": "陕西电力现货市场（官网 greenSpotTradingOverview / greenSpotTradingFireLateralCurve / spotMarket/quote、公众号现货日报图0、PMOS月度均价）均未披露水电分项；本文件覆盖官方公开披露的中长期水电月度交易与发电侧月度结算口径，严禁与现货出清价格混用。",
@@ -575,17 +575,17 @@
       },
       {
         "month": "2026-12",
-        "hydropowerPowerMWh": 272845.99,
-        "hydropowerPowerYiKWh": 2.7285,
-        "hydropowerPrice": 364.36,
-        "newEnergyPowerMWh": 139150.93,
-        "newEnergyPowerYiKWh": 1.3915,
-        "newEnergyPrice": 364.42,
+        "hydropowerPowerMWh": 274204.02,
+        "hydropowerPowerYiKWh": 2.742,
+        "hydropowerPrice": 364.81,
+        "newEnergyPowerMWh": 138570.05,
+        "newEnergyPowerYiKWh": 1.3857,
+        "newEnergyPrice": 365.57,
         "raw": {
-          "hydropowerPower": "272845.99",
-          "hydropowerPrice": "364.36",
-          "newEnergyPower": "139150.93",
-          "newEnergyPrice": "364.42"
+          "hydropowerPower": "274204.02",
+          "hydropowerPrice": "364.81",
+          "newEnergyPower": "138570.05",
+          "newEnergyPrice": "365.57"
         }
       }
     ]
@@ -2454,7 +2454,7 @@
     ]
   },
   "installedCapacitySnapshot": {
-    "capturedAt": "2026-12-28T04:21:37.001Z",
+    "capturedAt": "2026-12-28T22:43:05.186Z",
     "endpoint": "/sso-portal/portal/marketData/v2/getPowerPlantUnitInstallStatus",
     "units": {
       "count": "家",

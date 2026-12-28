@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T15:28:30.336Z",
+  "generatedAt": "2026-12-28T22:40:05.401Z",
   "source": "陕西电力交易中心（SNPX）现货出清电价分布接口",
   "sourcePage": "https://snpx.com.cn/#/home/marketData/transactionData/spotmarketsection",
   "endpoint": "/sso-portal/large/screen/statistic/v2/spotClearingPriceDistribution",
@@ -584186,22 +584186,828 @@
         "status": "ok"
       },
       "officialPriceMissing": false
+    },
+    {
+      "date": "2026-12-27",
+      "dayAhead": {
+        "slots": [
+          {
+            "time": "00:15",
+            "price": 535.66
+          },
+          {
+            "time": "00:30",
+            "price": 451.71
+          },
+          {
+            "time": "00:45",
+            "price": 448.2
+          },
+          {
+            "time": "01:00",
+            "price": 443.89
+          },
+          {
+            "time": "01:15",
+            "price": 398.4
+          },
+          {
+            "time": "01:30",
+            "price": 398.4
+          },
+          {
+            "time": "01:45",
+            "price": 398.4
+          },
+          {
+            "time": "02:00",
+            "price": 396.6
+          },
+          {
+            "time": "02:15",
+            "price": 396.6
+          },
+          {
+            "time": "02:30",
+            "price": 395.7
+          },
+          {
+            "time": "02:45",
+            "price": 393.76
+          },
+          {
+            "time": "03:00",
+            "price": 391.82
+          },
+          {
+            "time": "03:15",
+            "price": 389.88
+          },
+          {
+            "time": "03:30",
+            "price": 388.91
+          },
+          {
+            "time": "03:45",
+            "price": 384
+          },
+          {
+            "time": "04:00",
+            "price": 383
+          },
+          {
+            "time": "04:15",
+            "price": 383
+          },
+          {
+            "time": "04:30",
+            "price": 382
+          },
+          {
+            "time": "04:45",
+            "price": 381
+          },
+          {
+            "time": "05:00",
+            "price": 381
+          },
+          {
+            "time": "05:15",
+            "price": 381
+          },
+          {
+            "time": "05:30",
+            "price": 381
+          },
+          {
+            "time": "05:45",
+            "price": 383
+          },
+          {
+            "time": "06:00",
+            "price": 384
+          },
+          {
+            "time": "06:15",
+            "price": 389.88
+          },
+          {
+            "time": "06:30",
+            "price": 395.69
+          },
+          {
+            "time": "06:45",
+            "price": 396.59
+          },
+          {
+            "time": "07:00",
+            "price": 398.61
+          },
+          {
+            "time": "07:15",
+            "price": 399.58
+          },
+          {
+            "time": "07:30",
+            "price": 426.68
+          },
+          {
+            "time": "07:45",
+            "price": 451.69
+          },
+          {
+            "time": "08:00",
+            "price": 495.53
+          },
+          {
+            "time": "08:15",
+            "price": 448.2
+          },
+          {
+            "time": "08:30",
+            "price": 448.22
+          },
+          {
+            "time": "08:45",
+            "price": 446.56
+          },
+          {
+            "time": "09:00",
+            "price": 395.58
+          },
+          {
+            "time": "09:15",
+            "price": 392.59
+          },
+          {
+            "time": "09:30",
+            "price": 301.24
+          },
+          {
+            "time": "09:45",
+            "price": 298.81
+          },
+          {
+            "time": "10:00",
+            "price": 276.8
+          },
+          {
+            "time": "10:15",
+            "price": 288.55
+          },
+          {
+            "time": "10:30",
+            "price": 250.98
+          },
+          {
+            "time": "10:45",
+            "price": 247.68
+          },
+          {
+            "time": "11:00",
+            "price": 87.96
+          },
+          {
+            "time": "11:15",
+            "price": 0
+          },
+          {
+            "time": "11:30",
+            "price": 0
+          },
+          {
+            "time": "11:45",
+            "price": 0
+          },
+          {
+            "time": "12:00",
+            "price": 0
+          },
+          {
+            "time": "12:15",
+            "price": 0
+          },
+          {
+            "time": "12:30",
+            "price": 0
+          },
+          {
+            "time": "12:45",
+            "price": 0
+          },
+          {
+            "time": "13:00",
+            "price": 0
+          },
+          {
+            "time": "13:15",
+            "price": 0
+          },
+          {
+            "time": "13:30",
+            "price": 0
+          },
+          {
+            "time": "13:45",
+            "price": 0
+          },
+          {
+            "time": "14:00",
+            "price": 0
+          },
+          {
+            "time": "14:15",
+            "price": 0
+          },
+          {
+            "time": "14:30",
+            "price": 0
+          },
+          {
+            "time": "14:45",
+            "price": 0
+          },
+          {
+            "time": "15:00",
+            "price": 8.38
+          },
+          {
+            "time": "15:15",
+            "price": 226.3
+          },
+          {
+            "time": "15:30",
+            "price": 265.79
+          },
+          {
+            "time": "15:45",
+            "price": 252.35
+          },
+          {
+            "time": "16:00",
+            "price": 285.37
+          },
+          {
+            "time": "16:15",
+            "price": 346.91
+          },
+          {
+            "time": "16:30",
+            "price": 406.1
+          },
+          {
+            "time": "16:45",
+            "price": 448.06
+          },
+          {
+            "time": "17:00",
+            "price": 451.62
+          },
+          {
+            "time": "17:15",
+            "price": 479.27
+          },
+          {
+            "time": "17:30",
+            "price": 539.86
+          },
+          {
+            "time": "17:45",
+            "price": 544.81
+          },
+          {
+            "time": "18:00",
+            "price": 564.18
+          },
+          {
+            "time": "18:15",
+            "price": 641.54
+          },
+          {
+            "time": "18:30",
+            "price": 641.54
+          },
+          {
+            "time": "18:45",
+            "price": 732.08
+          },
+          {
+            "time": "19:00",
+            "price": 641.57
+          },
+          {
+            "time": "19:15",
+            "price": 732.11
+          },
+          {
+            "time": "19:30",
+            "price": 732.11
+          },
+          {
+            "time": "19:45",
+            "price": 641.59
+          },
+          {
+            "time": "20:00",
+            "price": 641.58
+          },
+          {
+            "time": "20:15",
+            "price": 544.78
+          },
+          {
+            "time": "20:30",
+            "price": 544.8
+          },
+          {
+            "time": "20:45",
+            "price": 544.79
+          },
+          {
+            "time": "21:00",
+            "price": 544.75
+          },
+          {
+            "time": "21:15",
+            "price": 496.3
+          },
+          {
+            "time": "21:30",
+            "price": 539.68
+          },
+          {
+            "time": "21:45",
+            "price": 539.91
+          },
+          {
+            "time": "22:00",
+            "price": 539.91
+          },
+          {
+            "time": "22:15",
+            "price": 540.19
+          },
+          {
+            "time": "22:30",
+            "price": 540.24
+          },
+          {
+            "time": "22:45",
+            "price": 540.27
+          },
+          {
+            "time": "23:00",
+            "price": 479.35
+          },
+          {
+            "time": "23:15",
+            "price": 540.5
+          },
+          {
+            "time": "23:30",
+            "price": 540.38
+          },
+          {
+            "time": "23:45",
+            "price": 495.34
+          },
+          {
+            "time": "24:00",
+            "price": 495.48
+          }
+        ],
+        "stats": {
+          "mean": 370.61,
+          "max": 732.11,
+          "min": 0,
+          "theorySpread": 732.11,
+          "zeroSlots": 15,
+          "charge2hAvg": 0.0,
+          "charge2hStart": "11:15",
+          "discharge2hAvg": 675.51,
+          "discharge2hStart": "18:15",
+          "spread2h2h": 675.51
+        },
+        "status": "ok"
+      },
+      "realTime": {
+        "slots": [
+          {
+            "time": "00:15",
+            "price": 453.1
+          },
+          {
+            "time": "00:30",
+            "price": 443.7
+          },
+          {
+            "time": "00:45",
+            "price": 447.21
+          },
+          {
+            "time": "01:00",
+            "price": 434.74
+          },
+          {
+            "time": "01:15",
+            "price": 392.24
+          },
+          {
+            "time": "01:30",
+            "price": 383.94
+          },
+          {
+            "time": "01:45",
+            "price": 378.48
+          },
+          {
+            "time": "02:00",
+            "price": 377.58
+          },
+          {
+            "time": "02:15",
+            "price": 377.5
+          },
+          {
+            "time": "02:30",
+            "price": 377.49
+          },
+          {
+            "time": "02:45",
+            "price": 374.06
+          },
+          {
+            "time": "03:00",
+            "price": 361.08
+          },
+          {
+            "time": "03:15",
+            "price": 364.99
+          },
+          {
+            "time": "03:30",
+            "price": 361.11
+          },
+          {
+            "time": "03:45",
+            "price": 356.52
+          },
+          {
+            "time": "04:00",
+            "price": 346.63
+          },
+          {
+            "time": "04:15",
+            "price": 345
+          },
+          {
+            "time": "04:30",
+            "price": 345
+          },
+          {
+            "time": "04:45",
+            "price": 340
+          },
+          {
+            "time": "05:00",
+            "price": 350
+          },
+          {
+            "time": "05:15",
+            "price": 340
+          },
+          {
+            "time": "05:30",
+            "price": 340
+          },
+          {
+            "time": "05:45",
+            "price": 345
+          },
+          {
+            "time": "06:00",
+            "price": 357
+          },
+          {
+            "time": "06:15",
+            "price": 380
+          },
+          {
+            "time": "06:30",
+            "price": 385
+          },
+          {
+            "time": "06:45",
+            "price": 388.91
+          },
+          {
+            "time": "07:00",
+            "price": 386
+          },
+          {
+            "time": "07:15",
+            "price": 394.79
+          },
+          {
+            "time": "07:30",
+            "price": 409.28
+          },
+          {
+            "time": "07:45",
+            "price": 448.14
+          },
+          {
+            "time": "08:00",
+            "price": 448.29
+          },
+          {
+            "time": "08:15",
+            "price": 448.16
+          },
+          {
+            "time": "08:30",
+            "price": 433.21
+          },
+          {
+            "time": "08:45",
+            "price": 433.38
+          },
+          {
+            "time": "09:00",
+            "price": 381.42
+          },
+          {
+            "time": "09:15",
+            "price": 405.36
+          },
+          {
+            "time": "09:30",
+            "price": 250.88
+          },
+          {
+            "time": "09:45",
+            "price": 261.78
+          },
+          {
+            "time": "10:00",
+            "price": 254.57
+          },
+          {
+            "time": "10:15",
+            "price": 246.03
+          },
+          {
+            "time": "10:30",
+            "price": 8.75
+          },
+          {
+            "time": "10:45",
+            "price": 209.28
+          },
+          {
+            "time": "11:00",
+            "price": 209.74
+          },
+          {
+            "time": "11:15",
+            "price": 0
+          },
+          {
+            "time": "11:30",
+            "price": 0
+          },
+          {
+            "time": "11:45",
+            "price": 0
+          },
+          {
+            "time": "12:00",
+            "price": 8.49
+          },
+          {
+            "time": "12:15",
+            "price": 189.04
+          },
+          {
+            "time": "12:30",
+            "price": 0
+          },
+          {
+            "time": "12:45",
+            "price": 0
+          },
+          {
+            "time": "13:00",
+            "price": 0
+          },
+          {
+            "time": "13:15",
+            "price": 0
+          },
+          {
+            "time": "13:30",
+            "price": 0
+          },
+          {
+            "time": "13:45",
+            "price": 0
+          },
+          {
+            "time": "14:00",
+            "price": 0
+          },
+          {
+            "time": "14:15",
+            "price": 0
+          },
+          {
+            "time": "14:30",
+            "price": 0
+          },
+          {
+            "time": "14:45",
+            "price": 195.4
+          },
+          {
+            "time": "15:00",
+            "price": 185.74
+          },
+          {
+            "time": "15:15",
+            "price": 208.17
+          },
+          {
+            "time": "15:30",
+            "price": 208.75
+          },
+          {
+            "time": "15:45",
+            "price": 254.38
+          },
+          {
+            "time": "16:00",
+            "price": 290.09
+          },
+          {
+            "time": "16:15",
+            "price": 345.43
+          },
+          {
+            "time": "16:30",
+            "price": 438.42
+          },
+          {
+            "time": "16:45",
+            "price": 448.01
+          },
+          {
+            "time": "17:00",
+            "price": 495.43
+          },
+          {
+            "time": "17:15",
+            "price": 540.13
+          },
+          {
+            "time": "17:30",
+            "price": 622.33
+          },
+          {
+            "time": "17:45",
+            "price": 634.59
+          },
+          {
+            "time": "18:00",
+            "price": 572.79
+          },
+          {
+            "time": "18:15",
+            "price": 544.75
+          },
+          {
+            "time": "18:30",
+            "price": 544.74
+          },
+          {
+            "time": "18:45",
+            "price": 544.71
+          },
+          {
+            "time": "19:00",
+            "price": 512.92
+          },
+          {
+            "time": "19:15",
+            "price": 535.04
+          },
+          {
+            "time": "19:30",
+            "price": 535.09
+          },
+          {
+            "time": "19:45",
+            "price": 479.16
+          },
+          {
+            "time": "20:00",
+            "price": 477.33
+          },
+          {
+            "time": "20:15",
+            "price": 459.31
+          },
+          {
+            "time": "20:30",
+            "price": 477.27
+          },
+          {
+            "time": "20:45",
+            "price": 459.3
+          },
+          {
+            "time": "21:00",
+            "price": 453.67
+          },
+          {
+            "time": "21:15",
+            "price": 453.67
+          },
+          {
+            "time": "21:30",
+            "price": 453.67
+          },
+          {
+            "time": "21:45",
+            "price": 453.67
+          },
+          {
+            "time": "22:00",
+            "price": 451.68
+          },
+          {
+            "time": "22:15",
+            "price": 447.6
+          },
+          {
+            "time": "22:30",
+            "price": 451.77
+          },
+          {
+            "time": "22:45",
+            "price": 451.58
+          },
+          {
+            "time": "23:00",
+            "price": 451.74
+          },
+          {
+            "time": "23:15",
+            "price": 450.99
+          },
+          {
+            "time": "23:30",
+            "price": 451.62
+          },
+          {
+            "time": "23:45",
+            "price": 451.64
+          },
+          {
+            "time": "24:00",
+            "price": 451.68
+          }
+        ],
+        "stats": {
+          "mean": 342.26,
+          "max": 634.59,
+          "min": 0,
+          "theorySpread": 634.59,
+          "zeroSlots": 12,
+          "charge2hAvg": 0.0,
+          "charge2hStart": "12:30",
+          "discharge2hAvg": 564.62,
+          "discharge2hStart": "17:15",
+          "spread2h2h": 564.62
+        },
+        "status": "ok"
+      },
+      "officialPriceMissing": false
     }
   ],
   "issues": [],
   "coverage": {
     "first": "2025-01-01",
-    "last": "2026-12-26",
-    "days": 725,
-    "daysWithOfficialData": 716,
-    "daysWithValidDayAhead": 717
+    "last": "2026-12-27",
+    "days": 726,
+    "daysWithOfficialData": 717,
+    "daysWithValidDayAhead": 718
   },
   "summary": {
-    "spread2h2hMean": 427.8,
+    "spread2h2hMean": 428.1,
     "spread2h2hMedian": 386.8,
     "spread2h2hMin": 0.0,
     "spread2h2hMax": 1000.0,
-    "daysWithZeroPriceSlotPct": 37.8,
+    "daysWithZeroPriceSlotPct": 37.9,
     "note": "spread2h2h 为连续 2 小时充/放窗口价差，未扣输配电价、线损、系统运行费与效率损失，属上限估计。"
   },
   "qualityNote": "status=no_data 仅在“该日 96 点全为 0 且官网价格为空”时使用，为无数据；若官网价存在（含 0），全零视为真实零价，status=ok。春节期间（如 2026-02-19~21）官方价本身可低至 0~3.59 元/MWh，属真实行情。"

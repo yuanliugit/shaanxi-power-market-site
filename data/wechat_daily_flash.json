@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T15:29:44.127Z",
+  "generatedAt": "2026-12-28T22:41:06.179Z",
   "source": "陕西电力交易中心官方微信公众号日报原图",
   "priceUnit": "元/MWh",
   "volumeUnit": "亿千瓦时",
   "seriesStart": "2026-09-06",
-  "latestVerifiedDate": "2026-12-26",
+  "latestVerifiedDate": "2026-12-27",
   "note": "独立快报序列，不覆盖官网主序列。缺失不填0，新能源合计不从风光反推。生成时间不是远端抓取时间；远端状态另见source_refresh_status.json。",
   "rows": [
     {
@@ -7282,6 +7282,71 @@
             "608.71",
             "0.00",
             "376.33"
+          ]
+        }
+      },
+      "renewableDayAhead": null,
+      "renewableRealTime": null
+    },
+    {
+      "date": "2026-12-27",
+      "source_url": "https://mp.weixin.qq.com/s?__biz=MzUxOTMxNjk0OQ==&mid=2247509335&idx=1&sn=9c295313574f3162eac74ddbf270aaf7&chksm=f9f991edce8e18fb3c38afd096aed79a7f43d907affd7e945347caa42d1b43df4d53c21bc4d1#rd",
+      "source_image": "/Users/ly/Documents/Codex/投资策略/wechat_all_images/2026-12-27_0.jpg",
+      "source_ocr": "ocr_weekly_out/2026-12-27_0_res.json",
+      "status": "official_daily_flash_not_website_backfill",
+      "dayAhead": {
+        "overall": {
+          "volumeYiKWh": 6.84,
+          "max": 750,
+          "min": 0,
+          "weighted": 381.65,
+          "confidence": 0.9984384179115295,
+          "raw": [
+            "6.84",
+            "750.00",
+            "0.00",
+            "381.65"
+          ]
+        },
+        "thermal": {
+          "volumeYiKWh": 5.45,
+          "max": 750,
+          "min": 0,
+          "weighted": 415.39,
+          "confidence": 0.9991165995597839,
+          "raw": [
+            "5.45",
+            "750.00",
+            "0.00",
+            "415.39"
+          ]
+        }
+      },
+      "realTime": {
+        "overall": {
+          "volumeYiKWh": 6.83,
+          "max": 1000,
+          "min": 0,
+          "weighted": 347.47,
+          "confidence": 0.9966238737106323,
+          "raw": [
+            "6.83",
+            "1,000.00",
+            "0.00",
+            "347.47"
+          ]
+        },
+        "thermal": {
+          "volumeYiKWh": 5.31,
+          "max": 962.16,
+          "min": 0,
+          "weighted": 375.03,
+          "confidence": 0.9989998936653137,
+          "raw": [
+            "5.31",
+            "962.16",
+            "0.00",
+            "375.03"
           ]
         }
       },
