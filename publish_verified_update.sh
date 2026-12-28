@@ -11,6 +11,8 @@ npm --prefix "$site_root" test
 if cmp -s "$site_root/public/data/data_manifest.json" "$publish_root/data/data_manifest.json" \
   && cmp -s "$site_root/public/data/snpx_spot_history.json" "$publish_root/data/snpx_spot_history.json" \
   && cmp -s "$site_root/public/data/wechat_wind_solar_prices.json" "$publish_root/data/wechat_wind_solar_prices.json" \
+  && cmp -s "$site_root/public/data/snpx_hydro_monthly.json" "$publish_root/data/snpx_hydro_monthly.json" \
+  && cmp -s "$site_root/public/data/wechat_daily_fusion_hydro.json" "$publish_root/data/wechat_daily_fusion_hydro.json" \
   && cmp -s "$site_root/public/downloads/$workbook_name" "$publish_root/downloads/$workbook_name"; then
   print "No verified data or workbook changes; skipping Git deployment."
   exit 0

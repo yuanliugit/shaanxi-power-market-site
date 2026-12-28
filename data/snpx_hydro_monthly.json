@@ -1,0 +1,2491 @@
+{
+  "schemaVersion": 1,
+  "extractedAt": "2026-12-28T04:21:37.001Z",
+  "source": "陕西电力交易中心官网（SNPX）公开结构化接口（免登录）",
+  "modId": "30672",
+  "spotDisclosureNote": "陕西电力现货市场（官网 greenSpotTradingOverview / greenSpotTradingFireLateralCurve / spotMarket/quote、公众号现货日报图0、PMOS月度均价）均未披露水电分项；本文件覆盖官方公开披露的中长期水电月度交易与发电侧月度结算口径，严禁与现货出清价格混用。",
+  "mediumLongTermTrading": {
+    "title": "交易行情-市场化可再生能源企业交易情况（水电与新能源对照）",
+    "sourcePage": "https://snpx.com.cn/#/home/marketData/transactionData/MarketTradingSituation",
+    "endpoint": "/sso-portal/trading/v2/transactionsByTypeOfPowerSupply",
+    "units": {
+      "hydropowerPowerMWh": "MWh（源站原始单位，前端除以1e5展示为亿千瓦时）",
+      "hydropowerPowerYiKWh": "亿千瓦时（由 MWh / 100000 换算）",
+      "hydropowerPrice": "元/MWh",
+      "newEnergyPowerMWh": "MWh",
+      "newEnergyPrice": "元/MWh"
+    },
+    "mapping": {
+      "newEnergyPrice": "新能源交易均价",
+      "hydropowerPrice": "水电交易均价",
+      "hydropowerPower": "水电交易电量",
+      "newEnergyPower": "新能源交易电量"
+    },
+    "pre2024Note": "经实测，2021-01至2023-12源站接口返回 hydropowerPower=0.0、hydropowerPrice=0.0（尚未纳入该月度统计），自2024-01起连续披露实际水电交易量价。",
+    "coverage": {
+      "first": "2024-01",
+      "last": "2026-12",
+      "months": 36,
+      "validHydroPriceMonths": 36,
+      "validHydroPowerMonths": 36
+    },
+    "calls": [
+      {
+        "time": "2024-12-01",
+        "code": 200,
+        "count": 12
+      },
+      {
+        "time": "2025-12-01",
+        "code": 200,
+        "count": 12
+      },
+      {
+        "time": "2026-12-01",
+        "code": 200,
+        "count": 12
+      }
+    ],
+    "skippedMonths": [],
+    "rows": [
+      {
+        "month": "2024-01",
+        "hydropowerPowerMWh": 63754,
+        "hydropowerPowerYiKWh": 0.6375,
+        "hydropowerPrice": 315.76,
+        "newEnergyPowerMWh": 1670375.82,
+        "newEnergyPowerYiKWh": 16.7038,
+        "newEnergyPrice": 319.21,
+        "raw": {
+          "hydropowerPower": "63754.0",
+          "hydropowerPrice": "315.76",
+          "newEnergyPower": "1670375.82",
+          "newEnergyPrice": "319.21"
+        }
+      },
+      {
+        "month": "2024-02",
+        "hydropowerPowerMWh": 76985,
+        "hydropowerPowerYiKWh": 0.7699,
+        "hydropowerPrice": 319.05,
+        "newEnergyPowerMWh": 1018092.17,
+        "newEnergyPowerYiKWh": 10.1809,
+        "newEnergyPrice": 355.77,
+        "raw": {
+          "hydropowerPower": "76985.0",
+          "hydropowerPrice": "319.05",
+          "newEnergyPower": "1018092.17",
+          "newEnergyPrice": "355.77"
+        }
+      },
+      {
+        "month": "2024-03",
+        "hydropowerPowerMWh": 136284.72,
+        "hydropowerPowerYiKWh": 1.3628,
+        "hydropowerPrice": 318.07,
+        "newEnergyPowerMWh": 2182249.67,
+        "newEnergyPowerYiKWh": 21.8225,
+        "newEnergyPrice": 358.19,
+        "raw": {
+          "hydropowerPower": "136284.72",
+          "hydropowerPrice": "318.07",
+          "newEnergyPower": "2182249.67",
+          "newEnergyPrice": "358.19"
+        }
+      },
+      {
+        "month": "2024-04",
+        "hydropowerPowerMWh": 164423,
+        "hydropowerPowerYiKWh": 1.6442,
+        "hydropowerPrice": 324.23,
+        "newEnergyPowerMWh": 2329721.58,
+        "newEnergyPowerYiKWh": 23.2972,
+        "newEnergyPrice": 361.59,
+        "raw": {
+          "hydropowerPower": "164423.0",
+          "hydropowerPrice": "324.23",
+          "newEnergyPower": "2329721.58",
+          "newEnergyPrice": "361.59"
+        }
+      },
+      {
+        "month": "2024-05",
+        "hydropowerPowerMWh": 279980.45,
+        "hydropowerPowerYiKWh": 2.7998,
+        "hydropowerPrice": 319.04,
+        "newEnergyPowerMWh": 3052184.78,
+        "newEnergyPowerYiKWh": 30.5218,
+        "newEnergyPrice": 360.99,
+        "raw": {
+          "hydropowerPower": "279980.45",
+          "hydropowerPrice": "319.04",
+          "newEnergyPower": "3052184.78",
+          "newEnergyPrice": "360.99"
+        }
+      },
+      {
+        "month": "2024-06",
+        "hydropowerPowerMWh": 136086.66,
+        "hydropowerPowerYiKWh": 1.3609,
+        "hydropowerPrice": 323.43,
+        "newEnergyPowerMWh": 2659174.85,
+        "newEnergyPowerYiKWh": 26.5917,
+        "newEnergyPrice": 362.58,
+        "raw": {
+          "hydropowerPower": "136086.66",
+          "hydropowerPrice": "323.43",
+          "newEnergyPower": "2659174.85",
+          "newEnergyPrice": "362.58"
+        }
+      },
+      {
+        "month": "2024-07",
+        "hydropowerPowerMWh": 233613.91,
+        "hydropowerPowerYiKWh": 2.3361,
+        "hydropowerPrice": 312.66,
+        "newEnergyPowerMWh": 2030071.53,
+        "newEnergyPowerYiKWh": 20.3007,
+        "newEnergyPrice": 366.16,
+        "raw": {
+          "hydropowerPower": "233613.91",
+          "hydropowerPrice": "312.66",
+          "newEnergyPower": "2030071.53",
+          "newEnergyPrice": "366.16"
+        }
+      },
+      {
+        "month": "2024-08",
+        "hydropowerPowerMWh": 129996,
+        "hydropowerPowerYiKWh": 1.3,
+        "hydropowerPrice": 319.18,
+        "newEnergyPowerMWh": 1696881.77,
+        "newEnergyPowerYiKWh": 16.9688,
+        "newEnergyPrice": 361.62,
+        "raw": {
+          "hydropowerPower": "129996.0",
+          "hydropowerPrice": "319.18",
+          "newEnergyPower": "1696881.77",
+          "newEnergyPrice": "361.62"
+        }
+      },
+      {
+        "month": "2024-09",
+        "hydropowerPowerMWh": 301137.92,
+        "hydropowerPowerYiKWh": 3.0114,
+        "hydropowerPrice": 323.79,
+        "newEnergyPowerMWh": 3615597.78,
+        "newEnergyPowerYiKWh": 36.156,
+        "newEnergyPrice": 361,
+        "raw": {
+          "hydropowerPower": "301137.92",
+          "hydropowerPrice": "323.79",
+          "newEnergyPower": "3615597.78",
+          "newEnergyPrice": "361.0"
+        }
+      },
+      {
+        "month": "2024-10",
+        "hydropowerPowerMWh": 133097,
+        "hydropowerPowerYiKWh": 1.331,
+        "hydropowerPrice": 318.41,
+        "newEnergyPowerMWh": 2746757.2,
+        "newEnergyPowerYiKWh": 27.4676,
+        "newEnergyPrice": 364.92,
+        "raw": {
+          "hydropowerPower": "133097.0",
+          "hydropowerPrice": "318.41",
+          "newEnergyPower": "2746757.2",
+          "newEnergyPrice": "364.92"
+        }
+      },
+      {
+        "month": "2024-11",
+        "hydropowerPowerMWh": 76097.99,
+        "hydropowerPowerYiKWh": 0.761,
+        "hydropowerPrice": 313.55,
+        "newEnergyPowerMWh": 2684609.41,
+        "newEnergyPowerYiKWh": 26.8461,
+        "newEnergyPrice": 346.26,
+        "raw": {
+          "hydropowerPower": "76097.99",
+          "hydropowerPrice": "313.55",
+          "newEnergyPower": "2684609.41",
+          "newEnergyPrice": "346.26"
+        }
+      },
+      {
+        "month": "2024-12",
+        "hydropowerPowerMWh": 33383,
+        "hydropowerPowerYiKWh": 0.3338,
+        "hydropowerPrice": 314.96,
+        "newEnergyPowerMWh": 1551209.39,
+        "newEnergyPowerYiKWh": 15.5121,
+        "newEnergyPrice": 362.17,
+        "raw": {
+          "hydropowerPower": "33383.0",
+          "hydropowerPrice": "314.96",
+          "newEnergyPower": "1551209.39",
+          "newEnergyPrice": "362.17"
+        }
+      },
+      {
+        "month": "2025-01",
+        "hydropowerPowerMWh": 67838,
+        "hydropowerPowerYiKWh": 0.6784,
+        "hydropowerPrice": 312.43,
+        "newEnergyPowerMWh": 1765542.98,
+        "newEnergyPowerYiKWh": 17.6554,
+        "newEnergyPrice": 344.82,
+        "raw": {
+          "hydropowerPower": "67838.0",
+          "hydropowerPrice": "312.43",
+          "newEnergyPower": "1765542.98",
+          "newEnergyPrice": "344.82"
+        }
+      },
+      {
+        "month": "2025-02",
+        "hydropowerPowerMWh": 75128.09,
+        "hydropowerPowerYiKWh": 0.7513,
+        "hydropowerPrice": 317.15,
+        "newEnergyPowerMWh": 1599560.93,
+        "newEnergyPowerYiKWh": 15.9956,
+        "newEnergyPrice": 340.45,
+        "raw": {
+          "hydropowerPower": "75128.09",
+          "hydropowerPrice": "317.15",
+          "newEnergyPower": "1599560.93",
+          "newEnergyPrice": "340.45"
+        }
+      },
+      {
+        "month": "2025-03",
+        "hydropowerPowerMWh": 130655.13,
+        "hydropowerPowerYiKWh": 1.3066,
+        "hydropowerPrice": 324.11,
+        "newEnergyPowerMWh": 3377841.1,
+        "newEnergyPowerYiKWh": 33.7784,
+        "newEnergyPrice": 338.34,
+        "raw": {
+          "hydropowerPower": "130655.13",
+          "hydropowerPrice": "324.11",
+          "newEnergyPower": "3377841.1",
+          "newEnergyPrice": "338.34"
+        }
+      },
+      {
+        "month": "2025-04",
+        "hydropowerPowerMWh": 242394.59,
+        "hydropowerPowerYiKWh": 2.4239,
+        "hydropowerPrice": 321.17,
+        "newEnergyPowerMWh": 4797380.92,
+        "newEnergyPowerYiKWh": 47.9738,
+        "newEnergyPrice": 304.89,
+        "raw": {
+          "hydropowerPower": "242394.59",
+          "hydropowerPrice": "321.17",
+          "newEnergyPower": "4797380.92",
+          "newEnergyPrice": "304.89"
+        }
+      },
+      {
+        "month": "2025-05",
+        "hydropowerPowerMWh": 164785,
+        "hydropowerPowerYiKWh": 1.6479,
+        "hydropowerPrice": 331.35,
+        "newEnergyPowerMWh": 3745075.28,
+        "newEnergyPowerYiKWh": 37.4508,
+        "newEnergyPrice": 324.52,
+        "raw": {
+          "hydropowerPower": "164785.0",
+          "hydropowerPrice": "331.35",
+          "newEnergyPower": "3745075.28",
+          "newEnergyPrice": "324.52"
+        }
+      },
+      {
+        "month": "2025-06",
+        "hydropowerPowerMWh": 126332.97,
+        "hydropowerPowerYiKWh": 1.2633,
+        "hydropowerPrice": 347.79,
+        "newEnergyPowerMWh": 2746131.74,
+        "newEnergyPowerYiKWh": 27.4613,
+        "newEnergyPrice": 334.24,
+        "raw": {
+          "hydropowerPower": "126332.97",
+          "hydropowerPrice": "347.79",
+          "newEnergyPower": "2746131.74",
+          "newEnergyPrice": "334.24"
+        }
+      },
+      {
+        "month": "2025-07",
+        "hydropowerPowerMWh": 134082.08,
+        "hydropowerPowerYiKWh": 1.3408,
+        "hydropowerPrice": 361.37,
+        "newEnergyPowerMWh": 2003369.48,
+        "newEnergyPowerYiKWh": 20.0337,
+        "newEnergyPrice": 341.74,
+        "raw": {
+          "hydropowerPower": "134082.08",
+          "hydropowerPrice": "361.37",
+          "newEnergyPower": "2003369.48",
+          "newEnergyPrice": "341.74"
+        }
+      },
+      {
+        "month": "2025-08",
+        "hydropowerPowerMWh": 130640,
+        "hydropowerPowerYiKWh": 1.3064,
+        "hydropowerPrice": 348.77,
+        "newEnergyPowerMWh": 2115936.72,
+        "newEnergyPowerYiKWh": 21.1594,
+        "newEnergyPrice": 335.12,
+        "raw": {
+          "hydropowerPower": "130640.0",
+          "hydropowerPrice": "348.77",
+          "newEnergyPower": "2115936.72",
+          "newEnergyPrice": "335.12"
+        }
+      },
+      {
+        "month": "2025-09",
+        "hydropowerPowerMWh": 257510.58,
+        "hydropowerPowerYiKWh": 2.5751,
+        "hydropowerPrice": 350.79,
+        "newEnergyPowerMWh": 3148474.62,
+        "newEnergyPowerYiKWh": 31.4847,
+        "newEnergyPrice": 340.35,
+        "raw": {
+          "hydropowerPower": "257510.58",
+          "hydropowerPrice": "350.79",
+          "newEnergyPower": "3148474.62",
+          "newEnergyPrice": "340.35"
+        }
+      },
+      {
+        "month": "2025-10",
+        "hydropowerPowerMWh": 208382.19,
+        "hydropowerPowerYiKWh": 2.0838,
+        "hydropowerPrice": 357.94,
+        "newEnergyPowerMWh": 2814876.27,
+        "newEnergyPowerYiKWh": 28.1488,
+        "newEnergyPrice": 341.47,
+        "raw": {
+          "hydropowerPower": "208382.19",
+          "hydropowerPrice": "357.94",
+          "newEnergyPower": "2814876.27",
+          "newEnergyPrice": "341.47"
+        }
+      },
+      {
+        "month": "2025-11",
+        "hydropowerPowerMWh": 97913.83,
+        "hydropowerPowerYiKWh": 0.9791,
+        "hydropowerPrice": 346.29,
+        "newEnergyPowerMWh": 2362384.97,
+        "newEnergyPowerYiKWh": 23.6238,
+        "newEnergyPrice": 349.67,
+        "raw": {
+          "hydropowerPower": "97913.83",
+          "hydropowerPrice": "346.29",
+          "newEnergyPower": "2362384.97",
+          "newEnergyPrice": "349.67"
+        }
+      },
+      {
+        "month": "2025-12",
+        "hydropowerPowerMWh": 77811.44,
+        "hydropowerPowerYiKWh": 0.7781,
+        "hydropowerPrice": 340.9,
+        "newEnergyPowerMWh": 1383391.71,
+        "newEnergyPowerYiKWh": 13.8339,
+        "newEnergyPrice": 338.04,
+        "raw": {
+          "hydropowerPower": "77811.44",
+          "hydropowerPrice": "340.9",
+          "newEnergyPower": "1383391.71",
+          "newEnergyPrice": "338.04"
+        }
+      },
+      {
+        "month": "2026-01",
+        "hydropowerPowerMWh": 453094.3,
+        "hydropowerPowerYiKWh": 4.5309,
+        "hydropowerPrice": 322.77,
+        "newEnergyPowerMWh": 111801.27,
+        "newEnergyPowerYiKWh": 1.118,
+        "newEnergyPrice": 459.42,
+        "raw": {
+          "hydropowerPower": "453094.3",
+          "hydropowerPrice": "322.77",
+          "newEnergyPower": "111801.27",
+          "newEnergyPrice": "459.42"
+        }
+      },
+      {
+        "month": "2026-02",
+        "hydropowerPowerMWh": 393089.78,
+        "hydropowerPowerYiKWh": 3.9309,
+        "hydropowerPrice": 279.22,
+        "newEnergyPowerMWh": 218912.96,
+        "newEnergyPowerYiKWh": 2.1891,
+        "newEnergyPrice": 326.93,
+        "raw": {
+          "hydropowerPower": "393089.78",
+          "hydropowerPrice": "279.22",
+          "newEnergyPower": "218912.96",
+          "newEnergyPrice": "326.93"
+        }
+      },
+      {
+        "month": "2026-03",
+        "hydropowerPowerMWh": 254584.4,
+        "hydropowerPowerYiKWh": 2.5458,
+        "hydropowerPrice": 345.33,
+        "newEnergyPowerMWh": 225263.34,
+        "newEnergyPowerYiKWh": 2.2526,
+        "newEnergyPrice": 386.14,
+        "raw": {
+          "hydropowerPower": "254584.4",
+          "hydropowerPrice": "345.33",
+          "newEnergyPower": "225263.34",
+          "newEnergyPrice": "386.14"
+        }
+      },
+      {
+        "month": "2026-04",
+        "hydropowerPowerMWh": 205800.69,
+        "hydropowerPowerYiKWh": 2.058,
+        "hydropowerPrice": 319.07,
+        "newEnergyPowerMWh": 201159.32,
+        "newEnergyPowerYiKWh": 2.0116,
+        "newEnergyPrice": 420.58,
+        "raw": {
+          "hydropowerPower": "205800.69",
+          "hydropowerPrice": "319.07",
+          "newEnergyPower": "201159.32",
+          "newEnergyPrice": "420.58"
+        }
+      },
+      {
+        "month": "2026-05",
+        "hydropowerPowerMWh": 243004.78,
+        "hydropowerPowerYiKWh": 2.43,
+        "hydropowerPrice": 307.54,
+        "newEnergyPowerMWh": 468822.06,
+        "newEnergyPowerYiKWh": 4.6882,
+        "newEnergyPrice": 268.39,
+        "raw": {
+          "hydropowerPower": "243004.78",
+          "hydropowerPrice": "307.54",
+          "newEnergyPower": "468822.06",
+          "newEnergyPrice": "268.39"
+        }
+      },
+      {
+        "month": "2026-06",
+        "hydropowerPowerMWh": 268432.88,
+        "hydropowerPowerYiKWh": 2.6843,
+        "hydropowerPrice": 335.67,
+        "newEnergyPowerMWh": 427476.79,
+        "newEnergyPowerYiKWh": 4.2748,
+        "newEnergyPrice": 269.84,
+        "raw": {
+          "hydropowerPower": "268432.88",
+          "hydropowerPrice": "335.67",
+          "newEnergyPower": "427476.79",
+          "newEnergyPrice": "269.84"
+        }
+      },
+      {
+        "month": "2026-07",
+        "hydropowerPowerMWh": 340139.26,
+        "hydropowerPowerYiKWh": 3.4014,
+        "hydropowerPrice": 324.82,
+        "newEnergyPowerMWh": 207140.33,
+        "newEnergyPowerYiKWh": 2.0714,
+        "newEnergyPrice": 351.56,
+        "raw": {
+          "hydropowerPower": "340139.26",
+          "hydropowerPrice": "324.82",
+          "newEnergyPower": "207140.33",
+          "newEnergyPrice": "351.56"
+        }
+      },
+      {
+        "month": "2026-08",
+        "hydropowerPowerMWh": 359067.01,
+        "hydropowerPowerYiKWh": 3.5907,
+        "hydropowerPrice": 321.54,
+        "newEnergyPowerMWh": 141992.2,
+        "newEnergyPowerYiKWh": 1.4199,
+        "newEnergyPrice": 389.42,
+        "raw": {
+          "hydropowerPower": "359067.01",
+          "hydropowerPrice": "321.54",
+          "newEnergyPower": "141992.2",
+          "newEnergyPrice": "389.42"
+        }
+      },
+      {
+        "month": "2026-09",
+        "hydropowerPowerMWh": 348878.79,
+        "hydropowerPowerYiKWh": 3.4888,
+        "hydropowerPrice": 370.36,
+        "newEnergyPowerMWh": 377274.1,
+        "newEnergyPowerYiKWh": 3.7727,
+        "newEnergyPrice": 304.12,
+        "raw": {
+          "hydropowerPower": "348878.79",
+          "hydropowerPrice": "370.36",
+          "newEnergyPower": "377274.1",
+          "newEnergyPrice": "304.12"
+        }
+      },
+      {
+        "month": "2026-10",
+        "hydropowerPowerMWh": 301134.38,
+        "hydropowerPowerYiKWh": 3.0113,
+        "hydropowerPrice": 374.04,
+        "newEnergyPowerMWh": 357360.18,
+        "newEnergyPowerYiKWh": 3.5736,
+        "newEnergyPrice": 315.67,
+        "raw": {
+          "hydropowerPower": "301134.38",
+          "hydropowerPrice": "374.04",
+          "newEnergyPower": "357360.18",
+          "newEnergyPrice": "315.67"
+        }
+      },
+      {
+        "month": "2026-11",
+        "hydropowerPowerMWh": 266359.26,
+        "hydropowerPowerYiKWh": 2.6636,
+        "hydropowerPrice": 350.96,
+        "newEnergyPowerMWh": 337172.55,
+        "newEnergyPowerYiKWh": 3.3717,
+        "newEnergyPrice": 337.61,
+        "raw": {
+          "hydropowerPower": "266359.26",
+          "hydropowerPrice": "350.96",
+          "newEnergyPower": "337172.55",
+          "newEnergyPrice": "337.61"
+        }
+      },
+      {
+        "month": "2026-12",
+        "hydropowerPowerMWh": 272845.99,
+        "hydropowerPowerYiKWh": 2.7285,
+        "hydropowerPrice": 364.36,
+        "newEnergyPowerMWh": 139150.93,
+        "newEnergyPowerYiKWh": 1.3915,
+        "newEnergyPrice": 364.42,
+        "raw": {
+          "hydropowerPower": "272845.99",
+          "hydropowerPrice": "364.36",
+          "newEnergyPower": "139150.93",
+          "newEnergyPrice": "364.42"
+        }
+      }
+    ]
+  },
+  "generationSettlementOverview": {
+    "title": "结算情况-市场化发电侧结算总览（含水电上网电量与同比）",
+    "sourcePage": "https://snpx.com.cn/#/home/marketData/transactionData/MarketSettlementSituation",
+    "endpoint": "/sso-portal/portal/marketData/v2/getEnterpriseOverview",
+    "units": {
+      "waterPowerYiKWh": "亿千瓦时",
+      "waterPowerYoyPct": "%（2020年无同比基期，保持null）",
+      "waterSharePct": "%（waterPowerYiKWh / powerCountMonthYiKWh × 100）",
+      "settlementAvgPrice": "元/MWh（全发电侧月度结算均价，非水电单独结算价）"
+    },
+    "mapping": {
+      "powerPrice": "月度结算均价",
+      "otherPowerCount": "其他（市场化发电企业）上网电量",
+      "lightPowerYoy": "本月光伏同比",
+      "waterPowerCount": "本月水电电量",
+      "firePowerYoy": "本月火电同比",
+      "windPowerYoy": "本月风电同比",
+      "waterPowerYoy": "本月水电同比",
+      "lightPowerCount": "本月光伏电量",
+      "powerCountMonth": "本月总上网电量",
+      "windPowerCount": "本月风电电量",
+      "firePowerCount": "火电上网电量",
+      "otherPowerYoy": "其他（市场化发电企业）上网电量同比"
+    },
+    "coverage": {
+      "first": "2020-01",
+      "last": "2026-11",
+      "months": 83,
+      "validWaterPowerMonths": 83,
+      "validWaterYoyMonths": 71
+    },
+    "skippedUnsettledMonths": [
+      "2026-12"
+    ],
+    "rows": [
+      {
+        "month": "2020-01",
+        "waterPowerYiKWh": 1.66,
+        "waterPowerYoyPct": null,
+        "waterSharePct": 1.26,
+        "powerCountMonthYiKWh": 131.49,
+        "settlementAvgPrice": 314.11,
+        "firePowerYiKWh": 123.24,
+        "firePowerYoyPct": null,
+        "windPowerYiKWh": 2.68,
+        "windPowerYoyPct": null,
+        "solarPowerYiKWh": 3.91,
+        "solarPowerYoyPct": null,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.66",
+          "waterPowerYoy": null,
+          "powerCountMonth": "131.49",
+          "powerPrice": "314.11"
+        }
+      },
+      {
+        "month": "2020-02",
+        "waterPowerYiKWh": 1.38,
+        "waterPowerYoyPct": null,
+        "waterSharePct": 1.53,
+        "powerCountMonthYiKWh": 90.2,
+        "settlementAvgPrice": 317.87,
+        "firePowerYiKWh": 77.47,
+        "firePowerYoyPct": null,
+        "windPowerYiKWh": 6.06,
+        "windPowerYoyPct": null,
+        "solarPowerYiKWh": 5.3,
+        "solarPowerYoyPct": null,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.38",
+          "waterPowerYoy": null,
+          "powerCountMonth": "90.2",
+          "powerPrice": "317.87"
+        }
+      },
+      {
+        "month": "2020-03",
+        "waterPowerYiKWh": 1.91,
+        "waterPowerYoyPct": null,
+        "waterSharePct": 1.92,
+        "powerCountMonthYiKWh": 99.29,
+        "settlementAvgPrice": 323.32,
+        "firePowerYiKWh": 83.63,
+        "firePowerYoyPct": null,
+        "windPowerYiKWh": 7.02,
+        "windPowerYoyPct": null,
+        "solarPowerYiKWh": 6.72,
+        "solarPowerYoyPct": null,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.91",
+          "waterPowerYoy": null,
+          "powerCountMonth": "99.29",
+          "powerPrice": "323.32"
+        }
+      },
+      {
+        "month": "2020-04",
+        "waterPowerYiKWh": 2.1,
+        "waterPowerYoyPct": null,
+        "waterSharePct": 2.31,
+        "powerCountMonthYiKWh": 90.99,
+        "settlementAvgPrice": 326.33,
+        "firePowerYiKWh": 77.01,
+        "firePowerYoyPct": null,
+        "windPowerYiKWh": 4.78,
+        "windPowerYoyPct": null,
+        "solarPowerYiKWh": 7.09,
+        "solarPowerYoyPct": null,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "2.1",
+          "waterPowerYoy": null,
+          "powerCountMonth": "90.99",
+          "powerPrice": "326.33"
+        }
+      },
+      {
+        "month": "2020-05",
+        "waterPowerYiKWh": 1.5,
+        "waterPowerYoyPct": null,
+        "waterSharePct": 1.57,
+        "powerCountMonthYiKWh": 95.83,
+        "settlementAvgPrice": 330.85,
+        "firePowerYiKWh": 73.36,
+        "firePowerYoyPct": null,
+        "windPowerYiKWh": 11.74,
+        "windPowerYoyPct": null,
+        "solarPowerYiKWh": 9.23,
+        "solarPowerYoyPct": null,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.5",
+          "waterPowerYoy": null,
+          "powerCountMonth": "95.83",
+          "powerPrice": "330.85"
+        }
+      },
+      {
+        "month": "2020-06",
+        "waterPowerYiKWh": 4.07,
+        "waterPowerYoyPct": null,
+        "waterSharePct": 4.23,
+        "powerCountMonthYiKWh": 96.17,
+        "settlementAvgPrice": 322.73,
+        "firePowerYiKWh": 74.8,
+        "firePowerYoyPct": null,
+        "windPowerYiKWh": 5.76,
+        "windPowerYoyPct": null,
+        "solarPowerYiKWh": 11.54,
+        "solarPowerYoyPct": null,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "4.07",
+          "waterPowerYoy": null,
+          "powerCountMonth": "96.17",
+          "powerPrice": "322.73"
+        }
+      },
+      {
+        "month": "2020-07",
+        "waterPowerYiKWh": 5.29,
+        "waterPowerYoyPct": null,
+        "waterSharePct": 5.29,
+        "powerCountMonthYiKWh": 99.91,
+        "settlementAvgPrice": 328.56,
+        "firePowerYiKWh": 77.5,
+        "firePowerYoyPct": null,
+        "windPowerYiKWh": 7.88,
+        "windPowerYoyPct": null,
+        "solarPowerYiKWh": 9.24,
+        "solarPowerYoyPct": null,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "5.29",
+          "waterPowerYoy": null,
+          "powerCountMonth": "99.91",
+          "powerPrice": "328.56"
+        }
+      },
+      {
+        "month": "2020-08",
+        "waterPowerYiKWh": 6.1,
+        "waterPowerYoyPct": null,
+        "waterSharePct": 5.91,
+        "powerCountMonthYiKWh": 103.27,
+        "settlementAvgPrice": 339.89,
+        "firePowerYiKWh": 78.57,
+        "firePowerYoyPct": null,
+        "windPowerYiKWh": 9.65,
+        "windPowerYoyPct": null,
+        "solarPowerYiKWh": 8.94,
+        "solarPowerYoyPct": null,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "6.1",
+          "waterPowerYoy": null,
+          "powerCountMonth": "103.27",
+          "powerPrice": "339.89"
+        }
+      },
+      {
+        "month": "2020-09",
+        "waterPowerYiKWh": 3.07,
+        "waterPowerYoyPct": null,
+        "waterSharePct": 3.59,
+        "powerCountMonthYiKWh": 85.62,
+        "settlementAvgPrice": 331.7,
+        "firePowerYiKWh": 70.92,
+        "firePowerYoyPct": null,
+        "windPowerYiKWh": 5.04,
+        "windPowerYoyPct": null,
+        "solarPowerYiKWh": 6.59,
+        "solarPowerYoyPct": null,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "3.07",
+          "waterPowerYoy": null,
+          "powerCountMonth": "85.62",
+          "powerPrice": "331.7"
+        }
+      },
+      {
+        "month": "2020-10",
+        "waterPowerYiKWh": 4.59,
+        "waterPowerYoyPct": null,
+        "waterSharePct": 5,
+        "powerCountMonthYiKWh": 91.85,
+        "settlementAvgPrice": 328.65,
+        "firePowerYiKWh": 74.87,
+        "firePowerYoyPct": null,
+        "windPowerYiKWh": 6.29,
+        "windPowerYoyPct": null,
+        "solarPowerYiKWh": 6.1,
+        "solarPowerYoyPct": null,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "4.59",
+          "waterPowerYoy": null,
+          "powerCountMonth": "91.85",
+          "powerPrice": "328.65"
+        }
+      },
+      {
+        "month": "2020-11",
+        "waterPowerYiKWh": 1.56,
+        "waterPowerYoyPct": null,
+        "waterSharePct": 1.26,
+        "powerCountMonthYiKWh": 123.88,
+        "settlementAvgPrice": 307.97,
+        "firePowerYiKWh": 109.58,
+        "firePowerYoyPct": null,
+        "windPowerYiKWh": 7.89,
+        "windPowerYoyPct": null,
+        "solarPowerYiKWh": 4.85,
+        "solarPowerYoyPct": null,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.56",
+          "waterPowerYoy": null,
+          "powerCountMonth": "123.88",
+          "powerPrice": "307.97"
+        }
+      },
+      {
+        "month": "2020-12",
+        "waterPowerYiKWh": 1.3,
+        "waterPowerYoyPct": null,
+        "waterSharePct": 0.82,
+        "powerCountMonthYiKWh": 159.03,
+        "settlementAvgPrice": 312.85,
+        "firePowerYiKWh": 146.82,
+        "firePowerYoyPct": null,
+        "windPowerYiKWh": 4.66,
+        "windPowerYoyPct": null,
+        "solarPowerYiKWh": 6.24,
+        "solarPowerYoyPct": null,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.3",
+          "waterPowerYoy": null,
+          "powerCountMonth": "159.03",
+          "powerPrice": "312.85"
+        }
+      },
+      {
+        "month": "2021-01",
+        "waterPowerYiKWh": 1.16,
+        "waterPowerYoyPct": -30.25,
+        "waterSharePct": 0.71,
+        "powerCountMonthYiKWh": 163.63,
+        "settlementAvgPrice": 318.26,
+        "firePowerYiKWh": 141.99,
+        "firePowerYoyPct": 15.22,
+        "windPowerYiKWh": 12.19,
+        "windPowerYoyPct": 354.55,
+        "solarPowerYiKWh": 8.28,
+        "solarPowerYoyPct": 112.08,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.16",
+          "waterPowerYoy": "-30.25",
+          "powerCountMonth": "163.63",
+          "powerPrice": "318.26"
+        }
+      },
+      {
+        "month": "2021-02",
+        "waterPowerYiKWh": 1.01,
+        "waterPowerYoyPct": -26.65,
+        "waterSharePct": 0.88,
+        "powerCountMonthYiKWh": 115.14,
+        "settlementAvgPrice": 312.69,
+        "firePowerYiKWh": 100.28,
+        "firePowerYoyPct": 29.45,
+        "windPowerYiKWh": 7.68,
+        "windPowerYoyPct": 26.72,
+        "solarPowerYiKWh": 6.18,
+        "solarPowerYoyPct": 16.66,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.01",
+          "waterPowerYoy": "-26.65",
+          "powerCountMonth": "115.14",
+          "powerPrice": "312.69"
+        }
+      },
+      {
+        "month": "2021-03",
+        "waterPowerYiKWh": 1.8,
+        "waterPowerYoyPct": -5.65,
+        "waterSharePct": 1.25,
+        "powerCountMonthYiKWh": 143.49,
+        "settlementAvgPrice": 314.18,
+        "firePowerYiKWh": 125.66,
+        "firePowerYoyPct": 50.26,
+        "windPowerYiKWh": 7.71,
+        "windPowerYoyPct": 9.82,
+        "solarPowerYiKWh": 8.32,
+        "solarPowerYoyPct": 23.73,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.8",
+          "waterPowerYoy": "-5.65",
+          "powerCountMonth": "143.49",
+          "powerPrice": "314.18"
+        }
+      },
+      {
+        "month": "2021-04",
+        "waterPowerYiKWh": 3.55,
+        "waterPowerYoyPct": 68.9,
+        "waterSharePct": 3.07,
+        "powerCountMonthYiKWh": 115.5,
+        "settlementAvgPrice": 313.54,
+        "firePowerYiKWh": 92.23,
+        "firePowerYoyPct": 19.76,
+        "windPowerYiKWh": 12.86,
+        "windPowerYoyPct": 168.85,
+        "solarPowerYiKWh": 6.86,
+        "solarPowerYoyPct": -3.34,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "3.55",
+          "waterPowerYoy": "68.90",
+          "powerCountMonth": "115.5",
+          "powerPrice": "313.54"
+        }
+      },
+      {
+        "month": "2021-05",
+        "waterPowerYiKWh": 2.76,
+        "waterPowerYoyPct": 83.7,
+        "waterSharePct": 2.58,
+        "powerCountMonthYiKWh": 106.86,
+        "settlementAvgPrice": 320.95,
+        "firePowerYiKWh": 80.18,
+        "firePowerYoyPct": 9.3,
+        "windPowerYiKWh": 14.22,
+        "windPowerYoyPct": 21.15,
+        "solarPowerYiKWh": 9.7,
+        "solarPowerYoyPct": 5.1,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "2.76",
+          "waterPowerYoy": "83.70",
+          "powerCountMonth": "106.86",
+          "powerPrice": "320.95"
+        }
+      },
+      {
+        "month": "2021-06",
+        "waterPowerYiKWh": 4.01,
+        "waterPowerYoyPct": -1.4,
+        "waterSharePct": 3.63,
+        "powerCountMonthYiKWh": 110.48,
+        "settlementAvgPrice": 316.33,
+        "firePowerYiKWh": 89.09,
+        "firePowerYoyPct": 19.1,
+        "windPowerYiKWh": 8.36,
+        "windPowerYoyPct": 45.04,
+        "solarPowerYiKWh": 9.02,
+        "solarPowerYoyPct": -21.82,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "4.01",
+          "waterPowerYoy": "-1.40",
+          "powerCountMonth": "110.48",
+          "powerPrice": "316.33"
+        }
+      },
+      {
+        "month": "2021-07",
+        "waterPowerYiKWh": 5.93,
+        "waterPowerYoyPct": 12.16,
+        "waterSharePct": 4.52,
+        "powerCountMonthYiKWh": 131.3,
+        "settlementAvgPrice": 330.64,
+        "firePowerYiKWh": 96.21,
+        "firePowerYoyPct": 24.15,
+        "windPowerYiKWh": 20.02,
+        "windPowerYoyPct": 154,
+        "solarPowerYiKWh": 9.14,
+        "solarPowerYoyPct": -1.06,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "5.93",
+          "waterPowerYoy": "12.16",
+          "powerCountMonth": "131.3",
+          "powerPrice": "330.64"
+        }
+      },
+      {
+        "month": "2021-08",
+        "waterPowerYiKWh": 5.93,
+        "waterPowerYoyPct": -2.75,
+        "waterSharePct": 4.77,
+        "powerCountMonthYiKWh": 124.31,
+        "settlementAvgPrice": 332.42,
+        "firePowerYiKWh": 93.2,
+        "firePowerYoyPct": 18.62,
+        "windPowerYiKWh": 13.3,
+        "windPowerYoyPct": 37.8,
+        "solarPowerYiKWh": 11.87,
+        "solarPowerYoyPct": 32.75,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "5.93",
+          "waterPowerYoy": "-2.75",
+          "powerCountMonth": "124.31",
+          "powerPrice": "332.42"
+        }
+      },
+      {
+        "month": "2021-09",
+        "waterPowerYiKWh": 5.26,
+        "waterPowerYoyPct": 71.21,
+        "waterSharePct": 6.03,
+        "powerCountMonthYiKWh": 87.16,
+        "settlementAvgPrice": 330.46,
+        "firePowerYiKWh": 62.02,
+        "firePowerYoyPct": -12.55,
+        "windPowerYiKWh": 13.3,
+        "windPowerYoyPct": 163.88,
+        "solarPowerYiKWh": 6.58,
+        "solarPowerYoyPct": -0.11,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "5.26",
+          "waterPowerYoy": "71.21",
+          "powerCountMonth": "87.16",
+          "powerPrice": "330.46"
+        }
+      },
+      {
+        "month": "2021-10",
+        "waterPowerYiKWh": 6.06,
+        "waterPowerYoyPct": 32.07,
+        "waterSharePct": 6.02,
+        "powerCountMonthYiKWh": 100.74,
+        "settlementAvgPrice": 326.67,
+        "firePowerYiKWh": 78.57,
+        "firePowerYoyPct": 4.94,
+        "windPowerYiKWh": 9.74,
+        "windPowerYoyPct": 54.92,
+        "solarPowerYiKWh": 6.37,
+        "solarPowerYoyPct": 4.41,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "6.06",
+          "waterPowerYoy": "32.07",
+          "powerCountMonth": "100.74",
+          "powerPrice": "326.67"
+        }
+      },
+      {
+        "month": "2021-11",
+        "waterPowerYiKWh": 2.67,
+        "waterPowerYoyPct": 70.48,
+        "waterSharePct": 2.18,
+        "powerCountMonthYiKWh": 122.4,
+        "settlementAvgPrice": 352.2,
+        "firePowerYiKWh": 97.92,
+        "firePowerYoyPct": -10.64,
+        "windPowerYiKWh": 14.76,
+        "windPowerYoyPct": 86.94,
+        "solarPowerYiKWh": 7.06,
+        "solarPowerYoyPct": 45.6,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "2.67",
+          "waterPowerYoy": "70.48",
+          "powerCountMonth": "122.4",
+          "powerPrice": "352.2"
+        }
+      },
+      {
+        "month": "2021-12",
+        "waterPowerYiKWh": 1.88,
+        "waterPowerYoyPct": 44.09,
+        "waterSharePct": 1.22,
+        "powerCountMonthYiKWh": 154.3,
+        "settlementAvgPrice": 351.06,
+        "firePowerYiKWh": 124.49,
+        "firePowerYoyPct": -15.21,
+        "windPowerYiKWh": 15.69,
+        "windPowerYoyPct": 236.58,
+        "solarPowerYiKWh": 12.25,
+        "solarPowerYoyPct": 96.14,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.88",
+          "waterPowerYoy": "44.09",
+          "powerCountMonth": "154.3",
+          "powerPrice": "351.06"
+        }
+      },
+      {
+        "month": "2022-01",
+        "waterPowerYiKWh": 1.48,
+        "waterPowerYoyPct": 27.24,
+        "waterSharePct": 1,
+        "powerCountMonthYiKWh": 148.72,
+        "settlementAvgPrice": 403.06,
+        "firePowerYiKWh": 128.66,
+        "firePowerYoyPct": -9.39,
+        "windPowerYiKWh": 11.53,
+        "windPowerYoyPct": -5.41,
+        "solarPowerYiKWh": 7.05,
+        "solarPowerYoyPct": -14.94,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.48",
+          "waterPowerYoy": "27.24",
+          "powerCountMonth": "148.72",
+          "powerPrice": "403.06"
+        }
+      },
+      {
+        "month": "2022-02",
+        "waterPowerYiKWh": 1.12,
+        "waterPowerYoyPct": 10.4,
+        "waterSharePct": 0.86,
+        "powerCountMonthYiKWh": 129.89,
+        "settlementAvgPrice": 404.29,
+        "firePowerYiKWh": 111.98,
+        "firePowerYoyPct": 11.67,
+        "windPowerYiKWh": 7.78,
+        "windPowerYoyPct": 1.37,
+        "solarPowerYiKWh": 9.01,
+        "solarPowerYoyPct": 45.93,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.12",
+          "waterPowerYoy": "10.40",
+          "powerCountMonth": "129.89",
+          "powerPrice": "404.29"
+        }
+      },
+      {
+        "month": "2022-03",
+        "waterPowerYiKWh": 2.12,
+        "waterPowerYoyPct": 17.29,
+        "waterSharePct": 1.65,
+        "powerCountMonthYiKWh": 128.87,
+        "settlementAvgPrice": 399.85,
+        "firePowerYiKWh": 100.91,
+        "firePowerYoyPct": -19.69,
+        "windPowerYiKWh": 15.19,
+        "windPowerYoyPct": 96.98,
+        "solarPowerYiKWh": 10.65,
+        "solarPowerYoyPct": 28.04,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "2.12",
+          "waterPowerYoy": "17.29",
+          "powerCountMonth": "128.87",
+          "powerPrice": "399.85"
+        }
+      },
+      {
+        "month": "2022-04",
+        "waterPowerYiKWh": 2.1,
+        "waterPowerYoyPct": -40.91,
+        "waterSharePct": 1.84,
+        "powerCountMonthYiKWh": 114.23,
+        "settlementAvgPrice": 401.06,
+        "firePowerYiKWh": 89,
+        "firePowerYoyPct": -3.5,
+        "windPowerYiKWh": 12.28,
+        "windPowerYoyPct": -4.56,
+        "solarPowerYiKWh": 10.86,
+        "solarPowerYoyPct": 58.37,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "2.1",
+          "waterPowerYoy": "-40.91",
+          "powerCountMonth": "114.23",
+          "powerPrice": "401.06"
+        }
+      },
+      {
+        "month": "2022-05",
+        "waterPowerYiKWh": 1.84,
+        "waterPowerYoyPct": -33.5,
+        "waterSharePct": 1.56,
+        "powerCountMonthYiKWh": 117.82,
+        "settlementAvgPrice": 398.12,
+        "firePowerYiKWh": 90.53,
+        "firePowerYoyPct": 12.9,
+        "windPowerYiKWh": 13.01,
+        "windPowerYoyPct": -8.49,
+        "solarPowerYiKWh": 12.44,
+        "solarPowerYoyPct": 28.24,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.84",
+          "waterPowerYoy": "-33.50",
+          "powerCountMonth": "117.82",
+          "powerPrice": "398.12"
+        }
+      },
+      {
+        "month": "2022-06",
+        "waterPowerYiKWh": 2.02,
+        "waterPowerYoyPct": -49.56,
+        "waterSharePct": 1.54,
+        "powerCountMonthYiKWh": 131.13,
+        "settlementAvgPrice": 395.59,
+        "firePowerYiKWh": 99.95,
+        "firePowerYoyPct": 12.19,
+        "windPowerYiKWh": 14.54,
+        "windPowerYoyPct": 73.96,
+        "solarPowerYiKWh": 14.62,
+        "solarPowerYoyPct": 62.03,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "2.02",
+          "waterPowerYoy": "-49.56",
+          "powerCountMonth": "131.13",
+          "powerPrice": "395.59"
+        }
+      },
+      {
+        "month": "2022-07",
+        "waterPowerYiKWh": 2.65,
+        "waterPowerYoyPct": -55.26,
+        "waterSharePct": 1.81,
+        "powerCountMonthYiKWh": 146.02,
+        "settlementAvgPrice": 456.31,
+        "firePowerYiKWh": 114.34,
+        "firePowerYoyPct": 18.84,
+        "windPowerYiKWh": 15.83,
+        "windPowerYoyPct": -20.91,
+        "solarPowerYiKWh": 13.19,
+        "solarPowerYoyPct": 44.35,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "2.65",
+          "waterPowerYoy": "-55.26",
+          "powerCountMonth": "146.02",
+          "powerPrice": "456.31"
+        }
+      },
+      {
+        "month": "2022-08",
+        "waterPowerYiKWh": 1.59,
+        "waterPowerYoyPct": -73.13,
+        "waterSharePct": 0.98,
+        "powerCountMonthYiKWh": 162.29,
+        "settlementAvgPrice": 454.5,
+        "firePowerYiKWh": 137.04,
+        "firePowerYoyPct": 47.03,
+        "windPowerYiKWh": 13.67,
+        "windPowerYoyPct": 2.74,
+        "solarPowerYiKWh": 9.99,
+        "solarPowerYoyPct": -15.82,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.59",
+          "waterPowerYoy": "-73.13",
+          "powerCountMonth": "162.29",
+          "powerPrice": "454.5"
+        }
+      },
+      {
+        "month": "2022-09",
+        "waterPowerYiKWh": 3.42,
+        "waterPowerYoyPct": -35.11,
+        "waterSharePct": 2.88,
+        "powerCountMonthYiKWh": 118.78,
+        "settlementAvgPrice": 397.31,
+        "firePowerYiKWh": 91.94,
+        "firePowerYoyPct": 48.26,
+        "windPowerYiKWh": 11.8,
+        "windPowerYoyPct": -11.31,
+        "solarPowerYiKWh": 11.62,
+        "solarPowerYoyPct": 76.64,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "3.42",
+          "waterPowerYoy": "-35.11",
+          "powerCountMonth": "118.78",
+          "powerPrice": "397.31"
+        }
+      },
+      {
+        "month": "2022-10",
+        "waterPowerYiKWh": 4.11,
+        "waterPowerYoyPct": -32.21,
+        "waterSharePct": 3.65,
+        "powerCountMonthYiKWh": 112.48,
+        "settlementAvgPrice": 393.59,
+        "firePowerYiKWh": 85.07,
+        "firePowerYoyPct": 8.28,
+        "windPowerYiKWh": 12.57,
+        "windPowerYoyPct": 29.07,
+        "solarPowerYiKWh": 10.74,
+        "solarPowerYoyPct": 68.5,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "4.11",
+          "waterPowerYoy": "-32.21",
+          "powerCountMonth": "112.48",
+          "powerPrice": "393.59"
+        }
+      },
+      {
+        "month": "2022-11",
+        "waterPowerYiKWh": 1.66,
+        "waterPowerYoyPct": -37.89,
+        "waterSharePct": 1.21,
+        "powerCountMonthYiKWh": 137.37,
+        "settlementAvgPrice": 400.03,
+        "firePowerYiKWh": 110.14,
+        "firePowerYoyPct": 12.47,
+        "windPowerYiKWh": 15.97,
+        "windPowerYoyPct": 8.23,
+        "solarPowerYiKWh": 9.61,
+        "solarPowerYoyPct": 36.13,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.66",
+          "waterPowerYoy": "-37.89",
+          "powerCountMonth": "137.37",
+          "powerPrice": "400.03"
+        }
+      },
+      {
+        "month": "2022-12",
+        "waterPowerYiKWh": 1.33,
+        "waterPowerYoyPct": -28.94,
+        "waterSharePct": 0.81,
+        "powerCountMonthYiKWh": 164.76,
+        "settlementAvgPrice": 413.66,
+        "firePowerYiKWh": 141.01,
+        "firePowerYoyPct": 13.27,
+        "windPowerYiKWh": 13.01,
+        "windPowerYoyPct": -17.05,
+        "solarPowerYiKWh": 9.4,
+        "solarPowerYoyPct": -23.22,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.33",
+          "waterPowerYoy": "-28.94",
+          "powerCountMonth": "164.76",
+          "powerPrice": "413.66"
+        }
+      },
+      {
+        "month": "2023-01",
+        "waterPowerYiKWh": 0.98,
+        "waterPowerYoyPct": -33.6,
+        "waterSharePct": 0.63,
+        "powerCountMonthYiKWh": 155.82,
+        "settlementAvgPrice": 410.8,
+        "firePowerYiKWh": 123.39,
+        "firePowerYoyPct": -4.1,
+        "windPowerYiKWh": 20.42,
+        "windPowerYoyPct": 77.12,
+        "solarPowerYiKWh": 11.03,
+        "solarPowerYoyPct": 56.53,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "0.98",
+          "waterPowerYoy": "-33.60",
+          "powerCountMonth": "155.82",
+          "powerPrice": "410.8"
+        }
+      },
+      {
+        "month": "2023-02",
+        "waterPowerYiKWh": 0.91,
+        "waterPowerYoyPct": -18.74,
+        "waterSharePct": 0.6,
+        "powerCountMonthYiKWh": 151.87,
+        "settlementAvgPrice": 401.78,
+        "firePowerYiKWh": 127.19,
+        "firePowerYoyPct": 13.58,
+        "windPowerYiKWh": 14.54,
+        "windPowerYoyPct": 86.91,
+        "solarPowerYiKWh": 9.23,
+        "solarPowerYoyPct": 2.42,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "0.91",
+          "waterPowerYoy": "-18.74",
+          "powerCountMonth": "151.87",
+          "powerPrice": "401.78"
+        }
+      },
+      {
+        "month": "2023-03",
+        "waterPowerYiKWh": 2.48,
+        "waterPowerYoyPct": 17.01,
+        "waterSharePct": 1.64,
+        "powerCountMonthYiKWh": 151.3,
+        "settlementAvgPrice": 390.78,
+        "firePowerYiKWh": 115.35,
+        "firePowerYoyPct": 14.3,
+        "windPowerYiKWh": 19.79,
+        "windPowerYoyPct": 30.24,
+        "solarPowerYiKWh": 13.69,
+        "solarPowerYoyPct": 28.6,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "2.48",
+          "waterPowerYoy": "17.01",
+          "powerCountMonth": "151.3",
+          "powerPrice": "390.78"
+        }
+      },
+      {
+        "month": "2023-04",
+        "waterPowerYiKWh": 3.23,
+        "waterPowerYoyPct": 53.79,
+        "waterSharePct": 2.44,
+        "powerCountMonthYiKWh": 132.28,
+        "settlementAvgPrice": 406.57,
+        "firePowerYiKWh": 94.46,
+        "firePowerYoyPct": 6.13,
+        "windPowerYiKWh": 24.03,
+        "windPowerYoyPct": 95.74,
+        "solarPowerYiKWh": 10.57,
+        "solarPowerYoyPct": -2.63,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "3.23",
+          "waterPowerYoy": "53.79",
+          "powerCountMonth": "132.28",
+          "powerPrice": "406.57"
+        }
+      },
+      {
+        "month": "2023-05",
+        "waterPowerYiKWh": 4.05,
+        "waterPowerYoyPct": 120.75,
+        "waterSharePct": 3.32,
+        "powerCountMonthYiKWh": 122,
+        "settlementAvgPrice": 394.63,
+        "firePowerYiKWh": 83.67,
+        "firePowerYoyPct": -7.58,
+        "windPowerYiKWh": 22.8,
+        "windPowerYoyPct": 75.21,
+        "solarPowerYiKWh": 11.48,
+        "solarPowerYoyPct": -7.69,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "4.05",
+          "waterPowerYoy": "120.75",
+          "powerCountMonth": "122.0",
+          "powerPrice": "394.63"
+        }
+      },
+      {
+        "month": "2023-06",
+        "waterPowerYiKWh": 5.82,
+        "waterPowerYoyPct": 187.94,
+        "waterSharePct": 4.45,
+        "powerCountMonthYiKWh": 130.74,
+        "settlementAvgPrice": 417.88,
+        "firePowerYiKWh": 93,
+        "firePowerYoyPct": -6.95,
+        "windPowerYiKWh": 16.27,
+        "windPowerYoyPct": 11.92,
+        "solarPowerYiKWh": 15.65,
+        "solarPowerYoyPct": 7.06,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "5.82",
+          "waterPowerYoy": "187.94",
+          "powerCountMonth": "130.74",
+          "powerPrice": "417.88"
+        }
+      },
+      {
+        "month": "2023-07",
+        "waterPowerYiKWh": 4.25,
+        "waterPowerYoyPct": 60.21,
+        "waterSharePct": 3,
+        "powerCountMonthYiKWh": 141.74,
+        "settlementAvgPrice": 408.45,
+        "firePowerYiKWh": 106.3,
+        "firePowerYoyPct": -7.03,
+        "windPowerYiKWh": 17.32,
+        "windPowerYoyPct": 9.38,
+        "solarPowerYiKWh": 13.86,
+        "solarPowerYoyPct": 5.09,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "4.25",
+          "waterPowerYoy": "60.21",
+          "powerCountMonth": "141.74",
+          "powerPrice": "408.45"
+        }
+      },
+      {
+        "month": "2023-08",
+        "waterPowerYiKWh": 4.2,
+        "waterPowerYoyPct": 163.8,
+        "waterSharePct": 2.94,
+        "powerCountMonthYiKWh": 142.72,
+        "settlementAvgPrice": 410.32,
+        "firePowerYiKWh": 108.8,
+        "firePowerYoyPct": -20.61,
+        "windPowerYiKWh": 16.14,
+        "windPowerYoyPct": 18.12,
+        "solarPowerYiKWh": 13.57,
+        "solarPowerYoyPct": 35.79,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "4.2",
+          "waterPowerYoy": "163.80",
+          "powerCountMonth": "142.72",
+          "powerPrice": "410.32"
+        }
+      },
+      {
+        "month": "2023-09",
+        "waterPowerYiKWh": 5.18,
+        "waterPowerYoyPct": 51.83,
+        "waterSharePct": 4.13,
+        "powerCountMonthYiKWh": 125.57,
+        "settlementAvgPrice": 408.21,
+        "firePowerYiKWh": 86.98,
+        "firePowerYoyPct": -5.4,
+        "windPowerYiKWh": 19.94,
+        "windPowerYoyPct": 69.02,
+        "solarPowerYiKWh": 13.47,
+        "solarPowerYoyPct": 15.85,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "5.18",
+          "waterPowerYoy": "51.83",
+          "powerCountMonth": "125.57",
+          "powerPrice": "408.21"
+        }
+      },
+      {
+        "month": "2023-10",
+        "waterPowerYiKWh": 7.08,
+        "waterPowerYoyPct": 72.46,
+        "waterSharePct": 5.93,
+        "powerCountMonthYiKWh": 119.31,
+        "settlementAvgPrice": 401.17,
+        "firePowerYiKWh": 86.97,
+        "firePowerYoyPct": 2.24,
+        "windPowerYiKWh": 12.3,
+        "windPowerYoyPct": -2.12,
+        "solarPowerYiKWh": 12.95,
+        "solarPowerYoyPct": 20.64,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "7.08",
+          "waterPowerYoy": "72.46",
+          "powerCountMonth": "119.31",
+          "powerPrice": "401.17"
+        }
+      },
+      {
+        "month": "2023-11",
+        "waterPowerYiKWh": 2.21,
+        "waterPowerYoyPct": 33.61,
+        "waterSharePct": 1.51,
+        "powerCountMonthYiKWh": 146.23,
+        "settlementAvgPrice": 399.02,
+        "firePowerYiKWh": 107.04,
+        "firePowerYoyPct": -2.81,
+        "windPowerYiKWh": 19.27,
+        "windPowerYoyPct": 20.69,
+        "solarPowerYiKWh": 17.7,
+        "solarPowerYoyPct": 84.29,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "2.21",
+          "waterPowerYoy": "33.61",
+          "powerCountMonth": "146.23",
+          "powerPrice": "399.02"
+        }
+      },
+      {
+        "month": "2023-12",
+        "waterPowerYiKWh": 1.49,
+        "waterPowerYoyPct": 11.55,
+        "waterSharePct": 0.86,
+        "powerCountMonthYiKWh": 174.03,
+        "settlementAvgPrice": 402.36,
+        "firePowerYiKWh": 140.02,
+        "firePowerYoyPct": -0.7,
+        "windPowerYiKWh": 21.33,
+        "windPowerYoyPct": 63.88,
+        "solarPowerYiKWh": 11.2,
+        "solarPowerYoyPct": 19.1,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.49",
+          "waterPowerYoy": "11.55",
+          "powerCountMonth": "174.03",
+          "powerPrice": "402.36"
+        }
+      },
+      {
+        "month": "2024-01",
+        "waterPowerYiKWh": 1.19,
+        "waterPowerYoyPct": 21.43,
+        "waterSharePct": 0.67,
+        "powerCountMonthYiKWh": 177.03,
+        "settlementAvgPrice": 394.62,
+        "firePowerYiKWh": 147.91,
+        "firePowerYoyPct": 19.87,
+        "windPowerYiKWh": 15.14,
+        "windPowerYoyPct": -25.86,
+        "solarPowerYiKWh": 12.79,
+        "solarPowerYoyPct": 15.97,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.19",
+          "waterPowerYoy": "21.43",
+          "powerCountMonth": "177.03",
+          "powerPrice": "394.62"
+        }
+      },
+      {
+        "month": "2024-02",
+        "waterPowerYiKWh": 1.38,
+        "waterPowerYoyPct": 52.21,
+        "waterSharePct": 0.94,
+        "powerCountMonthYiKWh": 146.97,
+        "settlementAvgPrice": 401.61,
+        "firePowerYiKWh": 124.37,
+        "firePowerYoyPct": -2.21,
+        "windPowerYiKWh": 12.86,
+        "windPowerYoyPct": -11.61,
+        "solarPowerYiKWh": 8.36,
+        "solarPowerYoyPct": -9.48,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.38",
+          "waterPowerYoy": "52.21",
+          "powerCountMonth": "146.97",
+          "powerPrice": "401.61"
+        }
+      },
+      {
+        "month": "2024-03",
+        "waterPowerYiKWh": 2.42,
+        "waterPowerYoyPct": -2.38,
+        "waterSharePct": 1.63,
+        "powerCountMonthYiKWh": 148.75,
+        "settlementAvgPrice": 395.89,
+        "firePowerYiKWh": 111.17,
+        "firePowerYoyPct": -3.62,
+        "windPowerYiKWh": 19.83,
+        "windPowerYoyPct": 0.24,
+        "solarPowerYiKWh": 15.32,
+        "solarPowerYoyPct": 11.91,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "2.42",
+          "waterPowerYoy": "-2.38",
+          "powerCountMonth": "148.75",
+          "powerPrice": "395.89"
+        }
+      },
+      {
+        "month": "2024-04",
+        "waterPowerYiKWh": 2.21,
+        "waterPowerYoyPct": -31.41,
+        "waterSharePct": 1.84,
+        "powerCountMonthYiKWh": 120.27,
+        "settlementAvgPrice": 400.84,
+        "firePowerYiKWh": 82.33,
+        "firePowerYoyPct": -12.84,
+        "windPowerYiKWh": 18.73,
+        "windPowerYoyPct": -22.06,
+        "solarPowerYiKWh": 16.99,
+        "solarPowerYoyPct": 60.75,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "2.21",
+          "waterPowerYoy": "-31.41",
+          "powerCountMonth": "120.27",
+          "powerPrice": "400.84"
+        }
+      },
+      {
+        "month": "2024-05",
+        "waterPowerYiKWh": 2.38,
+        "waterPowerYoyPct": -41.4,
+        "waterSharePct": 1.85,
+        "powerCountMonthYiKWh": 128.76,
+        "settlementAvgPrice": 398.07,
+        "firePowerYiKWh": 86.71,
+        "firePowerYoyPct": 3.64,
+        "windPowerYiKWh": 19.58,
+        "windPowerYoyPct": -14.11,
+        "solarPowerYiKWh": 20.1,
+        "solarPowerYoyPct": 75.01,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "2.38",
+          "waterPowerYoy": "-41.40",
+          "powerCountMonth": "128.76",
+          "powerPrice": "398.07"
+        }
+      },
+      {
+        "month": "2024-06",
+        "waterPowerYiKWh": 1.85,
+        "waterPowerYoyPct": -68.19,
+        "waterSharePct": 1.32,
+        "powerCountMonthYiKWh": 140.19,
+        "settlementAvgPrice": 395.5,
+        "firePowerYiKWh": 102.36,
+        "firePowerYoyPct": 10.06,
+        "windPowerYiKWh": 16.94,
+        "windPowerYoyPct": 4.1,
+        "solarPowerYiKWh": 19.04,
+        "solarPowerYoyPct": 21.67,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.85",
+          "waterPowerYoy": "-68.19",
+          "powerCountMonth": "140.19",
+          "powerPrice": "395.5"
+        }
+      },
+      {
+        "month": "2024-07",
+        "waterPowerYiKWh": 6,
+        "waterPowerYoyPct": 41.23,
+        "waterSharePct": 4.28,
+        "powerCountMonthYiKWh": 140.34,
+        "settlementAvgPrice": 399.78,
+        "firePowerYiKWh": 105.66,
+        "firePowerYoyPct": -0.6,
+        "windPowerYiKWh": 12.08,
+        "windPowerYoyPct": -30.28,
+        "solarPowerYiKWh": 16.6,
+        "solarPowerYoyPct": 19.74,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "6.0",
+          "waterPowerYoy": "41.23",
+          "powerCountMonth": "140.34",
+          "powerPrice": "399.78"
+        }
+      },
+      {
+        "month": "2024-08",
+        "waterPowerYiKWh": 3.98,
+        "waterPowerYoyPct": -5.4,
+        "waterSharePct": 2.45,
+        "powerCountMonthYiKWh": 162.33,
+        "settlementAvgPrice": 399.42,
+        "firePowerYiKWh": 122.42,
+        "firePowerYoyPct": 12.52,
+        "windPowerYiKWh": 15.98,
+        "windPowerYoyPct": -1.02,
+        "solarPowerYiKWh": 19.96,
+        "solarPowerYoyPct": 47.09,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "3.98",
+          "waterPowerYoy": "-5.40",
+          "powerCountMonth": "162.33",
+          "powerPrice": "399.42"
+        }
+      },
+      {
+        "month": "2024-09",
+        "waterPowerYiKWh": 2.23,
+        "waterPowerYoyPct": -56.97,
+        "waterSharePct": 1.4,
+        "powerCountMonthYiKWh": 158.87,
+        "settlementAvgPrice": 409.2,
+        "firePowerYiKWh": 117.95,
+        "firePowerYoyPct": 35.61,
+        "windPowerYiKWh": 23.53,
+        "windPowerYoyPct": 18,
+        "solarPowerYiKWh": 15.15,
+        "solarPowerYoyPct": 12.51,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "2.23",
+          "waterPowerYoy": "-56.97",
+          "powerCountMonth": "158.87",
+          "powerPrice": "409.2"
+        }
+      },
+      {
+        "month": "2024-10",
+        "waterPowerYiKWh": 1.68,
+        "waterPowerYoyPct": -76.32,
+        "waterSharePct": 1.3,
+        "powerCountMonthYiKWh": 129.64,
+        "settlementAvgPrice": 397.28,
+        "firePowerYiKWh": 93.28,
+        "firePowerYoyPct": 7.25,
+        "windPowerYiKWh": 19.26,
+        "windPowerYoyPct": 56.51,
+        "solarPowerYiKWh": 15.42,
+        "solarPowerYoyPct": 19.1,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.68",
+          "waterPowerYoy": "-76.32",
+          "powerCountMonth": "129.64",
+          "powerPrice": "397.28"
+        }
+      },
+      {
+        "month": "2024-11",
+        "waterPowerYiKWh": 1.86,
+        "waterPowerYoyPct": -15.99,
+        "waterSharePct": 1.28,
+        "powerCountMonthYiKWh": 145.49,
+        "settlementAvgPrice": 389.5,
+        "firePowerYiKWh": 111.28,
+        "firePowerYoyPct": 3.97,
+        "windPowerYiKWh": 19.92,
+        "windPowerYoyPct": 3.34,
+        "solarPowerYiKWh": 12.44,
+        "solarPowerYoyPct": -29.75,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.86",
+          "waterPowerYoy": "-15.99",
+          "powerCountMonth": "145.49",
+          "powerPrice": "389.5"
+        }
+      },
+      {
+        "month": "2024-12",
+        "waterPowerYiKWh": 1.85,
+        "waterPowerYoyPct": 24.55,
+        "waterSharePct": 0.97,
+        "powerCountMonthYiKWh": 190.7,
+        "settlementAvgPrice": 393.16,
+        "firePowerYiKWh": 156.18,
+        "firePowerYoyPct": 11.54,
+        "windPowerYiKWh": 15.81,
+        "windPowerYoyPct": -25.86,
+        "solarPowerYiKWh": 16.85,
+        "solarPowerYoyPct": 50.45,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.85",
+          "waterPowerYoy": "24.55",
+          "powerCountMonth": "190.7",
+          "powerPrice": "393.16"
+        }
+      },
+      {
+        "month": "2025-01",
+        "waterPowerYiKWh": 1.02,
+        "waterPowerYoyPct": -14.29,
+        "waterSharePct": 0.61,
+        "powerCountMonthYiKWh": 167.24,
+        "settlementAvgPrice": 363.99,
+        "firePowerYiKWh": 130.42,
+        "firePowerYoyPct": -11.82,
+        "windPowerYiKWh": 17.56,
+        "windPowerYoyPct": 15.93,
+        "solarPowerYiKWh": 18.24,
+        "solarPowerYoyPct": 42.65,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.02",
+          "waterPowerYoy": "-14.29",
+          "powerCountMonth": "167.24",
+          "powerPrice": "363.99"
+        }
+      },
+      {
+        "month": "2025-02",
+        "waterPowerYiKWh": 0.94,
+        "waterPowerYoyPct": -32.2,
+        "waterSharePct": 0.69,
+        "powerCountMonthYiKWh": 136.03,
+        "settlementAvgPrice": 366.97,
+        "firePowerYiKWh": 103.07,
+        "firePowerYoyPct": -17.13,
+        "windPowerYiKWh": 14.54,
+        "windPowerYoyPct": 13.05,
+        "solarPowerYiKWh": 17.49,
+        "solarPowerYoyPct": 109.29,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "0.94",
+          "waterPowerYoy": "-32.20",
+          "powerCountMonth": "136.03",
+          "powerPrice": "366.97"
+        }
+      },
+      {
+        "month": "2025-03",
+        "waterPowerYiKWh": 1.23,
+        "waterPowerYoyPct": -49.3,
+        "waterSharePct": 0.85,
+        "powerCountMonthYiKWh": 144.19,
+        "settlementAvgPrice": 365.04,
+        "firePowerYiKWh": 102.81,
+        "firePowerYoyPct": -7.53,
+        "windPowerYiKWh": 20.3,
+        "windPowerYoyPct": 2.34,
+        "solarPowerYiKWh": 19.86,
+        "solarPowerYoyPct": 29.61,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.23",
+          "waterPowerYoy": "-49.30",
+          "powerCountMonth": "144.19",
+          "powerPrice": "365.04"
+        }
+      },
+      {
+        "month": "2025-04",
+        "waterPowerYiKWh": 1.06,
+        "waterPowerYoyPct": -52.3,
+        "waterSharePct": 0.93,
+        "powerCountMonthYiKWh": 113.45,
+        "settlementAvgPrice": 366.2,
+        "firePowerYiKWh": 69.11,
+        "firePowerYoyPct": -16.07,
+        "windPowerYiKWh": 22.04,
+        "windPowerYoyPct": 17.72,
+        "solarPowerYiKWh": 21.24,
+        "solarPowerYoyPct": 25.02,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.06",
+          "waterPowerYoy": "-52.30",
+          "powerCountMonth": "113.45",
+          "powerPrice": "366.2"
+        }
+      },
+      {
+        "month": "2025-05",
+        "waterPowerYiKWh": 1.31,
+        "waterPowerYoyPct": -44.72,
+        "waterSharePct": 1.03,
+        "powerCountMonthYiKWh": 127.8,
+        "settlementAvgPrice": 361.26,
+        "firePowerYiKWh": 81.18,
+        "firePowerYoyPct": -6.38,
+        "windPowerYiKWh": 21.94,
+        "windPowerYoyPct": 12.07,
+        "solarPowerYiKWh": 23.36,
+        "solarPowerYoyPct": 16.24,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.31",
+          "waterPowerYoy": "-44.72",
+          "powerCountMonth": "127.8",
+          "powerPrice": "361.26"
+        }
+      },
+      {
+        "month": "2025-06",
+        "waterPowerYiKWh": 1.39,
+        "waterPowerYoyPct": -25.09,
+        "waterSharePct": 0.98,
+        "powerCountMonthYiKWh": 142.43,
+        "settlementAvgPrice": 356.25,
+        "firePowerYiKWh": 100.73,
+        "firePowerYoyPct": -1.59,
+        "windPowerYiKWh": 14.24,
+        "windPowerYoyPct": -15.94,
+        "solarPowerYiKWh": 26.08,
+        "solarPowerYoyPct": 36.98,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "1.39",
+          "waterPowerYoy": "-25.09",
+          "powerCountMonth": "142.43",
+          "powerPrice": "356.25"
+        }
+      },
+      {
+        "month": "2025-07",
+        "waterPowerYiKWh": 2.48,
+        "waterPowerYoyPct": -58.77,
+        "waterSharePct": 1.36,
+        "powerCountMonthYiKWh": 182.08,
+        "settlementAvgPrice": 354.06,
+        "firePowerYiKWh": 131.36,
+        "firePowerYoyPct": 24.32,
+        "windPowerYiKWh": 20.56,
+        "windPowerYoyPct": 70.26,
+        "solarPowerYiKWh": 27.68,
+        "solarPowerYoyPct": 66.76,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "2.48",
+          "waterPowerYoy": "-58.77",
+          "powerCountMonth": "182.08",
+          "powerPrice": "354.06"
+        }
+      },
+      {
+        "month": "2025-08",
+        "waterPowerYiKWh": 4.4,
+        "waterPowerYoyPct": 10.58,
+        "waterSharePct": 2.3,
+        "powerCountMonthYiKWh": 191.67,
+        "settlementAvgPrice": 353.85,
+        "firePowerYiKWh": 144.23,
+        "firePowerYoyPct": 17.82,
+        "windPowerYiKWh": 17.73,
+        "windPowerYoyPct": 10.95,
+        "solarPowerYiKWh": 25.32,
+        "solarPowerYoyPct": 26.82,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "4.4",
+          "waterPowerYoy": "10.58",
+          "powerCountMonth": "191.67",
+          "powerPrice": "353.85"
+        }
+      },
+      {
+        "month": "2025-09",
+        "waterPowerYiKWh": 12.36,
+        "waterPowerYoyPct": 453.79,
+        "waterSharePct": 10.03,
+        "powerCountMonthYiKWh": 123.18,
+        "settlementAvgPrice": 380.1,
+        "firePowerYiKWh": 75.12,
+        "firePowerYoyPct": -36.31,
+        "windPowerYiKWh": 16.39,
+        "windPowerYoyPct": -30.37,
+        "solarPowerYiKWh": 19.31,
+        "solarPowerYoyPct": 27.46,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "12.36",
+          "waterPowerYoy": "453.79",
+          "powerCountMonth": "123.18",
+          "powerPrice": "380.1"
+        }
+      },
+      {
+        "month": "2025-10",
+        "waterPowerYiKWh": 11.52,
+        "waterPowerYoyPct": 586.82,
+        "waterSharePct": 8.81,
+        "powerCountMonthYiKWh": 130.7,
+        "settlementAvgPrice": 379.78,
+        "firePowerYiKWh": 92.79,
+        "firePowerYoyPct": -0.53,
+        "windPowerYiKWh": 12.18,
+        "windPowerYoyPct": -36.75,
+        "solarPowerYiKWh": 14.22,
+        "solarPowerYoyPct": -7.83,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "11.52",
+          "waterPowerYoy": "586.82",
+          "powerCountMonth": "130.7",
+          "powerPrice": "379.78"
+        }
+      },
+      {
+        "month": "2025-11",
+        "waterPowerYiKWh": 6.32,
+        "waterPowerYoyPct": 239.57,
+        "waterSharePct": 4.4,
+        "powerCountMonthYiKWh": 143.76,
+        "settlementAvgPrice": 372.49,
+        "firePowerYiKWh": 99,
+        "firePowerYoyPct": -11.04,
+        "windPowerYiKWh": 22.25,
+        "windPowerYoyPct": 11.71,
+        "solarPowerYiKWh": 16.2,
+        "solarPowerYoyPct": 30.22,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "6.32",
+          "waterPowerYoy": "239.57",
+          "powerCountMonth": "143.76",
+          "powerPrice": "372.49"
+        }
+      },
+      {
+        "month": "2025-12",
+        "waterPowerYiKWh": 3.15,
+        "waterPowerYoyPct": 70.3,
+        "waterSharePct": 1.69,
+        "powerCountMonthYiKWh": 186.04,
+        "settlementAvgPrice": 352.87,
+        "firePowerYiKWh": 142.74,
+        "firePowerYoyPct": -8.6,
+        "windPowerYiKWh": 22.06,
+        "windPowerYoyPct": 39.52,
+        "solarPowerYiKWh": 18.08,
+        "solarPowerYoyPct": 7.3,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "3.15",
+          "waterPowerYoy": "70.30",
+          "powerCountMonth": "186.04",
+          "powerPrice": "352.87"
+        }
+      },
+      {
+        "month": "2026-01",
+        "waterPowerYiKWh": 2.75,
+        "waterPowerYoyPct": 169.31,
+        "waterSharePct": 1.38,
+        "powerCountMonthYiKWh": 199.13,
+        "settlementAvgPrice": 314.61,
+        "firePowerYiKWh": 152.32,
+        "firePowerYoyPct": 16.79,
+        "windPowerYiKWh": 22.48,
+        "windPowerYoyPct": 28.03,
+        "solarPowerYiKWh": 21.59,
+        "solarPowerYoyPct": 18.35,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "2.75",
+          "waterPowerYoy": "169.31",
+          "powerCountMonth": "199.13",
+          "powerPrice": "314.61"
+        }
+      },
+      {
+        "month": "2026-02",
+        "waterPowerYiKWh": 2.4,
+        "waterPowerYoyPct": 156.9,
+        "waterSharePct": 1.68,
+        "powerCountMonthYiKWh": 142.9,
+        "settlementAvgPrice": 317.18,
+        "firePowerYiKWh": 101.88,
+        "firePowerYoyPct": -1.16,
+        "windPowerYiKWh": 19.95,
+        "windPowerYoyPct": 37.29,
+        "solarPowerYiKWh": 18.67,
+        "solarPowerYoyPct": 6.74,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "2.4",
+          "waterPowerYoy": "156.90",
+          "powerCountMonth": "142.9",
+          "powerPrice": "317.18"
+        }
+      },
+      {
+        "month": "2026-03",
+        "waterPowerYiKWh": 4.69,
+        "waterPowerYoyPct": 282.63,
+        "waterSharePct": 3.07,
+        "powerCountMonthYiKWh": 152.83,
+        "settlementAvgPrice": 290.38,
+        "firePowerYiKWh": 103.72,
+        "firePowerYoyPct": 0.89,
+        "windPowerYiKWh": 19.23,
+        "windPowerYoyPct": -5.29,
+        "solarPowerYiKWh": 25.19,
+        "solarPowerYoyPct": 26.85,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "4.69",
+          "waterPowerYoy": "282.63",
+          "powerCountMonth": "152.83",
+          "powerPrice": "290.38"
+        }
+      },
+      {
+        "month": "2026-04",
+        "waterPowerYiKWh": 3.83,
+        "waterPowerYoyPct": 262.41,
+        "waterSharePct": 3.04,
+        "powerCountMonthYiKWh": 126.14,
+        "settlementAvgPrice": 271.4,
+        "firePowerYiKWh": 69.75,
+        "firePowerYoyPct": 0.93,
+        "windPowerYiKWh": 23.12,
+        "windPowerYoyPct": 4.89,
+        "solarPowerYiKWh": 29.44,
+        "solarPowerYoyPct": 38.6,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "3.83",
+          "waterPowerYoy": "262.41",
+          "powerCountMonth": "126.14",
+          "powerPrice": "271.4"
+        }
+      },
+      {
+        "month": "2026-05",
+        "waterPowerYiKWh": 7.79,
+        "waterPowerYoyPct": 493.07,
+        "waterSharePct": 5.99,
+        "powerCountMonthYiKWh": 129.97,
+        "settlementAvgPrice": 270.5,
+        "firePowerYiKWh": 74.31,
+        "firePowerYoyPct": -8.46,
+        "windPowerYiKWh": 22.84,
+        "windPowerYoyPct": 4.08,
+        "solarPowerYiKWh": 25.03,
+        "solarPowerYoyPct": 7.15,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "7.79",
+          "waterPowerYoy": "493.07",
+          "powerCountMonth": "129.97",
+          "powerPrice": "270.5"
+        }
+      },
+      {
+        "month": "2026-06",
+        "waterPowerYiKWh": 7.78,
+        "waterPowerYoyPct": 460.16,
+        "waterSharePct": 5.71,
+        "powerCountMonthYiKWh": 136.16,
+        "settlementAvgPrice": 284.23,
+        "firePowerYiKWh": 78.86,
+        "firePowerYoyPct": -21.71,
+        "windPowerYiKWh": 17.86,
+        "windPowerYoyPct": 25.47,
+        "solarPowerYiKWh": 31.65,
+        "solarPowerYoyPct": 21.38,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "7.78",
+          "waterPowerYoy": "460.16",
+          "powerCountMonth": "136.16",
+          "powerPrice": "284.23"
+        }
+      },
+      {
+        "month": "2026-07",
+        "waterPowerYiKWh": 3.73,
+        "waterPowerYoyPct": 50.61,
+        "waterSharePct": 1.94,
+        "powerCountMonthYiKWh": 191.98,
+        "settlementAvgPrice": 309.83,
+        "firePowerYiKWh": 134.47,
+        "firePowerYoyPct": 2.36,
+        "windPowerYiKWh": 19.62,
+        "windPowerYoyPct": -4.58,
+        "solarPowerYiKWh": 34.17,
+        "solarPowerYoyPct": 23.46,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "3.73",
+          "waterPowerYoy": "50.61",
+          "powerCountMonth": "191.98",
+          "powerPrice": "309.83"
+        }
+      },
+      {
+        "month": "2026-08",
+        "waterPowerYiKWh": 7.73,
+        "waterPowerYoyPct": 75.79,
+        "waterSharePct": 4.25,
+        "powerCountMonthYiKWh": 181.72,
+        "settlementAvgPrice": 315.69,
+        "firePowerYiKWh": 126.92,
+        "firePowerYoyPct": -12,
+        "windPowerYiKWh": 16.77,
+        "windPowerYoyPct": -5.38,
+        "solarPowerYiKWh": 30.3,
+        "solarPowerYoyPct": 19.68,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "7.73",
+          "waterPowerYoy": "75.79",
+          "powerCountMonth": "181.72",
+          "powerPrice": "315.69"
+        }
+      },
+      {
+        "month": "2026-09",
+        "waterPowerYiKWh": 5.8,
+        "waterPowerYoyPct": -53.03,
+        "waterSharePct": 4.03,
+        "powerCountMonthYiKWh": 144.03,
+        "settlementAvgPrice": 298.22,
+        "firePowerYiKWh": 94.6,
+        "firePowerYoyPct": 25.94,
+        "windPowerYiKWh": 17.64,
+        "windPowerYoyPct": 7.68,
+        "solarPowerYiKWh": 25.98,
+        "solarPowerYoyPct": 34.53,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "5.8",
+          "waterPowerYoy": "-53.03",
+          "powerCountMonth": "144.03",
+          "powerPrice": "298.22"
+        }
+      },
+      {
+        "month": "2026-10",
+        "waterPowerYiKWh": 5.15,
+        "waterPowerYoyPct": -55.26,
+        "waterSharePct": 3.4,
+        "powerCountMonthYiKWh": 151.45,
+        "settlementAvgPrice": 335.16,
+        "firePowerYiKWh": 98.99,
+        "firePowerYoyPct": 6.69,
+        "windPowerYiKWh": 23.75,
+        "windPowerYoyPct": 95.02,
+        "solarPowerYiKWh": 23.56,
+        "solarPowerYoyPct": 65.68,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "5.15",
+          "waterPowerYoy": "-55.26",
+          "powerCountMonth": "151.45",
+          "powerPrice": "335.16"
+        }
+      },
+      {
+        "month": "2026-11",
+        "waterPowerYiKWh": 3,
+        "waterPowerYoyPct": -52.47,
+        "waterSharePct": 1.75,
+        "powerCountMonthYiKWh": 171.02,
+        "settlementAvgPrice": 332.27,
+        "firePowerYiKWh": 120.79,
+        "firePowerYoyPct": 22.02,
+        "windPowerYiKWh": 24.5,
+        "windPowerYoyPct": 10.12,
+        "solarPowerYiKWh": 22.73,
+        "solarPowerYoyPct": 40.32,
+        "otherPowerYiKWh": 0,
+        "otherPowerYoyPct": null,
+        "raw": {
+          "waterPowerCount": "3.0",
+          "waterPowerYoy": "-52.47",
+          "powerCountMonth": "171.02",
+          "powerPrice": "332.27"
+        }
+      }
+    ]
+  },
+  "installedCapacitySnapshot": {
+    "capturedAt": "2026-12-28T04:21:37.001Z",
+    "endpoint": "/sso-portal/portal/marketData/v2/getPowerPlantUnitInstallStatus",
+    "units": {
+      "count": "家",
+      "capacity": "MW"
+    },
+    "totalPowerPlantCount": 822,
+    "totalPowerCapacityMW": 91646.88,
+    "hydroPowerPlantCount": 132,
+    "hydroPowerCapacityMW": 2781.47,
+    "hydroCapacitySharePct": 3.03,
+    "thermalPowerPlantCount": 97,
+    "thermalPowerCapacityMW": 42173.5,
+    "windPowerPlantCount": 247,
+    "windPowerCapacityMW": 18304.3,
+    "photovoltaicPowerPlantCount": 340,
+    "photovoltaicPowerCapacityMW": 28331.09,
+    "otherPlantCount": 6,
+    "otherPowerCapacityMW": 56.52,
+    "raw": {
+      "totalPowerPlantCount": "822",
+      "totalPowerCapacity": "91646.88",
+      "thermalPowerPlantCount": "97",
+      "windPowerPlantCount": "247",
+      "photovoltaicPowerPlantCount": "340",
+      "hydroPowerPlantCount": "132",
+      "otherPlantCount": "6",
+      "thermalPowerCapacity": "42173.50",
+      "windPowerCapacity": "18304.30",
+      "photovoltaicPowerCapacity": "28331.09",
+      "hydroPowerCapacity": "2781.47",
+      "otherPowerCapacity": "56.52"
+    }
+  }
+}

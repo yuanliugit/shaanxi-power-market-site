@@ -1,10 +1,12 @@
 {
   "dataset": "陕西现货市场数据包",
-  "generatedAt": "2026-12-27T15:32:51.160Z",
+  "generatedAt": "2026-12-28T15:02:12.297Z",
   "source": {
     "official": "陕西电力交易中心官网结构化接口",
     "wechat": "陕西电力交易中心官方微信公众号日报原图（OCR）",
     "pmos": "PMOS 公开披露-新能源实时现货月度出清均价（月）",
+    "hydroOfficial": "陕西电力交易中心官网免登录公开接口（中长期水电月度交易、发电侧月度结算、机组装机截面）",
+    "fusionWechat": "陕西电力交易中心官方微信公众号《陕西日融合交易日报》（图1 OCR 提取与算术勾稽）",
     "producer": "DSH 三日更新自动化（schedule-fb9265c2）"
   },
   "coverage": {
@@ -46,6 +48,23 @@
       "first": "2025-01-01",
       "last": "2026-12-26",
       "days": 725
+    },
+    "hydroMonthly": {
+      "trading": {
+        "first": "2024-01",
+        "last": "2026-12",
+        "months": 36
+      },
+      "settlement": {
+        "first": "2020-01",
+        "last": "2026-11",
+        "months": 83
+      }
+    },
+    "fusionHydro": {
+      "first": "2025-07-26",
+      "last": "2026-12-26",
+      "rows": 516
     }
   },
   "units": {
@@ -54,7 +73,9 @@
     "flashPower": "亿千瓦时",
     "note": "快报电量与官网电量口径不同（约4倍），不可直接互相换算或覆盖。",
     "intraday": "96 个 15 分钟时段，元/MWh；时段标签为区间结束时刻（00:15=00:00-00:15，24:00=23:45-24:00）。",
-    "daigou": "元/千瓦时（含税、含政府性基金及附加与系统运行费），电网代理购电到户电价，用户侧口径，不等于现货出清价。"
+    "daigou": "元/千瓦时（含税、含政府性基金及附加与系统运行费），电网代理购电到户电价，用户侧口径，不等于现货出清价。",
+    "hydroMonthly": "中长期月度交易：电量 MWh / 亿千瓦时，价格 元/MWh；发电侧月度结算：电量 亿千瓦时，同比 %，全发电侧均价 元/MWh（非现货出清价，亦非水电单独结算价）。",
+    "fusionHydro": "中长期日融合交易（非现货市场）：电量 MWh，价格 元/MWh；status=no_trade 表示当日无成交，数值严格为 null。"
   },
   "freshness": {
     "dataVerifiedThrough": "2026-12-26",
@@ -100,13 +121,21 @@
       "bytes": 303608,
       "sha256": "b2ee525f64119d190a3af889035c82310004adda43d94be73fda4c8eef5347e6"
     },
+    "data/snpx_hydro_monthly.json": {
+      "bytes": 75962,
+      "sha256": "dd2a71df05a8614f4e948bb89849e98d859ae90a340a26d321178fca94770da1"
+    },
+    "data/wechat_daily_fusion_hydro.json": {
+      "bytes": 894032,
+      "sha256": "2672ab171aa2aecccf4c46b56b098bfb600372554dc772aff22d91c9aa9db030"
+    },
     "data/data_snapshot.json": {
       "bytes": 400,
-      "sha256": "066a67e379b34644d2f5e0ee0e8185a3719f36396fe17803b68bb4683264f098"
+      "sha256": "11f76eab589a5809d8b8e48a6d3cb462cdac9e08e0f81e60758de31f9d8ed748"
     },
     "downloads/陕西现货市场每日出清价格跟踪_2025至今_含风光分项.xlsx": {
-      "bytes": 270614,
-      "sha256": "9479cad2d54515ca1db8970472c50f2e856c490dedaf01150d1f8e529c4d02fb"
+      "bytes": 384310,
+      "sha256": "05d93014dddef7871d5d4dbfd91473fb63881c6066d26a15490595a97eca4d97"
     }
   }
 }
