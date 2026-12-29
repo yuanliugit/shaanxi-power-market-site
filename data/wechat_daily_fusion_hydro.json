@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T22:43:50.342180Z",
+  "generatedAt": "2026-12-29T22:47:16.513119Z",
   "source": "陕西电力交易中心官方微信公众号《陕西现货市场及中长期日融合运行日报》图1（陕西日融合交易日报，PaddleOCR提取与算术勾稽）",
   "marketType": "中长期日融合交易（非现货市场）",
   "units": {
@@ -15,11 +15,11 @@
   "semanticsNote": "status=no_trade 表示当日该方向水电无成交（原表印横杠或省略水电行且其余电源电量之和等于合计），数值严格记为 null，不得视为 0 参与均价计算。原表注：发电侧、用电侧增减持交易电量之和为市场总体成交量的两倍。",
   "coverage": {
     "first": "2025-07-26",
-    "last": "2026-12-27",
-    "rows": 517,
-    "increaseTradedDays": 434,
+    "last": "2026-12-28",
+    "rows": 518,
+    "increaseTradedDays": 435,
     "increaseNoTradeDays": 83,
-    "decreaseTradedDays": 516,
+    "decreaseTradedDays": 517,
     "decreaseNoTradeDays": 1,
     "missingArticleDates": [
       "2025-11-16",
@@ -28133,6 +28133,61 @@
           "sideSumDiffMWh": 0.0
         },
         "netVolumeMWh": -949.82
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "source_url": "https://mp.weixin.qq.com/s?__biz=MzUxOTMxNjk0OQ==&mid=2247509339&idx=1&sn=79ca8c5a452d06adb8573258bf6a8b93&chksm=f9f991e1ce8e18f76412f749cb5a97d5133bca9e61467d106b6c4f023177d905aa4a025a010b#rd",
+      "source_image": "/Users/ly/Documents/Codex/投资策略/wechat_all_images/2026-12-28_1.jpg",
+      "source_ocr": "ocr_fusion_out/2026-12-28_1_res.json",
+      "ocr_text_count": 108,
+      "status": "ok",
+      "overall": {
+        "status": "ok",
+        "volumeMWh": 79984.16,
+        "maxPrice": 668.77,
+        "minPrice": 8.49,
+        "weightedPrice": 342.19,
+        "minConfidence": 0.9984674453735352
+      },
+      "hydro": {
+        "increase": {
+          "status": "ok",
+          "volumeMWh": 3471.7,
+          "maxPrice": 667.48,
+          "minPrice": 425.93,
+          "weightedPrice": 576.39,
+          "minConfidence": 0.9990705847740173,
+          "raw": [
+            "3471.70",
+            "667.48",
+            "425.93",
+            "576.39"
+          ],
+          "sideTotalVolumeMWh": 69062.04,
+          "sideTotalWeightedPrice": 337.39,
+          "sideSumCheckOk": true,
+          "sideSumDiffMWh": 0.0
+        },
+        "decrease": {
+          "status": "ok",
+          "volumeMWh": 2017.47,
+          "maxPrice": 433.66,
+          "minPrice": 4.92,
+          "weightedPrice": 261.25,
+          "minConfidence": 0.9995970726013184,
+          "raw": [
+            "2017.47",
+            "433.66",
+            "4.92",
+            "261.25"
+          ],
+          "sideTotalVolumeMWh": 37556.11,
+          "sideTotalWeightedPrice": 325.29,
+          "sideSumCheckOk": true,
+          "sideSumDiffMWh": -0.01
+        },
+        "netVolumeMWh": 1454.23
       }
     }
   ]

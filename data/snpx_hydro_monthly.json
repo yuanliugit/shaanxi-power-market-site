@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "extractedAt": "2026-12-28T22:43:05.186Z",
+  "extractedAt": "2026-12-29T22:46:56.739Z",
   "source": "陕西电力交易中心官网（SNPX）公开结构化接口（免登录）",
   "modId": "30672",
   "spotDisclosureNote": "陕西电力现货市场（官网 greenSpotTradingOverview / greenSpotTradingFireLateralCurve / spotMarket/quote、公众号现货日报图0、PMOS月度均价）均未披露水电分项；本文件覆盖官方公开披露的中长期水电月度交易与发电侧月度结算口径，严禁与现货出清价格混用。",
@@ -575,17 +575,17 @@
       },
       {
         "month": "2026-12",
-        "hydropowerPowerMWh": 274204.02,
-        "hydropowerPowerYiKWh": 2.742,
-        "hydropowerPrice": 364.81,
-        "newEnergyPowerMWh": 138570.05,
-        "newEnergyPowerYiKWh": 1.3857,
-        "newEnergyPrice": 365.57,
+        "hydropowerPowerMWh": 277729.11,
+        "hydropowerPowerYiKWh": 2.7773,
+        "hydropowerPrice": 365.97,
+        "newEnergyPowerMWh": 139575.94,
+        "newEnergyPowerYiKWh": 1.3958,
+        "newEnergyPrice": 366.39,
         "raw": {
-          "hydropowerPower": "274204.02",
-          "hydropowerPrice": "364.81",
-          "newEnergyPower": "138570.05",
-          "newEnergyPrice": "365.57"
+          "hydropowerPower": "277729.11",
+          "hydropowerPrice": "365.97",
+          "newEnergyPower": "139575.94",
+          "newEnergyPrice": "366.39"
         }
       }
     ]
@@ -2454,36 +2454,36 @@
     ]
   },
   "installedCapacitySnapshot": {
-    "capturedAt": "2026-12-28T22:43:05.186Z",
+    "capturedAt": "2026-12-29T22:46:56.739Z",
     "endpoint": "/sso-portal/portal/marketData/v2/getPowerPlantUnitInstallStatus",
     "units": {
       "count": "家",
       "capacity": "MW"
     },
-    "totalPowerPlantCount": 822,
-    "totalPowerCapacityMW": 91646.88,
+    "totalPowerPlantCount": 834,
+    "totalPowerCapacityMW": 94981.88,
     "hydroPowerPlantCount": 132,
     "hydroPowerCapacityMW": 2781.47,
-    "hydroCapacitySharePct": 3.03,
-    "thermalPowerPlantCount": 97,
-    "thermalPowerCapacityMW": 42173.5,
-    "windPowerPlantCount": 247,
-    "windPowerCapacityMW": 18304.3,
-    "photovoltaicPowerPlantCount": 340,
-    "photovoltaicPowerCapacityMW": 28331.09,
+    "hydroCapacitySharePct": 2.93,
+    "thermalPowerPlantCount": 96,
+    "thermalPowerCapacityMW": 44158.5,
+    "windPowerPlantCount": 256,
+    "windPowerCapacityMW": 19104.3,
+    "photovoltaicPowerPlantCount": 344,
+    "photovoltaicPowerCapacityMW": 28881.09,
     "otherPlantCount": 6,
     "otherPowerCapacityMW": 56.52,
     "raw": {
-      "totalPowerPlantCount": "822",
-      "totalPowerCapacity": "91646.88",
-      "thermalPowerPlantCount": "97",
-      "windPowerPlantCount": "247",
-      "photovoltaicPowerPlantCount": "340",
+      "totalPowerPlantCount": "834",
+      "totalPowerCapacity": "94981.88",
+      "thermalPowerPlantCount": "96",
+      "windPowerPlantCount": "256",
+      "photovoltaicPowerPlantCount": "344",
       "hydroPowerPlantCount": "132",
       "otherPlantCount": "6",
-      "thermalPowerCapacity": "42173.50",
-      "windPowerCapacity": "18304.30",
-      "photovoltaicPowerCapacity": "28331.09",
+      "thermalPowerCapacity": "44158.50",
+      "windPowerCapacity": "19104.30",
+      "photovoltaicPowerCapacity": "28881.09",
       "hydroPowerCapacity": "2781.47",
       "otherPowerCapacity": "56.52"
     }

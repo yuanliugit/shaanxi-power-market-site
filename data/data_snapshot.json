@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T22:45:45.035Z",
-  "latestTradingDate": "2026-12-27",
-  "latestWindSolarDate": "2026-12-27",
+  "generatedAt": "2026-12-29T22:47:59.687Z",
+  "latestTradingDate": "2026-12-28",
+  "latestWindSolarDate": "2026-12-28",
   "qualityGate": "pass_with_recorded_source_gaps",
   "rowCounts": {
-    "official": 726,
-    "windSolar": 628
+    "official": 727,
+    "windSolar": 629
   },
   "recordedSourceGapCount": 40,
-  "overThresholdDifferenceDays": 609,
+  "overThresholdDifferenceDays": 610,
   "ocrReviewDates": [],
   "minOcrConfidence": 0.8904670476913452,
   "noAutoZeroFill": true

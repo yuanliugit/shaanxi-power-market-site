@@ -1,5 +1,5 @@
 {
-  "extractedAt": "2026-12-28T22:39:47.674905Z",
+  "extractedAt": "2026-12-29T22:45:06.314721Z",
   "calls": [
     {
       "bizDay": "2025-01-14",
@@ -771,6 +771,16 @@
     },
     {
       "bizDay": "2026-12-27",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-12-27",
+      "code": 200,
+      "count": 15
+    },
+    {
+      "bizDay": "2026-12-28",
       "code": 200,
       "count": 15
     }
@@ -8035,6 +8045,16 @@
       "fourPrice": "374.41",
       "fivePrice": "247.98",
       "sixPrice": "250.69"
+    },
+    {
+      "time": "2026-12-28",
+      "areaCode": null,
+      "firstPrice": "431.53",
+      "secondPrice": "430.25",
+      "thirdPrice": "459.93",
+      "fourPrice": "449.77",
+      "fivePrice": "246.75",
+      "sixPrice": "328.51"
     }
   ],
   "sourcePage": "https://snpx.com.cn/#/home/marketData/transactionData/spotmarketsection",
